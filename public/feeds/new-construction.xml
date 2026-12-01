@@ -5,34 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">CO|aurora|26-2651698-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-1718-WI-2021 ELEV-B GFA-39K AC CKTOP-16K WH-180K WC-3 NO BSMT CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2651698-000-00
-Issued: 2026-11-30
-Address: 23985 E 51ST AVE
-Contractor: 
-Valuation: 180390.0
-Units: </description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2641179-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-1934-WI-2021 ELEV-A GFA-80K AC FPL-22K CKTP-16K WH-180K WC-3 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2641179-000-00
-Issued: 2026-11-30
-Address: 23965 E 51ST AVE
-Contractor: 
-Valuation: 203070.0
-Units: </description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|aurora|26-2660053-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-2602-WM-2021 ELEV-C GFA-78K/78K (2)AC CKTP-30K WH-180K WC-3 UNFIN BSMT-WALKOUT FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -85,6 +57,34 @@ Issued: 2026-11-30
 Address: 5197 N DUQUESNE ST
 Contractor: 
 Valuation: 273210.0
+Units: </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2651698-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-1718-WI-2021 ELEV-B GFA-39K AC CKTOP-16K WH-180K WC-3 NO BSMT CS/FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2651698-000-00
+Issued: 2026-11-30
+Address: 23985 E 51ST AVE
+Contractor: 
+Valuation: 180390.0
+Units: </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2641179-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-1934-WI-2021 ELEV-A GFA-80K AC FPL-22K CKTP-16K WH-180K WC-3 BSMT-NONE CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2641179-000-00
+Issued: 2026-11-30
+Address: 23965 E 51ST AVE
+Contractor: 
+Valuation: 203070.0
 Units: </description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
