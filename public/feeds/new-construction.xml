@@ -5,20 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">CO|aurora|26-2622879-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1518-HU-2021 ELEV-B GFA-60K AC CKTP-45K WH-160K WC-3 BSMT-NONE CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2622879-000-00
-Issued: 2026-12-01
-Address: 22486 E 7TH PL
-Contractor: 
-Valuation: 160335.0
-Units: </description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|aurora|26-2622882-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1483-HU-2021 ELEV-B GFA-60K AC CKTP-45K WH-160K WC-3 BSMT-NONE CS/FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -29,6 +15,20 @@ Issued: 2026-12-01
 Address: 22496 E 7TH PL
 Contractor: 
 Valuation: 155715.0
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2622879-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1518-HU-2021 ELEV-B GFA-60K AC CKTP-45K WH-160K WC-3 BSMT-NONE CS/FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2622879-000-00
+Issued: 2026-12-01
+Address: 22486 E 7TH PL
+Contractor: 
+Valuation: 160335.0
 Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
