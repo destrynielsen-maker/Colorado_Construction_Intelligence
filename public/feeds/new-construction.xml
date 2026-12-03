@@ -5,6 +5,62 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2665121-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-413CO-GV-2021 ELEV-B GFA-58K AC CKTP-32K WH-40K WC-2 BSMT-NONE RAFT/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2665121-000-00
+Issued: 2026-12-02
+Address: 4975 N SHAWNEE CT
+Contractor: 
+Valuation: 170415.0
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2662398-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1933-GV-2021 ELEV-BT GFA-30K AC WH-ELEC WC-3 CS/SOG BSMT NONE</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2662398-000-00
+Issued: 2026-12-02
+Address: 22463 E 46TH AVE
+Contractor: 
+Valuation: 166635.0
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2662397-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1931-GV-2021 ELEV-BT GFA-30K AC WH-ELEC WC-3 BSMT NONE CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2662397-000-00
+Issued: 2026-12-02
+Address: 22461 E 46TH AVE
+Contractor: 
+Valuation: 135870.0
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2642796-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TAY-RIDGWAY-AH-2021 ELEV-D (2)GFA-66K/66K (2)AC CKTP-52K WH-200K WC-3 PARTIAL UNFIN BSMT FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2642796-000-00
+Issued: 2026-12-02
+Address: 23807 E 35TH AVE
+Contractor: 
+Valuation: 296415.0
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2622882-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1483-HU-2021 ELEV-B GFA-60K AC CKTP-45K WH-160K WC-3 BSMT-NONE CS/FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -1596,7 +1652,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2615672-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED NHC-3504-HT-2021 ELEV-B GFA-60K AC WH-199K WC-2.5 BSMT-NONE CS/FTG/SOG</title>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED NHC-3504-HT-2021 ELEV-B GFA-60K AC WH-199K GAS RANGE BTU-141K WC-2.5 BSMT-NONE CS/FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
@@ -2282,7 +2338,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2653040-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE |EMPIRE BEAUTY SCHOOL | STATED LIFE SAFETY ISSUES:FIRE ALARM</title>
+      <title>[Aurora] BUILDINGONLINE | EMPIRE BEAUTY SCHOOL | FIRE ALARM</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: COMMERCIAL
 Score: 30
@@ -3455,62 +3511,6 @@ Contractor:
 Valuation: 201705.0
 Units: </description>
       <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2628353-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-320-WI-2021 ELEV-C GFA-45K AC CKTOP-65K WH- 180K WC-3 PARTIAL UNFIN BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2628353-000-00
-Issued: 2026-08-05
-Address: 4611 N VERSAILLES WAY
-Contractor: 
-Valuation: 217770.0
-Units: </description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2627692-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED WLH-HAYDEN-AH-2021 ELEV-B GFA-88K AC CKTOP-52K WH-200K WC-3 FULL UNFIN BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2627692-000-00
-Issued: 2026-08-05
-Address: 3102 N ELK WAY
-Contractor: 
-Valuation: 232155.0
-Units: </description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2642178-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-412CO-GV-2021 ELEV-A GFA-58K AC FPL-40K CKTP-31K WH-40K WC-2 BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2642178-000-00
-Issued: 2026-08-04
-Address: 22143 E 49TH PL
-Contractor: 
-Valuation: 292845.0
-Units: </description>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2642177-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-415-GV-2021 ELEV-B GFA-60K AC CKTP-32K WH-40K WC-2 BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2642177-000-00
-Issued: 2026-08-04
-Address: 22175 E 49TH PL
-Contractor: 
-Valuation: 177870.0
-Units: </description>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
