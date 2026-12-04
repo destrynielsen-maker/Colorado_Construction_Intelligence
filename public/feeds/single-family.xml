@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2668031-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1932-GV-2021 ELEV-BT 1 GFA-30K AC WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2668031-000-00
+Issued: 2026-12-03
+Address: 22471 E 46TH AVE
+Contractor: 
+Valuation: 152040.0
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2665121-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-413CO-GV-2021 ELEV-B GFA-58K AC CKTP-32K WH-40K WC-2 BSMT-NONE RAFT/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -1450,7 +1464,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2615672-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED NHC-3504-HT-2021 ELEV-B GFA-60K AC WH-199K GAS RANGE BTU-141K WC-2.5 BSMT-NONE CS/FTG/SOG</title>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED NHC-3504-HT-2021 ELEV-B GFA-60K AC WH-199K GAS RANGE BTU-68K WC-2.5 BSMT-NONE CS/FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
@@ -2598,7 +2612,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2644475-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-1961-OR-2021 ELEV-B GFA-46K AC FPL-45K CKTP-65K WH-199K WC-2 FULL UNFINISHED BSMT FTG/SOG</title>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-1961-OR-2021 ELEV-B GFA-46K AC CKTP-65K WH-199K WC-2 FULL UNFINISHED BSMT FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
@@ -3487,20 +3501,6 @@ Score: 15
 Permit: 26-2633085-000-00
 Issued: 2026-08-04
 Address: 2384 S GOLD BUG ST
-Contractor: 
-Valuation: 224385.0
-Units: </description>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2633084-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2140-HR-2021 ELEV-FH GFA-72K AC WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2633084-000-00
-Issued: 2026-08-04
-Address: 2391 S HALEYVILLE WAY
 Contractor: 
 Valuation: 224385.0
 Units: </description>
