@@ -89,20 +89,6 @@ Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|aurora|26-2666505-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | PAW PROSPER|WAREHOUSE RACKING HIGH PILED COMBUSTIBLE STORAGE</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 26-2666505-000-00
-Issued: 2026-11-20
-Address: 16304 E 32ND AVE
-Contractor: 
-Valuation: 30000.0
-Units: </description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70539</guid>
       <title>[Pikes Peak Regional Building Department] 3902 PINEHURST CIR COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -114,6 +100,20 @@ Address: 3902 PINEHURST CIR COLORADO SPRINGS 80908
 Contractor: CANAAN COMPANY, LLC
 Valuation: 1024685.0
 Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2666505-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | PAW PROSPER|WAREHOUSE RACKING HIGH PILED COMBUSTIBLE STORAGE</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-2666505-000-00
+Issued: 2026-11-20
+Address: 16304 E 32ND AVE
+Contractor: 
+Valuation: 30000.0
+Units: </description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

@@ -5,20 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q72077</guid>
-      <title>[Pikes Peak Regional Building Department] 6403 JENNINGS WAY COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q72077
-Issued: 2026-12-04
-Address: 6403 JENNINGS WAY COLORADO SPRINGS 80924
-Contractor: VANTAGE HOMES CORP.
-Valuation: 845788.0
-Units: 1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q72087</guid>
       <title>[Pikes Peak Regional Building Department] 13585 CROOKED HILL DR PEYTON 80831</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -29,6 +15,20 @@ Issued: 2026-12-04
 Address: 13585 CROOKED HILL DR PEYTON 80831
 Contractor: EMPIRE COLORADO HOMES LP
 Valuation: 711023.0
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q72077</guid>
+      <title>[Pikes Peak Regional Building Department] 6403 JENNINGS WAY COLORADO SPRINGS 80924</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q72077
+Issued: 2026-12-04
+Address: 6403 JENNINGS WAY COLORADO SPRINGS 80924
+Contractor: VANTAGE HOMES CORP.
+Valuation: 845788.0
 Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -61,20 +61,6 @@ Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71796</guid>
-      <title>[Pikes Peak Regional Building Department] 10554 COACH PASSAGE WAY COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q71796
-Issued: 2026-12-03
-Address: 10554 COACH PASSAGE WAY COLORADO SPRINGS 80924
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 752450.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71843</guid>
       <title>[Pikes Peak Regional Building Department] 9435 SUNSET VALE GRV COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -89,100 +75,16 @@ Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71784</guid>
-      <title>[Pikes Peak Regional Building Department] 8720 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71796</guid>
+      <title>[Pikes Peak Regional Building Department] 10554 COACH PASSAGE WAY COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71784
+Score: 25
+Permit: Q71796
 Issued: 2026-12-03
-Address: 8720 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908
+Address: 10554 COACH PASSAGE WAY COLORADO SPRINGS 80924
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 405816.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71792</guid>
-      <title>[Pikes Peak Regional Building Department] 10256 SPRY ST COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71792
-Issued: 2026-12-03
-Address: 10256 SPRY ST COLORADO SPRINGS 80924
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 453161.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71794</guid>
-      <title>[Pikes Peak Regional Building Department] 10268 SPRY ST COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71794
-Issued: 2026-12-03
-Address: 10268 SPRY ST COLORADO SPRINGS 80924
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 253297.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71842</guid>
-      <title>[Pikes Peak Regional Building Department] 9429 SUNSET VALE GRV COLORADO SPRINGS 80908</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71842
-Issued: 2026-12-03
-Address: 9429 SUNSET VALE GRV COLORADO SPRINGS 80908
-Contractor: EMPIRE COLORADO HOMES LP
-Valuation: 425000.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71912</guid>
-      <title>[Pikes Peak Regional Building Department] 17804 BRASS BUCKLE WAY MONUMENT 80132</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71912
-Issued: 2026-12-03
-Address: 17804 BRASS BUCKLE WAY MONUMENT 80132
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 222353.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71914</guid>
-      <title>[Pikes Peak Regional Building Department] 17814 BRASS BUCKLE WAY MONUMENT 80132</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71914
-Issued: 2026-12-03
-Address: 17814 BRASS BUCKLE WAY MONUMENT 80132
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 222353.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71932</guid>
-      <title>[Pikes Peak Regional Building Department] 10250 SPRY ST COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71932
-Issued: 2026-12-03
-Address: 10250 SPRY ST COLORADO SPRINGS 80924
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 364727.0
+Valuation: 752450.0
 Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -201,6 +103,104 @@ Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71932</guid>
+      <title>[Pikes Peak Regional Building Department] 10250 SPRY ST COLORADO SPRINGS 80924</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71932
+Issued: 2026-12-03
+Address: 10250 SPRY ST COLORADO SPRINGS 80924
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 364727.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71914</guid>
+      <title>[Pikes Peak Regional Building Department] 17814 BRASS BUCKLE WAY MONUMENT 80132</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71914
+Issued: 2026-12-03
+Address: 17814 BRASS BUCKLE WAY MONUMENT 80132
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 222353.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71912</guid>
+      <title>[Pikes Peak Regional Building Department] 17804 BRASS BUCKLE WAY MONUMENT 80132</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71912
+Issued: 2026-12-03
+Address: 17804 BRASS BUCKLE WAY MONUMENT 80132
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 222353.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71842</guid>
+      <title>[Pikes Peak Regional Building Department] 9429 SUNSET VALE GRV COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71842
+Issued: 2026-12-03
+Address: 9429 SUNSET VALE GRV COLORADO SPRINGS 80908
+Contractor: EMPIRE COLORADO HOMES LP
+Valuation: 425000.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71794</guid>
+      <title>[Pikes Peak Regional Building Department] 10268 SPRY ST COLORADO SPRINGS 80924</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71794
+Issued: 2026-12-03
+Address: 10268 SPRY ST COLORADO SPRINGS 80924
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 253297.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71792</guid>
+      <title>[Pikes Peak Regional Building Department] 10256 SPRY ST COLORADO SPRINGS 80924</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71792
+Issued: 2026-12-03
+Address: 10256 SPRY ST COLORADO SPRINGS 80924
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 453161.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71784</guid>
+      <title>[Pikes Peak Regional Building Department] 8720 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71784
+Issued: 2026-12-03
+Address: 8720 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 405816.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2668031-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1932-GV-2021 ELEV-BT 1 GFA-30K AC WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -213,20 +213,6 @@ Contractor:
 Valuation: 152040.0
 Units: </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71629</guid>
-      <title>[Pikes Peak Regional Building Department] 26340 LITTLE SPRINGS RD CALHAN 80808</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q71629
-Issued: 2026-12-02
-Address: 26340 LITTLE SPRINGS RD CALHAN 80808
-Contractor: BUILDER OF THE ROCKIES LTD.
-Valuation: 602806.0
-Units: 1</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71671</guid>
@@ -243,14 +229,28 @@ Units: 1</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71625</guid>
-      <title>[Pikes Peak Regional Building Department] 26670 LITTLE SPRINGS RD CALHAN 80808</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71629</guid>
+      <title>[Pikes Peak Regional Building Department] 26340 LITTLE SPRINGS RD CALHAN 80808</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q71629
+Issued: 2026-12-02
+Address: 26340 LITTLE SPRINGS RD CALHAN 80808
+Contractor: BUILDER OF THE ROCKIES LTD.
+Valuation: 602806.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71630</guid>
+      <title>[Pikes Peak Regional Building Department] 26450 LITTLE SPRINGS RD CALHAN 80808</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q71625
+Permit: Q71630
 Issued: 2026-12-02
-Address: 26670 LITTLE SPRINGS RD CALHAN 80808
+Address: 26450 LITTLE SPRINGS RD CALHAN 80808
 Contractor: BUILDER OF THE ROCKIES LTD.
 Valuation: 450000.0
 Units: 1</description>
@@ -271,14 +271,14 @@ Units: 1</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71630</guid>
-      <title>[Pikes Peak Regional Building Department] 26450 LITTLE SPRINGS RD CALHAN 80808</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71625</guid>
+      <title>[Pikes Peak Regional Building Department] 26670 LITTLE SPRINGS RD CALHAN 80808</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q71630
+Permit: Q71625
 Issued: 2026-12-02
-Address: 26450 LITTLE SPRINGS RD CALHAN 80808
+Address: 26670 LITTLE SPRINGS RD CALHAN 80808
 Contractor: BUILDER OF THE ROCKIES LTD.
 Valuation: 450000.0
 Units: 1</description>
@@ -355,30 +355,16 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71462</guid>
-      <title>[Pikes Peak Regional Building Department] 5981 CHARBRAY LN COLORADO SPRINGS 80927</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71504</guid>
+      <title>[Pikes Peak Regional Building Department] 452 CORLEY PL COLORADO SPRINGS 80919</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q71462
+Permit: Q71504
 Issued: 2026-12-01
-Address: 5981 CHARBRAY LN COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 297091.0
-Units: 1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71464</guid>
-      <title>[Pikes Peak Regional Building Department] 5977 CHARBRAY LN COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71464
-Issued: 2026-12-01
-Address: 5977 CHARBRAY LN COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 399560.0
+Address: 452 CORLEY PL COLORADO SPRINGS 80919
+Contractor: PANNUNZIO, INC.
+Valuation: 308000.0
 Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -397,16 +383,30 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71504</guid>
-      <title>[Pikes Peak Regional Building Department] 452 CORLEY PL COLORADO SPRINGS 80919</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71464</guid>
+      <title>[Pikes Peak Regional Building Department] 5977 CHARBRAY LN COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q71504
+Permit: Q71464
 Issued: 2026-12-01
-Address: 452 CORLEY PL COLORADO SPRINGS 80919
-Contractor: PANNUNZIO, INC.
-Valuation: 308000.0
+Address: 5977 CHARBRAY LN COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 399560.0
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71462</guid>
+      <title>[Pikes Peak Regional Building Department] 5981 CHARBRAY LN COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71462
+Issued: 2026-12-01
+Address: 5981 CHARBRAY LN COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 297091.0
 Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -439,16 +439,16 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71265</guid>
-      <title>[Pikes Peak Regional Building Department] 6639 GONBI TRL COLORADO SPRINGS 80924</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71374</guid>
+      <title>[Pikes Peak Regional Building Department] 458 GRAND SUMMIT DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q71265
+Permit: Q71374
 Issued: 2026-11-30
-Address: 6639 GONBI TRL COLORADO SPRINGS 80924
-Contractor: WEEKLEY HOMES LLC
-Valuation: 604497.0
+Address: 458 GRAND SUMMIT DR MONUMENT 80132
+Contractor: LOKAL COMMUNITIES, LLC
+Valuation: 976664.0
 Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -467,16 +467,16 @@ Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71374</guid>
-      <title>[Pikes Peak Regional Building Department] 458 GRAND SUMMIT DR MONUMENT 80132</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71265</guid>
+      <title>[Pikes Peak Regional Building Department] 6639 GONBI TRL COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q71374
+Permit: Q71265
 Issued: 2026-11-30
-Address: 458 GRAND SUMMIT DR MONUMENT 80132
-Contractor: LOKAL COMMUNITIES, LLC
-Valuation: 976664.0
+Address: 6639 GONBI TRL COLORADO SPRINGS 80924
+Contractor: WEEKLEY HOMES LLC
+Valuation: 604497.0
 Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -621,44 +621,16 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70862</guid>
-      <title>[Pikes Peak Regional Building Department] 2840 WAYA RIDGE HTS COLORADO SPRINGS 80916</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70930</guid>
+      <title>[Pikes Peak Regional Building Department] 891 NAISMITH LN MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q70862
+Permit: Q70930
 Issued: 2026-11-24
-Address: 2840 WAYA RIDGE HTS COLORADO SPRINGS 80916
-Contractor: CHALLENGER BUILDING, LLC
-Valuation: 400236.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70864</guid>
-      <title>[Pikes Peak Regional Building Department] 2850 WAYA RIDGE HTS COLORADO SPRINGS 80916</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70864
-Issued: 2026-11-24
-Address: 2850 WAYA RIDGE HTS COLORADO SPRINGS 80916
-Contractor: CHALLENGER BUILDING, LLC
-Valuation: 351707.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70913</guid>
-      <title>[Pikes Peak Regional Building Department] 3538 AUDREY DR COLORADO SPRINGS 80907</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70913
-Issued: 2026-11-24
-Address: 3538 AUDREY DR COLORADO SPRINGS 80907
+Address: 891 NAISMITH LN MONUMENT 80132
 Contractor: MELODY HOMES, INC.
-Valuation: 322962.0
+Valuation: 419512.0
 Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -677,16 +649,44 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70930</guid>
-      <title>[Pikes Peak Regional Building Department] 891 NAISMITH LN MONUMENT 80132</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70913</guid>
+      <title>[Pikes Peak Regional Building Department] 3538 AUDREY DR COLORADO SPRINGS 80907</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q70930
+Permit: Q70913
 Issued: 2026-11-24
-Address: 891 NAISMITH LN MONUMENT 80132
+Address: 3538 AUDREY DR COLORADO SPRINGS 80907
 Contractor: MELODY HOMES, INC.
-Valuation: 419512.0
+Valuation: 322962.0
+Units: 1</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70864</guid>
+      <title>[Pikes Peak Regional Building Department] 2850 WAYA RIDGE HTS COLORADO SPRINGS 80916</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q70864
+Issued: 2026-11-24
+Address: 2850 WAYA RIDGE HTS COLORADO SPRINGS 80916
+Contractor: CHALLENGER BUILDING, LLC
+Valuation: 351707.0
+Units: 1</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70862</guid>
+      <title>[Pikes Peak Regional Building Department] 2840 WAYA RIDGE HTS COLORADO SPRINGS 80916</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q70862
+Issued: 2026-11-24
+Address: 2840 WAYA RIDGE HTS COLORADO SPRINGS 80916
+Contractor: CHALLENGER BUILDING, LLC
+Valuation: 400236.0
 Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -789,20 +789,6 @@ Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70742</guid>
-      <title>[Pikes Peak Regional Building Department] 9539 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70742
-Issued: 2026-11-23
-Address: 9539 HOLSTEIN WAY COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 400405.0
-Units: 1</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70744</guid>
       <title>[Pikes Peak Regional Building Department] 9559 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -813,6 +799,20 @@ Issued: 2026-11-23
 Address: 9559 HOLSTEIN WAY COLORADO SPRINGS 80927
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 417483.0
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70742</guid>
+      <title>[Pikes Peak Regional Building Department] 9539 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q70742
+Issued: 2026-11-23
+Address: 9539 HOLSTEIN WAY COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 400405.0
 Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -845,20 +845,6 @@ Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70465</guid>
-      <title>[Pikes Peak Regional Building Department] 5726 ZOUNDS WAY COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q70465
-Issued: 2026-11-20
-Address: 5726 ZOUNDS WAY COLORADO SPRINGS 80927
-Contractor: EMPIRE COLORADO HOMES LP
-Valuation: 500000.0
-Units: 1</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70505</guid>
       <title>[Pikes Peak Regional Building Department] 10219 HEWLETTS GULCH CT COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -873,58 +859,30 @@ Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70531</guid>
-      <title>[Pikes Peak Regional Building Department] 13714 NEDERLAND DR PEYTON 80831</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70465</guid>
+      <title>[Pikes Peak Regional Building Department] 5726 ZOUNDS WAY COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70531
+Score: 25
+Permit: Q70465
 Issued: 2026-11-20
-Address: 13714 NEDERLAND DR PEYTON 80831
-Contractor: CHALLENGER BUILDING, LLC
-Valuation: 357964.0
+Address: 5726 ZOUNDS WAY COLORADO SPRINGS 80927
+Contractor: EMPIRE COLORADO HOMES LP
+Valuation: 500000.0
 Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70532</guid>
-      <title>[Pikes Peak Regional Building Department] 13724 NEDERLAND DR PEYTON 80831</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70590</guid>
+      <title>[Pikes Peak Regional Building Department] 13704 NEDERLAND DR PEYTON 80831</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q70532
+Permit: Q70590
 Issued: 2026-11-20
-Address: 13724 NEDERLAND DR PEYTON 80831
+Address: 13704 NEDERLAND DR PEYTON 80831
 Contractor: CHALLENGER BUILDING, LLC
-Valuation: 422049.0
-Units: 1</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70533</guid>
-      <title>[Pikes Peak Regional Building Department] 13694 NEDERLAND DR PEYTON 80831</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70533
-Issued: 2026-11-20
-Address: 13694 NEDERLAND DR PEYTON 80831
-Contractor: CHALLENGER BUILDING, LLC
-Valuation: 422049.0
-Units: 1</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70581</guid>
-      <title>[Pikes Peak Regional Building Department] 16852 BLUEBERRY LN MONUMENT 80132</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70581
-Issued: 2026-11-20
-Address: 16852 BLUEBERRY LN MONUMENT 80132
-Contractor: MERITAGE HOMES OF COLORADO, INC.
-Valuation: 369631.0
+Valuation: 384003.0
 Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -943,16 +901,58 @@ Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70590</guid>
-      <title>[Pikes Peak Regional Building Department] 13704 NEDERLAND DR PEYTON 80831</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70581</guid>
+      <title>[Pikes Peak Regional Building Department] 16852 BLUEBERRY LN MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q70590
+Permit: Q70581
 Issued: 2026-11-20
-Address: 13704 NEDERLAND DR PEYTON 80831
+Address: 16852 BLUEBERRY LN MONUMENT 80132
+Contractor: MERITAGE HOMES OF COLORADO, INC.
+Valuation: 369631.0
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70533</guid>
+      <title>[Pikes Peak Regional Building Department] 13694 NEDERLAND DR PEYTON 80831</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q70533
+Issued: 2026-11-20
+Address: 13694 NEDERLAND DR PEYTON 80831
 Contractor: CHALLENGER BUILDING, LLC
-Valuation: 384003.0
+Valuation: 422049.0
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70532</guid>
+      <title>[Pikes Peak Regional Building Department] 13724 NEDERLAND DR PEYTON 80831</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q70532
+Issued: 2026-11-20
+Address: 13724 NEDERLAND DR PEYTON 80831
+Contractor: CHALLENGER BUILDING, LLC
+Valuation: 422049.0
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70531</guid>
+      <title>[Pikes Peak Regional Building Department] 13714 NEDERLAND DR PEYTON 80831</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q70531
+Issued: 2026-11-20
+Address: 13714 NEDERLAND DR PEYTON 80831
+Contractor: CHALLENGER BUILDING, LLC
+Valuation: 357964.0
 Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -985,16 +985,16 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70270</guid>
-      <title>[Pikes Peak Regional Building Department] 10476 PLEIN AIR PL COLORADO SPRINGS 80924</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70373</guid>
+      <title>[Pikes Peak Regional Building Department] 6722 CHELSEA THICKET CT COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q70270
+Permit: Q70373
 Issued: 2026-11-19
-Address: 10476 PLEIN AIR PL COLORADO SPRINGS 80924
-Contractor: WEEKLEY HOMES LLC
-Valuation: 879944.0
+Address: 6722 CHELSEA THICKET CT COLORADO SPRINGS 80924
+Contractor: EMPIRE COLORADO HOMES LP
+Valuation: 862697.0
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1013,16 +1013,16 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70373</guid>
-      <title>[Pikes Peak Regional Building Department] 6722 CHELSEA THICKET CT COLORADO SPRINGS 80924</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70270</guid>
+      <title>[Pikes Peak Regional Building Department] 10476 PLEIN AIR PL COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q70373
+Permit: Q70270
 Issued: 2026-11-19
-Address: 6722 CHELSEA THICKET CT COLORADO SPRINGS 80924
-Contractor: EMPIRE COLORADO HOMES LP
-Valuation: 862697.0
+Address: 10476 PLEIN AIR PL COLORADO SPRINGS 80924
+Contractor: WEEKLEY HOMES LLC
+Valuation: 879944.0
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1041,6 +1041,20 @@ Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70171</guid>
+      <title>[Pikes Peak Regional Building Department] 9624 FEATHERGRASS DR COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q70171
+Issued: 2026-11-18
+Address: 9624 FEATHERGRASS DR COLORADO SPRINGS 80927
+Contractor: EMPIRE COLORADO HOMES LP
+Valuation: 500000.0
+Units: 1</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70167</guid>
       <title>[Pikes Peak Regional Building Department] 6732 CHELSEA THICKET CT COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1055,16 +1069,16 @@ Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70171</guid>
-      <title>[Pikes Peak Regional Building Department] 9624 FEATHERGRASS DR COLORADO SPRINGS 80927</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q70156</guid>
+      <title>[Pikes Peak Regional Building Department] 23080 E GARRETT RD CALHAN 80808</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q70171
+Score: 20
+Permit: Q70156
 Issued: 2026-11-18
-Address: 9624 FEATHERGRASS DR COLORADO SPRINGS 80927
-Contractor: EMPIRE COLORADO HOMES LP
-Valuation: 500000.0
+Address: 23080 E GARRETT RD CALHAN 80808
+Contractor: HIGH PLAINS HOME AND RANCH SERVICES INC
+Valuation: 105343.0
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1082,20 +1096,6 @@ Address: 3661 N KALISPELL ST
 Contractor: 
 Valuation: 783480.0
 Units: </description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q70156</guid>
-      <title>[Pikes Peak Regional Building Department] 23080 E GARRETT RD CALHAN 80808</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q70156
-Issued: 2026-11-18
-Address: 23080 E GARRETT RD CALHAN 80808
-Contractor: HIGH PLAINS HOME AND RANCH SERVICES INC
-Valuation: 105343.0
-Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1155,16 +1155,16 @@ Units: </description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69912</guid>
-      <title>[Pikes Peak Regional Building Department] 9600 SHATAR HTS COLORADO SPRINGS 80924</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69922</guid>
+      <title>[Pikes Peak Regional Building Department] 4816 TRUSCOTT RD COLORADO SPRINGS 80925</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q69912
+Permit: Q69922
 Issued: 2026-11-17
-Address: 9600 SHATAR HTS COLORADO SPRINGS 80924
-Contractor: TOLL BROS., INC.
-Valuation: 655055.0
+Address: 4816 TRUSCOTT RD COLORADO SPRINGS 80925
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 571355.0
 Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1183,58 +1183,16 @@ Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69922</guid>
-      <title>[Pikes Peak Regional Building Department] 4816 TRUSCOTT RD COLORADO SPRINGS 80925</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69912</guid>
+      <title>[Pikes Peak Regional Building Department] 9600 SHATAR HTS COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q69922
+Permit: Q69912
 Issued: 2026-11-17
-Address: 4816 TRUSCOTT RD COLORADO SPRINGS 80925
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 571355.0
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69906</guid>
-      <title>[Pikes Peak Regional Building Department] 9499 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69906
-Issued: 2026-11-17
-Address: 9499 CLARKVILLE TRL COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 308420.0
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69917</guid>
-      <title>[Pikes Peak Regional Building Department] 5636 BOWERMAN LN COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69917
-Issued: 2026-11-17
-Address: 5636 BOWERMAN LN COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 308420.0
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69918</guid>
-      <title>[Pikes Peak Regional Building Department] 5640 BOWERMAN LN COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69918
-Issued: 2026-11-17
-Address: 5640 BOWERMAN LN COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 231315.0
+Address: 9600 SHATAR HTS COLORADO SPRINGS 80924
+Contractor: TOLL BROS., INC.
+Valuation: 655055.0
 Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1253,6 +1211,48 @@ Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69918</guid>
+      <title>[Pikes Peak Regional Building Department] 5640 BOWERMAN LN COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69918
+Issued: 2026-11-17
+Address: 5640 BOWERMAN LN COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 231315.0
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69917</guid>
+      <title>[Pikes Peak Regional Building Department] 5636 BOWERMAN LN COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69917
+Issued: 2026-11-17
+Address: 5636 BOWERMAN LN COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 308420.0
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69906</guid>
+      <title>[Pikes Peak Regional Building Department] 9499 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69906
+Issued: 2026-11-17
+Address: 9499 CLARKVILLE TRL COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 308420.0
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q69703</guid>
       <title>[Pikes Peak Regional Building Department] 8231 PERRY OWENS DR COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1267,86 +1267,16 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69705</guid>
-      <title>[Pikes Peak Regional Building Department] 6635 DRAGONTAIL TER COLORADO SPRINGS 80925</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69754</guid>
+      <title>[Pikes Peak Regional Building Department] 1000 SOFTWARE TESTING BLVD COLORADO SPRINGS 80910</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q69705
+Permit: Q69754
 Issued: 2026-11-16
-Address: 6635 DRAGONTAIL TER COLORADO SPRINGS 80925
-Contractor: MELODY HOMES, INC.
-Valuation: 322624.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69708</guid>
-      <title>[Pikes Peak Regional Building Department] 6627 DRAGONTAIL TER COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69708
-Issued: 2026-11-16
-Address: 6627 DRAGONTAIL TER COLORADO SPRINGS 80925
-Contractor: MELODY HOMES, INC.
-Valuation: 300642.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69710</guid>
-      <title>[Pikes Peak Regional Building Department] 6648 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69710
-Issued: 2026-11-16
-Address: 6648 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925
-Contractor: MELODY HOMES, INC.
-Valuation: 405985.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69714</guid>
-      <title>[Pikes Peak Regional Building Department] 6640 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69714
-Issued: 2026-11-16
-Address: 6640 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925
-Contractor: MELODY HOMES, INC.
-Valuation: 485626.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69718</guid>
-      <title>[Pikes Peak Regional Building Department] 6632 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69718
-Issued: 2026-11-16
-Address: 6632 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925
-Contractor: MELODY HOMES, INC.
-Valuation: 384680.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69719</guid>
-      <title>[Pikes Peak Regional Building Department] 6619 DRAGONTAIL TER COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69719
-Issued: 2026-11-16
-Address: 6619 DRAGONTAIL TER COLORADO SPRINGS 80925
-Contractor: MELODY HOMES, INC.
-Valuation: 313324.0
+Address: 1000 SOFTWARE TESTING BLVD COLORADO SPRINGS 80910
+Contractor: RBDTEST-016
+Valuation: 185999.0
 Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1365,16 +1295,86 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69754</guid>
-      <title>[Pikes Peak Regional Building Department] 1000 SOFTWARE TESTING BLVD COLORADO SPRINGS 80910</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69719</guid>
+      <title>[Pikes Peak Regional Building Department] 6619 DRAGONTAIL TER COLORADO SPRINGS 80925</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q69754
+Permit: Q69719
 Issued: 2026-11-16
-Address: 1000 SOFTWARE TESTING BLVD COLORADO SPRINGS 80910
-Contractor: RBDTEST-016
-Valuation: 185999.0
+Address: 6619 DRAGONTAIL TER COLORADO SPRINGS 80925
+Contractor: MELODY HOMES, INC.
+Valuation: 313324.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69718</guid>
+      <title>[Pikes Peak Regional Building Department] 6632 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69718
+Issued: 2026-11-16
+Address: 6632 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925
+Contractor: MELODY HOMES, INC.
+Valuation: 384680.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69714</guid>
+      <title>[Pikes Peak Regional Building Department] 6640 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69714
+Issued: 2026-11-16
+Address: 6640 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925
+Contractor: MELODY HOMES, INC.
+Valuation: 485626.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69710</guid>
+      <title>[Pikes Peak Regional Building Department] 6648 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69710
+Issued: 2026-11-16
+Address: 6648 SPLIT MOUNTAIN DR COLORADO SPRINGS 80925
+Contractor: MELODY HOMES, INC.
+Valuation: 405985.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69708</guid>
+      <title>[Pikes Peak Regional Building Department] 6627 DRAGONTAIL TER COLORADO SPRINGS 80925</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69708
+Issued: 2026-11-16
+Address: 6627 DRAGONTAIL TER COLORADO SPRINGS 80925
+Contractor: MELODY HOMES, INC.
+Valuation: 300642.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69705</guid>
+      <title>[Pikes Peak Regional Building Department] 6635 DRAGONTAIL TER COLORADO SPRINGS 80925</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69705
+Issued: 2026-11-16
+Address: 6635 DRAGONTAIL TER COLORADO SPRINGS 80925
+Contractor: MELODY HOMES, INC.
+Valuation: 322624.0
 Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1407,44 +1407,16 @@ Units: </description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69414</guid>
-      <title>[Pikes Peak Regional Building Department] 13156 BLUFFPOINT DR PEYTON 80831</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69474</guid>
+      <title>[Pikes Peak Regional Building Department] 16763 MYSTIC CANYON DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q69414
+Permit: Q69474
 Issued: 2026-11-13
-Address: 13156 BLUFFPOINT DR PEYTON 80831
-Contractor: CAMPBELL HOMES LTD.
-Valuation: 741460.0
-Units: 1</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69425</guid>
-      <title>[Pikes Peak Regional Building Department] 9519 ALLOUCHE ST COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q69425
-Issued: 2026-11-13
-Address: 9519 ALLOUCHE ST COLORADO SPRINGS 80924
-Contractor: TOLL BROS., INC.
-Valuation: 967026.0
-Units: 1</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69448</guid>
-      <title>[Pikes Peak Regional Building Department] 10486 PLEIN AIR PL COLORADO SPRINGS 80924</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q69448
-Issued: 2026-11-13
-Address: 10486 PLEIN AIR PL COLORADO SPRINGS 80924
-Contractor: WEEKLEY HOMES LLC
-Valuation: 720662.0
+Address: 16763 MYSTIC CANYON DR MONUMENT 80132
+Contractor: MELODY HOMES, INC.
+Valuation: 550557.0
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1463,32 +1435,46 @@ Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69474</guid>
-      <title>[Pikes Peak Regional Building Department] 16763 MYSTIC CANYON DR MONUMENT 80132</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69448</guid>
+      <title>[Pikes Peak Regional Building Department] 10486 PLEIN AIR PL COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q69474
+Permit: Q69448
 Issued: 2026-11-13
-Address: 16763 MYSTIC CANYON DR MONUMENT 80132
-Contractor: MELODY HOMES, INC.
-Valuation: 550557.0
+Address: 10486 PLEIN AIR PL COLORADO SPRINGS 80924
+Contractor: WEEKLEY HOMES LLC
+Valuation: 720662.0
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69228</guid>
-      <title>[Pikes Peak Regional Building Department] 8729 POCATELLO TRL COLORADO SPRINGS 80908</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69425</guid>
+      <title>[Pikes Peak Regional Building Department] 9519 ALLOUCHE ST COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q69228
-Issued: 2026-11-12
-Address: 8729 POCATELLO TRL COLORADO SPRINGS 80908
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 752450.0
+Permit: Q69425
+Issued: 2026-11-13
+Address: 9519 ALLOUCHE ST COLORADO SPRINGS 80924
+Contractor: TOLL BROS., INC.
+Valuation: 967026.0
 Units: 1</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69414</guid>
+      <title>[Pikes Peak Regional Building Department] 13156 BLUFFPOINT DR PEYTON 80831</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q69414
+Issued: 2026-11-13
+Address: 13156 BLUFFPOINT DR PEYTON 80831
+Contractor: CAMPBELL HOMES LTD.
+Valuation: 741460.0
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q69278</guid>
@@ -1501,6 +1487,20 @@ Issued: 2026-11-12
 Address: 6812 SHIMMERING MOON LN COLORADO SPRINGS 80923
 Contractor: SKY VIEW HOMES OF COLORADO, INC
 Valuation: 850000.0
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69228</guid>
+      <title>[Pikes Peak Regional Building Department] 8729 POCATELLO TRL COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q69228
+Issued: 2026-11-12
+Address: 8729 POCATELLO TRL COLORADO SPRINGS 80908
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 752450.0
 Units: 1</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1603,14 +1603,42 @@ Units: </description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69105</guid>
-      <title>[Pikes Peak Regional Building Department] 9436 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69115</guid>
+      <title>[Pikes Peak Regional Building Department] 9503 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q69105
+Permit: Q69115
 Issued: 2026-11-11
-Address: 9436 RUSSEL GULCH DR COLORADO SPRINGS 80927
+Address: 9503 CLARKVILLE TRL COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 201217.0
+Units: 1</description>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69114</guid>
+      <title>[Pikes Peak Regional Building Department] 9511 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69114
+Issued: 2026-11-11
+Address: 9511 CLARKVILLE TRL COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 308420.0
+Units: 1</description>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69113</guid>
+      <title>[Pikes Peak Regional Building Department] 9448 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q69113
+Issued: 2026-11-11
+Address: 9448 RUSSEL GULCH DR COLORADO SPRINGS 80927
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 336996.0
 Units: 1</description>
@@ -1631,44 +1659,16 @@ Units: 1</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69113</guid>
-      <title>[Pikes Peak Regional Building Department] 9448 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69105</guid>
+      <title>[Pikes Peak Regional Building Department] 9436 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q69113
+Permit: Q69105
 Issued: 2026-11-11
-Address: 9448 RUSSEL GULCH DR COLORADO SPRINGS 80927
+Address: 9436 RUSSEL GULCH DR COLORADO SPRINGS 80927
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 336996.0
-Units: 1</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69114</guid>
-      <title>[Pikes Peak Regional Building Department] 9511 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69114
-Issued: 2026-11-11
-Address: 9511 CLARKVILLE TRL COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 308420.0
-Units: 1</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69115</guid>
-      <title>[Pikes Peak Regional Building Department] 9503 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69115
-Issued: 2026-11-11
-Address: 9503 CLARKVILLE TRL COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 201217.0
 Units: 1</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1743,20 +1743,6 @@ Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68444</guid>
-      <title>[Pikes Peak Regional Building Department] 6818 SHIMMERING MOON LN COLORADO SPRINGS 80923</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q68444
-Issued: 2026-11-06
-Address: 6818 SHIMMERING MOON LN COLORADO SPRINGS 80923
-Contractor: SKY VIEW HOMES OF COLORADO, INC
-Valuation: 850000.0
-Units: 1</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q68563</guid>
       <title>[Pikes Peak Regional Building Department] 8854 POCATELLO TRL COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1767,6 +1753,20 @@ Issued: 2026-11-06
 Address: 8854 POCATELLO TRL COLORADO SPRINGS 80908
 Contractor: VANTAGE HOMES CORP.
 Valuation: 901250.0
+Units: 1</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68444</guid>
+      <title>[Pikes Peak Regional Building Department] 6818 SHIMMERING MOON LN COLORADO SPRINGS 80923</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q68444
+Issued: 2026-11-06
+Address: 6818 SHIMMERING MOON LN COLORADO SPRINGS 80923
+Contractor: SKY VIEW HOMES OF COLORADO, INC
+Valuation: 850000.0
 Units: 1</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1785,20 +1785,6 @@ Units: 1</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68283</guid>
-      <title>[Pikes Peak Regional Building Department] 3378 ASPIRE DR COLORADO SPRINGS 80922</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q68283
-Issued: 2026-11-05
-Address: 3378 ASPIRE DR COLORADO SPRINGS 80922
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 276631.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q68295</guid>
       <title>[Pikes Peak Regional Building Department] 3382 ASPIRE DR COLORADO SPRINGS 80922</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1807,6 +1793,20 @@ Score: 20
 Permit: Q68295
 Issued: 2026-11-05
 Address: 3382 ASPIRE DR COLORADO SPRINGS 80922
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 276631.0
+Units: 1</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68283</guid>
+      <title>[Pikes Peak Regional Building Department] 3378 ASPIRE DR COLORADO SPRINGS 80922</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q68283
+Issued: 2026-11-05
+Address: 3378 ASPIRE DR COLORADO SPRINGS 80922
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 276631.0
 Units: 1</description>
@@ -1855,16 +1855,16 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68145</guid>
-      <title>[Pikes Peak Regional Building Department] 7590 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68153</guid>
+      <title>[Pikes Peak Regional Building Department] 630 MISTY PINES CIR WOODLAND PARK 80863</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q68145
+Permit: Q68153
 Issued: 2026-11-04
-Address: 7590 ALMOND WOOD LOOP COLORADO SPRINGS 80908
-Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
-Valuation: 565775.0
+Address: 630 MISTY PINES CIR WOODLAND PARK 80863
+Contractor: SCOTT HOMES LTD DESIGNERS &amp; BUILDERS
+Valuation: 756847.0
 Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1883,16 +1883,16 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68153</guid>
-      <title>[Pikes Peak Regional Building Department] 630 MISTY PINES CIR WOODLAND PARK 80863</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68145</guid>
+      <title>[Pikes Peak Regional Building Department] 7590 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
-Permit: Q68153
+Permit: Q68145
 Issued: 2026-11-04
-Address: 630 MISTY PINES CIR WOODLAND PARK 80863
-Contractor: SCOTT HOMES LTD DESIGNERS &amp; BUILDERS
-Valuation: 756847.0
+Address: 7590 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
 Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1911,20 +1911,6 @@ Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67875</guid>
-      <title>[Pikes Peak Regional Building Department] 9545 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q67875
-Issued: 2026-11-03
-Address: 9545 RUSSEL GULCH DR COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 640344.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q67882</guid>
       <title>[Pikes Peak Regional Building Department] 9533 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1939,16 +1925,30 @@ Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67862</guid>
-      <title>[Pikes Peak Regional Building Department] 4900 EDDLEMAN CT COLORADO SPRINGS 80925</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67875</guid>
+      <title>[Pikes Peak Regional Building Department] 9545 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: Q67875
+Issued: 2026-11-03
+Address: 9545 RUSSEL GULCH DR COLORADO SPRINGS 80927
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 640344.0
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67908</guid>
+      <title>[Pikes Peak Regional Building Department] 16840 BLUEBERRY LN MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q67862
+Permit: Q67908
 Issued: 2026-11-03
-Address: 4900 EDDLEMAN CT COLORADO SPRINGS 80925
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 473452.0
+Address: 16840 BLUEBERRY LN MONUMENT 80132
+Contractor: MERITAGE HOMES OF COLORADO, INC.
+Valuation: 369631.0
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1967,16 +1967,16 @@ Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67908</guid>
-      <title>[Pikes Peak Regional Building Department] 16840 BLUEBERRY LN MONUMENT 80132</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67862</guid>
+      <title>[Pikes Peak Regional Building Department] 4900 EDDLEMAN CT COLORADO SPRINGS 80925</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q67908
+Permit: Q67862
 Issued: 2026-11-03
-Address: 16840 BLUEBERRY LN MONUMENT 80132
-Contractor: MERITAGE HOMES OF COLORADO, INC.
-Valuation: 369631.0
+Address: 4900 EDDLEMAN CT COLORADO SPRINGS 80925
+Contractor: CLAYTON PROPERTIES GROUP, INC.
+Valuation: 473452.0
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2037,20 +2037,6 @@ Units: </description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67638</guid>
-      <title>[Pikes Peak Regional Building Department] 11276 CYPRESS MEADOW DR PEYTON 80831</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q67638
-Issued: 2026-11-02
-Address: 11276 CYPRESS MEADOW DR PEYTON 80831
-Contractor: CAMPBELL HOMES LTD.
-Valuation: 863374.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q67737</guid>
       <title>[Pikes Peak Regional Building Department] 505 HIDDEN VALLEY RD COLORADO SPRINGS 80919</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -2065,30 +2051,30 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67696</guid>
-      <title>[Pikes Peak Regional Building Department] 3584 EVELYN LN COLORADO SPRINGS 80907</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67638</guid>
+      <title>[Pikes Peak Regional Building Department] 11276 CYPRESS MEADOW DR PEYTON 80831</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q67696
+Score: 25
+Permit: Q67638
 Issued: 2026-11-02
-Address: 3584 EVELYN LN COLORADO SPRINGS 80907
-Contractor: MELODY HOMES, INC.
-Valuation: 320595.0
+Address: 11276 CYPRESS MEADOW DR PEYTON 80831
+Contractor: CAMPBELL HOMES LTD.
+Valuation: 863374.0
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67697</guid>
-      <title>[Pikes Peak Regional Building Department] 3578 EVELYN LN COLORADO SPRINGS 80907</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67771</guid>
+      <title>[Pikes Peak Regional Building Department] 1631 BERGLIND RD COLORADO SPRINGS 80920</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q67697
+Permit: Q67771
 Issued: 2026-11-02
-Address: 3578 EVELYN LN COLORADO SPRINGS 80907
-Contractor: MELODY HOMES, INC.
-Valuation: 298275.0
+Address: 1631 BERGLIND RD COLORADO SPRINGS 80920
+Contractor: BOB MCGRATH CONSTRUCTION LLC
+Valuation: 316536.0
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2107,16 +2093,30 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67771</guid>
-      <title>[Pikes Peak Regional Building Department] 1631 BERGLIND RD COLORADO SPRINGS 80920</title>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67697</guid>
+      <title>[Pikes Peak Regional Building Department] 3578 EVELYN LN COLORADO SPRINGS 80907</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q67771
+Permit: Q67697
 Issued: 2026-11-02
-Address: 1631 BERGLIND RD COLORADO SPRINGS 80920
-Contractor: BOB MCGRATH CONSTRUCTION LLC
-Valuation: 316536.0
+Address: 3578 EVELYN LN COLORADO SPRINGS 80907
+Contractor: MELODY HOMES, INC.
+Valuation: 298275.0
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67696</guid>
+      <title>[Pikes Peak Regional Building Department] 3584 EVELYN LN COLORADO SPRINGS 80907</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q67696
+Issued: 2026-11-02
+Address: 3584 EVELYN LN COLORADO SPRINGS 80907
+Contractor: MELODY HOMES, INC.
+Valuation: 320595.0
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
