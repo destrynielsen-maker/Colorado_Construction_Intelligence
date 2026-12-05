@@ -341,6 +341,34 @@ Units: </description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-10575</guid>
+      <title>[Douglas County] 8052 STEWART PEAK PL, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10575%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10575
+Issued: 2026-12-02
+Address: 8052 STEWART PEAK PL, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 475106.625
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-05373</guid>
+      <title>[Douglas County] 8411 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-05373%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-05373
+Issued: 2026-12-02
+Address: 8411 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 435119.125
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71449</guid>
       <title>[Pikes Peak Regional Building Department] 9549 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -411,6 +439,20 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-10994</guid>
+      <title>[Douglas County] 11182 SPEARHEAD PL, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10994%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-10994
+Issued: 2026-12-01
+Address: 11182 SPEARHEAD PL, PARKER CO 80138
+Contractor: 
+Valuation: 520502.5
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2622882-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1483-HU-2021 ELEV-B GFA-60K AC CKTP-45K WH-160K WC-3 BSMT-NONE CS/FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -436,6 +478,48 @@ Address: 22486 E 7TH PL
 Contractor: 
 Valuation: 160335.0
 Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09853</guid>
+      <title>[Douglas County] 8542 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09853%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09853
+Issued: 2026-12-01
+Address: 8542 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 370196.625
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09820</guid>
+      <title>[Douglas County] 8580 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09820%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09820
+Issued: 2026-12-01
+Address: 8580 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 310464.65625
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08903</guid>
+      <title>[Douglas County] 8005 TRINITY PEAK LN, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08903%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08903
+Issued: 2026-12-01
+Address: 8005 TRINITY PEAK LN, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 360309.625
+Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -579,6 +663,20 @@ Units: </description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-10704</guid>
+      <title>[Douglas County] 9719 PEAKBRIGHT CIR, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10704%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10704
+Issued: 2026-11-30
+Address: 9719 PEAKBRIGHT CIR, LITTLETON CO 80125
+Contractor: 
+Valuation: 322969.90625
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71036</guid>
       <title>[Pikes Peak Regional Building Department] 16735 HAPPY LANDING DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -589,6 +687,20 @@ Issued: 2026-11-25
 Address: 16735 HAPPY LANDING DR MONUMENT 80132
 Contractor: NEWERA CONSTRUCTION, LLC
 Valuation: 5000000.0
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10916</guid>
+      <title>[Douglas County] 13740 SKY POND WAY, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10916%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10916
+Issued: 2026-11-25
+Address: 13740 SKY POND WAY, PARKER CO 80138
+Contractor: 
+Valuation: 369053.53125
 Units: 1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -971,6 +1083,34 @@ Units: </description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-10122</guid>
+      <title>[Douglas County] 8742 BUTTONWILLOW DR, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10122%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10122
+Issued: 2026-11-20
+Address: 8742 BUTTONWILLOW DR, LITTLETON CO 80125
+Contractor: 
+Valuation: 353052.875
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09532</guid>
+      <title>[Douglas County] 8691 GOLDEN HOUR WAY, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09532%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09532
+Issued: 2026-11-20
+Address: 8691 GOLDEN HOUR WAY, LITTLETON CO 80125
+Contractor: 
+Valuation: 292445.09375
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70277</guid>
       <title>[Pikes Peak Regional Building Department] 10741 HUDSON YARD DR COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1023,6 +1163,62 @@ Issued: 2026-11-19
 Address: 10476 PLEIN AIR PL COLORADO SPRINGS 80924
 Contractor: WEEKLEY HOMES LLC
 Valuation: 879944.0
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09834</guid>
+      <title>[Douglas County] 8554 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09834%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09834
+Issued: 2026-11-19
+Address: 8554 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 249895.296875
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09823</guid>
+      <title>[Douglas County] 11065 DALEY CIR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09823%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09823
+Issued: 2026-11-19
+Address: 11065 DALEY CIR, PARKER CO 80134
+Contractor: 
+Valuation: 250000
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09511</guid>
+      <title>[Douglas County] 4094 BUTTONGRASS TRL, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09511%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09511
+Issued: 2026-11-19
+Address: 4094 BUTTONGRASS TRL, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 348729.46875
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-04933</guid>
+      <title>[Douglas County] 1631 CASTLE POINTE DR, CASTLE ROCK CO 80104</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-04933%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-04933
+Issued: 2026-11-19
+Address: 1631 CASTLE POINTE DR, CASTLE ROCK CO 80104
+Contractor: 
+Valuation: 154099.671875
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1155,6 +1351,20 @@ Units: </description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-05892</guid>
+      <title>[Douglas County] 8072 TRINITY PEAK PT, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-05892%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-05892
+Issued: 2026-11-18
+Address: 8072 TRINITY PEAK PT, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 356769.875
+Units: 1</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q69922</guid>
       <title>[Pikes Peak Regional Building Department] 4816 TRUSCOTT RD COLORADO SPRINGS 80925</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1249,6 +1459,48 @@ Issued: 2026-11-17
 Address: 9499 CLARKVILLE TRL COLORADO SPRINGS 80927
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 308420.0
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10646</guid>
+      <title>[Douglas County] 4547 TAPERED CT, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10646%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10646
+Issued: 2026-11-17
+Address: 4547 TAPERED CT, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 409165.59375
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10597</guid>
+      <title>[Douglas County] 3632 TRACTION PL, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10597%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10597
+Issued: 2026-11-17
+Address: 3632 TRACTION PL, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 452622.90625
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10452</guid>
+      <title>[Douglas County] 10545 SAINT MARY ST, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10452%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10452
+Issued: 2026-11-17
+Address: 10545 SAINT MARY ST, PARKER CO 80138
+Contractor: 
+Valuation: 369356.15625
 Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1407,6 +1659,20 @@ Units: </description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-10124</guid>
+      <title>[Douglas County] 3409 FERVID ST, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10124%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10124
+Issued: 2026-11-16
+Address: 3409 FERVID ST, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 242681.15625
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q69474</guid>
       <title>[Pikes Peak Regional Building Department] 16763 MYSTIC CANYON DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1473,6 +1739,76 @@ Issued: 2026-11-13
 Address: 13156 BLUFFPOINT DR PEYTON 80831
 Contractor: CAMPBELL HOMES LTD.
 Valuation: 741460.0
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-05606</guid>
+      <title>[Douglas County] 11233 GRANT RD, FRANKTOWN CO 80116</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-05606%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-05606
+Issued: 2026-11-13
+Address: 11233 GRANT RD, FRANKTOWN CO 80116
+Contractor: 
+Valuation: 520050.09375
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10610</guid>
+      <title>[Douglas County] 8581 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10610%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10610
+Issued: 2026-11-13
+Address: 8581 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 281284.84375
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09570</guid>
+      <title>[Douglas County] 8485 SIMLA WAY, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09570%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09570
+Issued: 2026-11-13
+Address: 8485 SIMLA WAY, LITTLETON CO 80125
+Contractor: 
+Valuation: 448280.75
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-07794</guid>
+      <title>[Douglas County] 3500 VARDA CT, CASTLE ROCK CO 80109</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07794%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-07794
+Issued: 2026-11-13
+Address: 3500 VARDA CT, CASTLE ROCK CO 80109
+Contractor: 
+Valuation: 341921.84375
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-07773</guid>
+      <title>[Douglas County] 5291 COMANCHE DR, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07773%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-07773
+Issued: 2026-11-13
+Address: 5291 COMANCHE DR, LARKSPUR CO 80118
+Contractor: 
+Valuation: 411786.28125
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1603,6 +1939,20 @@ Units: </description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-09757</guid>
+      <title>[Douglas County] 4129 DESCENT ST, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09757%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09757
+Issued: 2026-11-12
+Address: 4129 DESCENT ST, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 310941.40625
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q69115</guid>
       <title>[Pikes Peak Regional Building Department] 9503 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1687,6 +2037,20 @@ Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-09630</guid>
+      <title>[Douglas County] 5447 REMUDA RANCH PKWY, SEDALIA CO 80135</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09630%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-09630
+Issued: 2026-11-10
+Address: 5447 REMUDA RANCH PKWY, SEDALIA CO 80135
+Contractor: 
+Valuation: 506016.25
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2665104-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-149.2483-WM-2021 ELEV- A GFA-80K AC FPL-25K CKTOP-15K WH-200K WC-3.5 FINISHED BSMT-FULL FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -1712,6 +2076,34 @@ Address: 5289 N DENALI BLVD
 Contractor: 
 Valuation: 262185.0
 Units: </description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10205</guid>
+      <title>[Douglas County] 6031 MOXIE CIR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10205%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10205
+Issued: 2026-11-10
+Address: 6031 MOXIE CIR, PARKER CO 80134
+Contractor: 
+Valuation: 250548.734375
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09683</guid>
+      <title>[Douglas County] 3525 RECESS LN, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09683%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09683
+Issued: 2026-11-10
+Address: 3525 RECESS LN, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 316214.28125
+Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1743,6 +2135,20 @@ Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-07544</guid>
+      <title>[Douglas County] 3223 FERVID ST, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07544%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-07544
+Issued: 2026-11-09
+Address: 3223 FERVID ST, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 401463.96875
+Units: 1</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q68563</guid>
       <title>[Pikes Peak Regional Building Department] 8854 POCATELLO TRL COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1767,6 +2173,34 @@ Issued: 2026-11-06
 Address: 6818 SHIMMERING MOON LN COLORADO SPRINGS 80923
 Contractor: SKY VIEW HOMES OF COLORADO, INC
 Valuation: 850000.0
+Units: 1</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09558</guid>
+      <title>[Douglas County] 11377 SPEARHEAD PL, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09558%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09558
+Issued: 2026-11-06
+Address: 11377 SPEARHEAD PL, PARKER CO 80138
+Contractor: 
+Valuation: 371132.15625
+Units: 1</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09556</guid>
+      <title>[Douglas County] 13710 PAGODA DR, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09556%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09556
+Issued: 2026-11-06
+Address: 13710 PAGODA DR, PARKER CO 80138
+Contractor: 
+Valuation: 370959
 Units: 1</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1893,6 +2327,34 @@ Issued: 2026-11-04
 Address: 7590 ALMOND WOOD LOOP COLORADO SPRINGS 80908
 Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
 Valuation: 565775.0
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-03958</guid>
+      <title>[Douglas County] 2649 PONDEROSA RD, FRANKTOWN CO 80116</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-03958%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-03958
+Issued: 2026-11-04
+Address: 2649 PONDEROSA RD, FRANKTOWN CO 80116
+Contractor: 
+Valuation: 565791.75
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09672</guid>
+      <title>[Douglas County] 8637 YELLOWCRESS ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09672%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09672
+Issued: 2026-11-04
+Address: 8637 YELLOWCRESS ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 317897.375
 Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2037,6 +2499,20 @@ Units: </description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-08406</guid>
+      <title>[Douglas County] 8755 BUTTONWILLOW DR, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08406%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08406
+Issued: 2026-11-03
+Address: 8755 BUTTONWILLOW DR, LITTLETON CO 80125
+Contractor: 
+Valuation: 325051.3125
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q67737</guid>
       <title>[Pikes Peak Regional Building Department] 505 HIDDEN VALLEY RD COLORADO SPRINGS 80919</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -2121,6 +2597,20 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-09254</guid>
+      <title>[Douglas County] 14854 PERRY PARK RD, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09254%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-09254
+Issued: 2026-11-02
+Address: 14854 PERRY PARK RD, LARKSPUR CO 80118
+Contractor: 
+Valuation: 666028.75
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2658052-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2140-HR-2021 ELEV- FH GFA-72K AC WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2191,6 +2681,34 @@ Units: </description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-09676</guid>
+      <title>[Douglas County] 6974 PERRY PARK RD, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09676%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09676
+Issued: 2026-11-02
+Address: 6974 PERRY PARK RD, LARKSPUR CO 80118
+Contractor: 
+Valuation: 411698.59375
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-06788</guid>
+      <title>[Douglas County] 5437 FREDDYS TRL, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-06788%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-06788
+Issued: 2026-10-30
+Address: 5437 FREDDYS TRL, PARKER CO 80134
+Contractor: 
+Valuation: 488192.625
+Units: 1</description>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2656598-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-BURKLEE-OR-2021 ELEV-MC MODERN GFA-97K AC FPL-35K CKTP-65K WH-200K WC-4 UNFIN BSMT-FULL FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2233,6 +2751,34 @@ Units: </description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-08628</guid>
+      <title>[Douglas County] 11000 STATE HIGHWAY 83, FRANKTOWN CO 80116</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08628%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08628
+Issued: 2026-10-29
+Address: 11000 STATE HIGHWAY 83, FRANKTOWN CO 80116
+Contractor: 
+Valuation: 199780.703125
+Units: 1</description>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09312</guid>
+      <title>[Douglas County] 8654 YELLOWCRESS ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09312%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-09312
+Issued: 2026-10-28
+Address: 8654 YELLOWCRESS ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 551059.25
+Units: 1</description>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2660149-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DWH-B986-AH-2021 ELEV-C (2)GFA-110K/45K (2)AC WH-180K WC-6 FIN BSMT-FULL FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2261,6 +2807,118 @@ Units: </description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-09937</guid>
+      <title>[Douglas County] 13895 SKY POND ST, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09937%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09937
+Issued: 2026-10-27
+Address: 13895 SKY POND ST, PARKER CO 80138
+Contractor: 
+Valuation: 382546.21875
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09898</guid>
+      <title>[Douglas County] 6262 BRIO LN, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09898%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09898
+Issued: 2026-10-27
+Address: 6262 BRIO LN, PARKER CO 80134
+Contractor: 
+Valuation: 246840.609375
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09896</guid>
+      <title>[Douglas County] 6275 BRIO LN, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09896%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09896
+Issued: 2026-10-27
+Address: 6275 BRIO LN, PARKER CO 80134
+Contractor: 
+Valuation: 260100.1875
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09895</guid>
+      <title>[Douglas County] 6115 MOXIE CIR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09895%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09895
+Issued: 2026-10-27
+Address: 6115 MOXIE CIR, PARKER CO 80134
+Contractor: 
+Valuation: 241749.921875
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09882</guid>
+      <title>[Douglas County] 8568 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09882%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09882
+Issued: 2026-10-27
+Address: 8568 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 370196.625
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09263</guid>
+      <title>[Douglas County] 1998 MOUNTAIN RANCH RD, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09263%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09263
+Issued: 2026-10-27
+Address: 1998 MOUNTAIN RANCH RD, LARKSPUR CO 80118
+Contractor: 
+Valuation: 391972.0625
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08766</guid>
+      <title>[Douglas County] 7808 MAJESTIC SKY DR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08766%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08766
+Issued: 2026-10-27
+Address: 7808 MAJESTIC SKY DR, PARKER CO 80134
+Contractor: 
+Valuation: 369301.15625
+Units: 1</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08714</guid>
+      <title>[Douglas County] 5183 SOLEDAD CIR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08714%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08714
+Issued: 2026-10-26
+Address: 5183 SOLEDAD CIR, PARKER CO 80134
+Contractor: 
+Valuation: 481643.625
+Units: 1</description>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2660658-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-239.2390-MC-2021 ELEV-A GFA -79K AC CKTP-15K WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2287,6 +2945,20 @@ Contractor:
 Valuation: 333165.0
 Units: </description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09554</guid>
+      <title>[Douglas County] 13701 MAHANA CT, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09554%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-09554
+Issued: 2026-10-22
+Address: 13701 MAHANA CT, PARKER CO 80138
+Contractor: 
+Valuation: 516568.3125
+Units: 1</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2660688-000-00</guid>
@@ -2328,6 +3000,34 @@ Address: 1654 S HALEYVILLE ST
 Contractor: 
 Valuation: 145110.0
 Units: </description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09606</guid>
+      <title>[Douglas County] 11238 AMBER LIGHT TRL, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09606%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09606
+Issued: 2026-10-22
+Address: 11238 AMBER LIGHT TRL, LITTLETON CO 80125
+Contractor: 
+Valuation: 314235.03125
+Units: 1</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09588</guid>
+      <title>[Douglas County] 9727 PEAKBRIGHT CIR, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09588%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09588
+Issued: 2026-10-22
+Address: 9727 PEAKBRIGHT CIR, LITTLETON CO 80125
+Contractor: 
+Valuation: 322986.5
+Units: 1</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2401,6 +3101,34 @@ Units: </description>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-08220</guid>
+      <title>[Douglas County] 8053 STEWART PEAK PL, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08220%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08220
+Issued: 2026-10-16
+Address: 8053 STEWART PEAK PL, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 478929.84375
+Units: 1</description>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08126</guid>
+      <title>[Douglas County] 4165 DESCENT ST, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08126%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08126
+Issued: 2026-10-16
+Address: 4165 DESCENT ST, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 310941.40625
+Units: 1</description>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2659426-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1932-GV-2021 ELEV-BT 4 GFA-30K AC WH ELEC WC-3 BSMT-NONE CS/FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2441,6 +3169,20 @@ Contractor:
 Valuation: 232890.0
 Units: </description>
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09300</guid>
+      <title>[Douglas County] 8645 YELLOWCRESS ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09300%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-09300
+Issued: 2026-10-14
+Address: 8645 YELLOWCRESS ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 554770.1875
+Units: 1</description>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2659085-000-00</guid>
@@ -2541,6 +3283,48 @@ Units: </description>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-09360</guid>
+      <title>[Douglas County] 6085 MOXIE CIR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09360%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09360
+Issued: 2026-10-12
+Address: 6085 MOXIE CIR, PARKER CO 80134
+Contractor: 
+Valuation: 228675.921875
+Units: 1</description>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09324</guid>
+      <title>[Douglas County] 7155 YELLOWCRESS PT, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09324%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09324
+Issued: 2026-10-12
+Address: 7155 YELLOWCRESS PT, LITTLETON CO 80125
+Contractor: 
+Valuation: 359520.8125
+Units: 1</description>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-02869</guid>
+      <title>[Douglas County] 425 CASTLEWOOD CANYON RD, FRANKTOWN CO 80116</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-02869%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-02869
+Issued: 2026-10-09
+Address: 425 CASTLEWOOD CANYON RD, FRANKTOWN CO 80116
+Contractor: 
+Valuation: 587828.125
+Units: 1</description>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2658264-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED BLH-2418-WI-2021 ELEV-B GFA-70K AC-1 WH-99K WC-3 BSMT-NONE CS/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2583,6 +3367,48 @@ Units: </description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-08259</guid>
+      <title>[Douglas County] 4230 HEADLAMP CT, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08259%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08259
+Issued: 2026-10-09
+Address: 4230 HEADLAMP CT, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 322744.34375
+Units: 1</description>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08225</guid>
+      <title>[Douglas County] 8058 GOLDEN BEAR LN, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08225%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08225
+Issued: 2026-10-09
+Address: 8058 GOLDEN BEAR LN, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 366218.25
+Units: 1</description>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-07737</guid>
+      <title>[Douglas County] 3404 FERVID ST, CASTLE ROCK CO 80108</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07737%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-07737
+Issued: 2026-10-09
+Address: 3404 FERVID ST, CASTLE ROCK CO 80108
+Contractor: 
+Valuation: 311023.53125
+Units: 1</description>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2658159-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DWH-B986-AH-2021 ELEV-C (2)GFA-45K/110K (2)AC WH-180K WC-5 FULL FIN BSMT FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2611,6 +3437,48 @@ Units: </description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-08959</guid>
+      <title>[Douglas County] 8705 GOLDEN HOUR WAY, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08959%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08959
+Issued: 2026-10-08
+Address: 8705 GOLDEN HOUR WAY, LITTLETON CO 80125
+Contractor: 
+Valuation: 305497.1875
+Units: 1</description>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09091</guid>
+      <title>[Douglas County] 8656 LEAF SEDGE LN, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09091%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09091
+Issued: 2026-10-06
+Address: 8656 LEAF SEDGE LN, LITTLETON CO 80125
+Contractor: 
+Valuation: 281284.84375
+Units: 1</description>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08710</guid>
+      <title>[Douglas County] 6343 BRIO LN, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08710%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08710
+Issued: 2026-10-06
+Address: 6343 BRIO LN, PARKER CO 80134
+Contractor: 
+Valuation: 232230.046875
+Units: 1</description>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2654268-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-139CO-GV-2021 ELEV-E GFA-60K AC WH-ELEC WC-3 BSMT-NONE RAFT/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2637,874 +3505,6 @@ Contractor:
 Valuation: 204120.0
 Units: </description>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654264-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-138CO-GV-2021 ELEV-D GFA-40K AC WH-ELEC WC-3 BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654264-000-00
-Issued: 2026-10-05
-Address: 3980 N TEMPE ST
-Contractor: 
-Valuation: 153720.0
-Units: </description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654262-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-136CO-GV-2021 ELEV-D GFA-40K AC WH-ELEC WC-3 BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654262-000-00
-Issued: 2026-10-05
-Address: 3972 N TEMPE ST
-Contractor: 
-Valuation: 150780.0
-Units: </description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654261-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-136CO-GV-2021 ELEV-E GFA-40K AC WH-ELEC WC-3 BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654261-000-00
-Issued: 2026-10-05
-Address: 3970 N TEMPE ST
-Contractor: 
-Valuation: 151410.0
-Units: </description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654259-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-125-GV-2021 ELEV-A GFA-27K AC WH-ELEC WC-3 BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654259-000-00
-Issued: 2026-10-05
-Address: 3962 N TEMPE ST
-Contractor: 
-Valuation: 141540.0
-Units: </description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656997-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED RIC-D250-AH-2021 ELEV-B GFA-60K/40K AC(2) FPL-25K CKTOP-25K WH-30K SUNROOM-192SF WC-4 FIN GL BSMT-FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656997-000-00
-Issued: 2026-10-02
-Address: 24861 E 46TH AVE
-Contractor: 
-Valuation: 384930.0
-Units: </description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656974-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED RIC-D250-AH-2021 ELEV-B GFA-60K/40K AC(2) FPL-25K CKTOP-25K WH-30K SUNROOM-192FT WC-3 UNFIN WLKOUT BSMT-FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656974-000-00
-Issued: 2026-10-02
-Address: 24601 E 46TH AVE
-Contractor: 
-Valuation: 288750.0
-Units: </description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656818-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-224.2138-WI-2021 ELEV-B GFA-77K AC WH-200K WC-2.5 BSMT-NONE-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656818-000-00
-Issued: 2026-10-02
-Address: 5206 N ELK ST
-Contractor: 
-Valuation: 224490.0
-Units: </description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656215-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-224.2138-WI-2021 ELEV-A GFA-79K AC FPL-25K CKTOP-15K BBQ-10K WH-200K WC-3.5 FULL FIN BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656215-000-00
-Issued: 2026-10-02
-Address: 24202 E 52ND DR
-Contractor: 
-Valuation: 309750.0
-Units: </description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656638-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED BLH-2606-WI-2021 ELEV-A GFA-68K AC WH-99K WC-4 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656638-000-00
-Issued: 2026-10-01
-Address: 5377 N FLAT ROCK WAY
-Contractor: 
-Valuation: 273630.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656336-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED BLH-2254-WI-2021 ELEV-B GFA-72K AC WH-99K WC-3 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656336-000-00
-Issued: 2026-10-01
-Address: 5387 N FLAT ROCK WAY
-Contractor: 
-Valuation: 236670.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656306-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-2709-OR-2021 ELEV- B GFA-60K/80K AC-2 FPL1-45K CKTOP-65K WH-199K WC-3 UNFINISHED WALKOUT BSMT-FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656306-000-00
-Issued: 2026-10-01
-Address: 7836 S DEER PARK ST
-Contractor: 
-Valuation: 284445.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646310-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2209-HR-2021 ELEV-FH GS HEAT PUMP (2)GFA-47K/38K (2)AC WH-ELEC WC-4 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646310-000-00
-Issued: 2026-10-01
-Address: 2356 S HALEYVILLE WAY
-Contractor: 
-Valuation: 234675.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646178-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2140-HR-2021 ELEV-CR GFA-72K AC WH-ELEC WC-3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646178-000-00
-Issued: 2026-10-01
-Address: 2421 S HALEYVILLE WAY
-Contractor: 
-Valuation: 224385.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646177-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2379-HR-2021 ELEV-FH GFA-60K AC WH-ELEC WC-3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646177-000-00
-Issued: 2026-10-01
-Address: 2441 S HALEYVILLE WAY
-Contractor: 
-Valuation: 249480.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646176-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2763-HR-2021 ELEV-FH GFA-48K/50K (2)AC WH-ELEC WC-4 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646176-000-00
-Issued: 2026-10-01
-Address: 2406 S GRAND BAKER ST
-Contractor: 
-Valuation: 290955.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646175-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2140-HR-2021 ELEV-CR GFA-72K AC WH-ELEC WC-3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646175-000-00
-Issued: 2026-10-01
-Address: 2414 S GOLD BUG ST
-Contractor: 
-Valuation: 224385.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646174-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-1814-HR-2021 ELEV-FH GFA-53K AC WH-ELEC WC-3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646174-000-00
-Issued: 2026-10-01
-Address: 2424 S GOLD BUG ST
-Contractor: 
-Valuation: 188580.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646171-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2578-HR-2021 ELEV-FH GFA-46K/47K AC (2) WH-ELEC WC-4 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646171-000-00
-Issued: 2026-10-01
-Address: 2405 S GRAND BAKER ST
-Contractor: 
-Valuation: 273420.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646170-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-1974-HR-2021 ELEV-CR GFA-59K AC WH-ELEC WC-2 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646170-000-00
-Issued: 2026-10-01
-Address: 2396 S GRAND BAKER ST
-Contractor: 
-Valuation: 207270.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646169-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2763-HR-2021 ELEV-CR GFA-48K/50K (2)AC  WH-ELEC  WC-4 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646169-000-00
-Issued: 2026-10-01
-Address: 2395 S GRAND BAKER ST
-Contractor: 
-Valuation: 290955.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646164-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-1360-HR-2021 ELEV-CR GFA-ELEC HP AC WH-ELEC WC- 3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646164-000-00
-Issued: 2026-10-01
-Address: 2354 S HALEYVILLE WAY
-Contractor: 
-Valuation: 144900.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2646161-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-1868-HR-2021 ELEV-HC GFA-40K/38K (2)AC WH-ELEC  WC-3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2646161-000-00
-Issued: 2026-10-01
-Address: 2352 S HALEYVILLE WAY
-Contractor: 
-Valuation: 196140.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2626475-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-5012-AH-2021 ELEV-B GFA-80K/40K AC CKTOP-19K WH-199K OVEN-33K WC-5.5 FULL FIN BSMT-FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2626475-000-00
-Issued: 2026-10-01
-Address: 3476 N FLAT ROCK CT
-Contractor: 
-Valuation: 384930.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2615672-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED NHC-3504-HT-2021 ELEV-B GFA-60K AC WH-199K GAS RANGE BTU-68K WC-2.5 BSMT-NONE CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2615672-000-00
-Issued: 2026-10-01
-Address: 2205 S JAMESTOWN ST
-Contractor: 
-Valuation: 220395.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2561316-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED EPI-2215 BLD2-WI-2021 ELEV-B GFA-60K AC WH-199K WC-2.5 BSMT-NONE CS/SOG**SITE PLAN APPROVED AFTER 6/1/07**</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 25-2561316-000-00
-Issued: 2026-10-01
-Address: 24296 E 53RD DR
-Contractor: 
-Valuation: 267225.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2561314-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED EPI-2214 BLD2-WI-2021 ELEV-B GFA-60K AC WH-199K WC-2.5 BSMT-NONE-CS/FTG/SOG**SITE PLAN APPROVED AFTER 6/1/07**</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 25-2561314-000-00
-Issued: 2026-10-01
-Address: 24286 E 53RD DR
-Contractor: 
-Valuation: 240870.0
-Units: </description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652943-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-5016-AH-2021 ELEV-C GFA-60K/60K (2)AC FPL-25K CKTOP-19K WH-199K OVEN-33K WC-4.5 FULL UNFIN BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652943-000-00
-Issued: 2026-09-30
-Address: 3485 N FLAT ROCK CT
-Contractor: 
-Valuation: 405510.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652311-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-2805-PP-2021 ELEV-B GFA-60K AC FPL-50K WH-199K WC-2.5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652311-000-00
-Issued: 2026-09-30
-Address: 20414 E 57TH AVE
-Contractor: 
-Valuation: 226275.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652281-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-3508-AH-2021 ELEV-B GFA-60K AC CKTP-15K WH-199K OVEN-27K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652281-000-00
-Issued: 2026-09-30
-Address: 24482 E 34TH AVE
-Contractor: 
-Valuation: 308700.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652279-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-3503-AH-2021 ELEV-B GFA-80K AC CKTP-19K WH-199K OVEN-33K WC=2.5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652279-000-00
-Issued: 2026-09-30
-Address: 24521 E 33RD DR
-Contractor: 
-Valuation: 243285.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652278-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-3504-AH-2021 ELEV-C GFA-100K AC FPL-25K CKTP-15K WH-199K OVEN-27K WC-4.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652278-000-00
-Issued: 2026-09-30
-Address: 24541 E 33RD DR
-Contractor: 
-Valuation: 368655.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2642786-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED WLH-HAYDEN-AH-2021 ELEV-A GFA-88K AC CKTOP-52K WH-200K WC-3 FULL UNFIN FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2642786-000-00
-Issued: 2026-09-30
-Address: 3201 N ELK WAY
-Contractor: 
-Valuation: 231840.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2636485-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TAY-CELESTE-AH-2021 ELEV-B GFA-66K AC CKTP-52K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2636485-000-00
-Issued: 2026-09-30
-Address: 3255 N CATAWBA WAY
-Contractor: 
-Valuation: 168630.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654889-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-3453-OR-2021 ELEV-A GFA-52K/42K AC-2 FPL-45K CKTOP-65K WH-199K WC-4 UNFIN BSMT- FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654889-000-00
-Issued: 2026-09-28
-Address: 28744 E CANYON PL
-Contractor: 
-Valuation: 362565.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654887-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-1961-OR-2021 ELEV-B GFA-46K AC FPL-45K CKTP-65K WH-199K WC-2 UNFIN BSMT- FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654887-000-00
-Issued: 2026-09-28
-Address: 28764 E CANYON PL
-Contractor: 
-Valuation: 205065.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654886-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-4232-OR-2021 ELEV-A (2)GFA-64K/46K (2)AC FPL-45K CKTP-65K WH-199K WC-4 UNFIN BSMT-WALKOUT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654886-000-00
-Issued: 2026-09-28
-Address: 7846 S DEER PARK ST
-Contractor: 
-Valuation: 444360.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654878-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-2691-OR-2021 ELEV-A GFA-41K AC FPL-45K CKTP-65K WH-199K WC-3 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654878-000-00
-Issued: 2026-09-28
-Address: 28784 E CANYON PL
-Contractor: 
-Valuation: 282555.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2654786-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-2519-OR-2021 ELEV-C GFA-40K AC FPL-45K CKTP-65K WH-199K WC-3 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2654786-000-00
-Issued: 2026-09-28
-Address: 28774 E CANYON PL
-Contractor: 
-Valuation: 264495.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2634662-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-MC211-WI-2021 ELEV-B GFA-31K AC CKTP-65K WH-180K WC-3 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2634662-000-00
-Issued: 2026-09-28
-Address: 4732 N WENATCHEE CT
-Contractor: 
-Valuation: 140700.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2634659-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-MC214-WI-2021 ELEV-A GFA-36K AC CKTOP-65K WH-180K WC-3 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2634659-000-00
-Issued: 2026-09-28
-Address: 4734 N WENATCHEE CT
-Contractor: 
-Valuation: 186060.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2634658-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-MC213-WI-2021 ELEV-B GFA-35K AC CKTP-65K WH-180K WC-3 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2634658-000-00
-Issued: 2026-09-28
-Address: 4742 N WENATCHEE CT
-Contractor: 
-Valuation: 166005.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2634656-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED CEN-MC212-WI-2021 ELEV-A GFA-33K AC CKTP-65K WH-180K WC-3 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2634656-000-00
-Issued: 2026-09-28
-Address: 4744 N WENATCHEE CT
-Contractor: 
-Valuation: 148050.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652282-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-4036-AH-2021 ELEV-B (2)GFA-60K/40K (2)AC FPL-25K CKTP-19K WH-199K OVEN-33K MUDROOM-72 SF WC-4 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652282-000-00
-Issued: 2026-09-25
-Address: 3477 N FLAT ROCK CT
-Contractor: 
-Valuation: 309540.0
-Units: </description>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2640406-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TAY-STELLA-AH-2021 ELEV-A GFA-88K AC CKTOP-52K WH-200K WC-3.5 FINISHED BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2640406-000-00
-Issued: 2026-09-25
-Address: 23712 E 33RD PL
-Contractor: 
-Valuation: 285705.0
-Units: </description>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619548-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1895-HU-2021 ELEV-C GFA-58K AC CKTOP-45K WH-160K WC-3 NO BSMT-CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619548-000-00
-Issued: 2026-09-24
-Address: 726 N TEMPE ST
-Contractor: 
-Valuation: 198975.0
-Units: </description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619524-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-2090-HU-2021 ELEV-C GFA-58K AC CKTOP-45K WH-160K WC-3 NO BSMT-CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619524-000-00
-Issued: 2026-09-24
-Address: 724 N TEMPE ST
-Contractor: 
-Valuation: 219450.0
-Units: </description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2651139-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LSH-4904-AH-2021 ELEV-C (2)GFA-60K/40K (2)AC FPL-20K CKTP-54K WH-160K WC-4 FULL UNFINISHED BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2651139-000-00
-Issued: 2026-09-22
-Address: 24787 E RIVER FRONT DR
-Contractor: 
-Valuation: 317310.0
-Units: </description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2653680-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED PUL-4021-3-HT-2021 ELEV-C GFA-50K AC CKTP-60K WH-160K WC-2 UNFINISHED BSMT-PARTIAL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2653680-000-00
-Issued: 2026-09-21
-Address: 25302 E EVANS DR
-Contractor: 
-Valuation: 223965.0
-Units: </description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652683-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-235.2585-PP-2021 ELEV-B GFA-79K AC WH-200K WC-3.5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652683-000-00
-Issued: 2026-09-21
-Address: 5682 N JEBEL CT
-Contractor: 
-Valuation: 270165.0
-Units: </description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2653134-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-784CO-GV-2021 ELEV-B GFA-80K AC FPL-40K CKTOP- 32K WH-40K WC-3 FULL UNFIN BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2653134-000-00
-Issued: 2026-09-18
-Address: 22374 E 49TH PL
-Contractor: 
-Valuation: 275835.0
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2653126-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DWH-B986-AH-2021 ELEV-B GFA-45K/110K AC 2 WH1-180K WC-5 FULL UNFIN WO BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2653126-000-00
-Issued: 2026-09-18
-Address: 24415 E 35TH DR
-Contractor: 
-Valuation: 324975.0
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652410-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1945-GV-2021 ELEV-BT 2 GFA-24K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652410-000-00
-Issued: 2026-09-17
-Address: 4944 N TEMPE ST
-Contractor: 
-Valuation: 176715.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652409-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1942-GV-2021 ELEV-BT 2 GFA-23K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652409-000-00
-Issued: 2026-09-17
-Address: 4942 N TEMPE ST
-Contractor: 
-Valuation: 159915.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652408-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1941-GV-2021 ELEV-BT 7 GFA-21K AC WH-ELEC OVEN-32K WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652408-000-00
-Issued: 2026-09-17
-Address: 4934 N TEMPE ST
-Contractor: 
-Valuation: 130830.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652407-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1942-GV-2021 ELEV- BT 7 GFA-23K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652407-000-00
-Issued: 2026-09-17
-Address: 4932 N TEMPE ST
-Contractor: 
-Valuation: 159915.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652406-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1941-GV-2021 ELEV-BT 7 GFA-21K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652406-000-00
-Issued: 2026-09-17
-Address: 4924 N TEMPE ST
-Contractor: 
-Valuation: 130830.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652404-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1943-GV-2021 ELEV-BT 3 GFA-24K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652404-000-00
-Issued: 2026-09-17
-Address: 4914 N TEMPE ST
-Contractor: 
-Valuation: 178290.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652403-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1944-GV-2021 ELEV-BT 3 GFA-24K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652403-000-00
-Issued: 2026-09-17
-Address: 4912 N TEMPE ST
-Contractor: 
-Valuation: 162120.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2652402-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1942-GV-2021 ELEV-BT 7 GFA-23K AC CKTP-32K WH-ELEC WC-2 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2652402-000-00
-Issued: 2026-09-17
-Address: 4922 N TEMPE ST
-Contractor: 
-Valuation: 159915.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619520-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1543-HU-2021 ELEV-A GFA-39K AC CKTOP-45K WH-160K WC-3 NO BSMT-CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619520-000-00
-Issued: 2026-09-17
-Address: 718 N TEMPE ST
-Contractor: 
-Valuation: 162015.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619516-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-2090-HU-2021 ELEV-A GFA-58K AC CKTOP-45K WH-160K WC-3 NO BSMT-CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619516-000-00
-Issued: 2026-09-17
-Address: 716 N TEMPE ST
-Contractor: 
-Valuation: 219450.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2640540-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2612-HR-2021 ELEV-FH GFA-46K/53K AC-2 WH-ELEC WC-4 CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2640540-000-00
-Issued: 2026-09-16
-Address: 2386 S GRAND BAKER ST
-Contractor: 
-Valuation: 274155.0
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
