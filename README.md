@@ -5,6 +5,7 @@ Sales-focused public building-permit intelligence for **new single-family, multi
 ## v0.1
 
 - Aurora public Building Permits ArcGIS collector
+- Pikes Peak regional issued permits limited to Project Code 101 new single-family homes
 - permit normalization, qualification, scoring and persistent history
 - source health: technical status, freshness, record-volume anomalies and cached-data reporting
 - sortable/filterable browser dashboard
@@ -13,7 +14,9 @@ Sales-focused public building-permit intelligence for **new single-family, multi
 - GitHub Actions every six hours and automatically after code changes on `main`
 - GitHub Pages deployment
 
-The initial automated source is Aurora because its official open-data layer is queryable and exposes permit number, issue date, permit/building type, project description, valuation and address. See `docs/SOURCE_DIRECTORY.md` for the broader Colorado rep-prospecting directory and next collectors.
+Aurora’s official open-data layer exposes permit number, issue date, permit and building type, project description, valuation, and address. See `docs/SOURCE_DIRECTORY.md` for the broader Colorado rep-prospecting directory and next collectors.
+
+The Pikes Peak Regional Building Department collector uses the free last-month and last-week issue reports. It confirms the date printed on each building row and reconciles the rows to the official Code 101 subtotal. The issuing authority is Pikes Peak Regional Building Department. The address includes the jobsite locality as published. Report links rotate with their coverage windows, and older permits can be reopened by official permit number. [Monthly report](https://www.pprbd.org/File/Report?report=46) · [Weekly report](https://www.pprbd.org/File/Report?report=45) · [Official permit lookup](https://account.pprbd.org/PublicAccess/Permit_Details.aspx)
 
 ## GitHub Pages
 

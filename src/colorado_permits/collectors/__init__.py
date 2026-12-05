@@ -1,2 +1,4 @@
 from .aurora import AuroraCollector
-COLLECTORS=[AuroraCollector()]
+from .pikes_peak import PikesPeakCollector
+
+COLLECTORS = [AuroraCollector(), PikesPeakCollector()]
