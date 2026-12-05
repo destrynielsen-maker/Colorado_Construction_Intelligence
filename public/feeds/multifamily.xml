@@ -5,6 +5,76 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00149</guid>
+      <title>[Arvada] 9178 NOBLE WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: COMM25-00149
+Issued: 2026-12-04
+Address: 9178 NOBLE WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 7567356.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00062</guid>
+      <title>[Arvada] 15935 W 91ST LN</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: COMM25-00062
+Issued: 2026-12-04
+Address: 15935 W 91ST LN
+Contractor: COLORADO STRUCTURES INC
+Valuation: 7567356.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00061</guid>
+      <title>[Arvada] 15995 W 91ST LN</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: COMM25-00061
+Issued: 2026-12-04
+Address: 15995 W 91ST LN
+Contractor: COLORADO STRUCTURES INC
+Valuation: 6486305.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00065</guid>
+      <title>[Arvada] 15776 W 91ST WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: COMM25-00065
+Issued: 2026-12-03
+Address: 15776 W 91ST WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 2311212.0
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
+      <title>[Arvada] 15724 W 91ST WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: COMM25-00156
+Issued: 2026-12-01
+Address: 15724 W 91ST WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 2311212.0
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|25-03316</guid>
       <title>[Douglas County] 23 ASCENT TRL, ENGLEWOOD CO 80112</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2725-03316%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>

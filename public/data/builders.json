@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:48:13+00:00",
+  "generated_at": "2026-12-05T23:11:38+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -60,6 +60,18 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 20
+    },
+    {
+      "contractor": "COLORADO STRUCTURES INC",
+      "permits_90d": 5,
+      "single_family": 0,
+      "multifamily": 5,
+      "commercial": 0,
+      "combined_valuation": 26243441.0,
+      "jurisdictions": [
+        "Arvada"
+      ],
+      "top_score": 60
     },
     {
       "contractor": "WEEKLEY HOMES LLC",
@@ -156,6 +168,18 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "TAYLOR MORRISON",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 739910.6,
+      "jurisdictions": [
+        "Arvada"
+      ],
+      "top_score": 20
     },
     {
       "contractor": "NEWERA CONSTRUCTION, LLC",

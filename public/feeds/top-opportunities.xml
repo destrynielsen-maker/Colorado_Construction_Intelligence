@@ -5,6 +5,48 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00149</guid>
+      <title>[Arvada] 9178 NOBLE WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: COMM25-00149
+Issued: 2026-12-04
+Address: 9178 NOBLE WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 7567356.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00062</guid>
+      <title>[Arvada] 15935 W 91ST LN</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: COMM25-00062
+Issued: 2026-12-04
+Address: 15935 W 91ST LN
+Contractor: COLORADO STRUCTURES INC
+Valuation: 7567356.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00061</guid>
+      <title>[Arvada] 15995 W 91ST LN</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: COMM25-00061
+Issued: 2026-12-04
+Address: 15995 W 91ST LN
+Contractor: COLORADO STRUCTURES INC
+Valuation: 6486305.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2671491-000-00</guid>
       <title>[Aurora] AURORA PUBLIC SCHOOLS HEALTH SCIENCES HIGH SCHOOL - 8'X10' ALLEY CUT AND PATCHBACK TO CONNECT EXISTING PUBLIC SANITARY MANHOLE TO INSTALL 6" PRIVATE SANITARY SEWER LINE PER APPROVED CIVIL PLANS</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -33,6 +75,20 @@ Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00065</guid>
+      <title>[Arvada] 15776 W 91ST WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: COMM25-00065
+Issued: 2026-12-03
+Address: 15776 W 91ST WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 2311212.0
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71780</guid>
       <title>[Pikes Peak Regional Building Department] 14731 ALLEN RANCH RD COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -45,6 +101,20 @@ Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 1218293.0
 Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
+      <title>[Arvada] 15724 W 91ST WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: COMM25-00156
+Issued: 2026-12-01
+Address: 15724 W 91ST WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 2311212.0
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71036</guid>
@@ -3447,76 +3517,6 @@ Score: 40
 Permit: 25-2542326-000-00
 Issued: 2025-07-08
 Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542325-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542325-000-00
-Issued: 2025-07-08
-Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542323-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542323-000-00
-Issued: 2025-07-08
-Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542321-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542321-000-00
-Issued: 2025-07-08
-Address: 15580 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542319-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542319-000-00
-Issued: 2025-07-08
-Address: 15580 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542315-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542315-000-00
-Issued: 2025-07-08
-Address: 15580 E 12TH AVE
 Contractor: 
 Valuation: 15000.0
 Units: </description>
