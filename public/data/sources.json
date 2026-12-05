@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:29:48+00:00",
+  "generated_at": "2026-12-05T21:59:51+00:00",
   "sources": [
     {
       "source": "Aurora",
@@ -9,17 +9,18 @@
       "volume_status": "normal",
       "records_seen": 25410,
       "qualifying_records": 1817,
-      "newest_permit_date": "2027-03-15",
+      "newest_permit_date": "2026-12-04",
       "oldest_permit_date": "2025-06-03",
-      "days_since_newest_permit": -100,
+      "days_since_newest_permit": 1,
+      "future_dates_excluded": 1,
       "freshness_threshold_days": 10,
       "previous_records_seen": 25410,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-05T18:29:48+00:00",
-      "last_success_at": "2026-12-05T18:29:48+00:00",
+      "last_attempt_at": "2026-12-05T21:59:51+00:00",
+      "last_success_at": "2026-12-05T21:59:51+00:00",
       "cached_data_available": true,
       "source_url": "https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44",
-      "note": "Official City of Aurora Building Permits ArcGIS layer; rolling ~18 months"
+      "note": "Official City of Aurora Building Permits ArcGIS layer; rolling ~18 months Future-dated issue fields excluded from freshness (1)."
     }
   ]
 }
