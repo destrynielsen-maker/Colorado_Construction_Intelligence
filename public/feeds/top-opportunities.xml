@@ -75,6 +75,20 @@ Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-com0049</guid>
+      <title>[Larimer County] Commercial - Water Testing Facility</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/10597186-d953-41d6-bd7b-7dc8a33c1835</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-COM0049
+Issued: 2026-12-04
+Address: 5887 S Taft Hill Rd UNIT J Fort Collins CO 80526
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|comm25-00065</guid>
       <title>[Arvada] 15776 W 91ST WAY</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -101,6 +115,20 @@ Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 1218293.0
 Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|26-com0006</guid>
+      <title>[Larimer County] Commercial - Pump Station</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/98651c05-8b31-42c0-ab7b-60b44db7b3ec</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-COM0006
+Issued: 2026-12-02
+Address: 5495 Hood Ln Fort Collins CO 80524
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
@@ -3487,34 +3515,6 @@ Units: </description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 25-2542336-000-00
-Issued: 2025-07-08
-Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542329-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542329-000-00
-Issued: 2025-07-08
-Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542326-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542326-000-00
 Issued: 2025-07-08
 Address: 15582 E 12TH AVE
 Contractor: 

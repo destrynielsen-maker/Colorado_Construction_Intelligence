@@ -75,6 +75,20 @@ Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-com0049</guid>
+      <title>[Larimer County] Commercial - Water Testing Facility</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/10597186-d953-41d6-bd7b-7dc8a33c1835</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-COM0049
+Issued: 2026-12-04
+Address: 5887 S Taft Hill Rd UNIT J Fort Collins CO 80526
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q72087</guid>
       <title>[Pikes Peak Regional Building Department] 13585 CROOKED HILL DR PEYTON 80831</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -297,6 +311,20 @@ Contractor:
 Valuation: 152040.0
 Units: </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|26-com0006</guid>
+      <title>[Larimer County] Commercial - Pump Station</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/98651c05-8b31-42c0-ab7b-60b44db7b3ec</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-COM0006
+Issued: 2026-12-02
+Address: 5495 Hood Ln Fort Collins CO 80524
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71671</guid>
@@ -1013,6 +1041,20 @@ Units: </description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0543</guid>
+      <title>[Larimer County] Residential - Replacement Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/19d1c801-6830-4bdd-84a5-53b96dc3ad42</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0543
+Issued: 2026-11-24
+Address: 240 Leons Pl Lyons CO 80540
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|25-2504402-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | PICADILLY CROSSING BUILDING 1</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -1265,6 +1307,20 @@ Units: </description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0314</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/6c087abe-c4d9-424f-98fb-23d13102c79a</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0314
+Issued: 2026-11-20
+Address: 9209 Four Wheel Dr Loveland CO 80537
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|25-03316</guid>
       <title>[Douglas County] 23 ASCENT TRL, ENGLEWOOD CO 80112</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2725-03316%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -1444,6 +1500,20 @@ Address: 1631 CASTLE POINTE DR, CASTLE ROCK CO 80104
 Contractor: 
 Valuation: 154099.671875
 Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0368</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/498862a1-9ef8-4657-b48e-8f5bf910d17c</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0368
+Issued: 2026-11-19
+Address: 6601 Hidden Springs Rd Fort Collins CO 80526
+Contractor: 
+Valuation: 
+Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2028,6 +2098,20 @@ Units: </description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0489</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/75f9db67-e429-4911-9bc9-d50ea04d02c4</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0489
+Issued: 2026-11-16
+Address: 1630 E County Road 64 Wellington CO 80549
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2647930-000-00</guid>
       <title>[Aurora] CROSSBAR COMMONS - NEW MULTI-FAMILY BUILDING FOR AURORA HOUSING AUTHORITY</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -2193,6 +2277,20 @@ Address: 5291 COMANCHE DR, LARKSPUR CO 80118
 Contractor: 
 Valuation: 411786.28125
 Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0507</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/7b9c80e0-9e13-4efe-840f-cdf33b5059b6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0507
+Issued: 2026-11-13
+Address: 3650 Fox Crossing Pl Loveland CO 80537
+Contractor: 
+Valuation: 
+Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2613,6 +2711,20 @@ Address: 13710 PAGODA DR, PARKER CO 80138
 Contractor: 
 Valuation: 370959
 Units: 1</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0494</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/454a0d59-9836-4080-a894-4c0014394740</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0494
+Issued: 2026-11-06
+Address: 5341 Ridge Park Way Loveland CO 80538
+Contractor: 
+Valuation: 
+Units: </description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3399,118 +3511,6 @@ Contractor:
 Valuation: 314235.03125
 Units: 1</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09588</guid>
-      <title>[Douglas County] 9727 PEAKBRIGHT CIR, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09588%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09588
-Issued: 2026-10-22
-Address: 9727 PEAKBRIGHT CIR, LITTLETON CO 80125
-Contractor: 
-Valuation: 322986.5
-Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660688-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-224.1886-PP-2021 ELEV-B GFA-79K AC CKTP-15K WH-200K WC-3.5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660688-000-00
-Issued: 2026-10-22
-Address: 20427 E 56TH PL
-Contractor: 
-Valuation: 197925.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660685-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-222.1755-PP-2021 ELEV-B GFA-79K AC CKTP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660685-000-00
-Issued: 2026-10-22
-Address: 20417 E 56TH PL
-Contractor: 
-Valuation: 184170.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660653-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-135.1384-MC-2021 ELEV-A GFA-79K AC FPL-25K CKTP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660653-000-00
-Issued: 2026-10-22
-Address: 1654 S HALEYVILLE ST
-Contractor: 
-Valuation: 145110.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660335-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-222.1672-PP-2021 ELEV-A GFA-79K AC CKTP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660335-000-00
-Issued: 2026-10-20
-Address: 20380 E 56TH PL
-Contractor: 
-Valuation: 175455.0
-Units: </description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660330-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-222.1672-PP-2021 ELEV-A GFA-79K AC WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660330-000-00
-Issued: 2026-10-20
-Address: 20390 E 56TH PL
-Contractor: 
-Valuation: 236775.0
-Units: </description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2659055-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1931-GV-2021 ELEV-BT 2 GFA-30K AC WH-ELEC WC-3 BSMT-NONE CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2659055-000-00
-Issued: 2026-10-19
-Address: 4605 N TIBET RD
-Contractor: 
-Valuation: 135870.0
-Units: </description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2659052-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1933-GV-2021 ELEV-BT 2 GFA 30K AC WH-ELEC WC -3 NO BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2659052-000-00
-Issued: 2026-10-19
-Address: 4603 N TIBET RD
-Contractor: 
-Valuation: 166635.0
-Units: </description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
