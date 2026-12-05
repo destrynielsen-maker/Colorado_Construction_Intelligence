@@ -1,0 +1,54 @@
+name: Permit CSV and reader parity (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/colorado_permits/dashboard.py'
+      - 'public/index.html'
+      - '.github/workflows/permit-csv-review.yml'
+permissions:
+  contents: read
+jobs:
+  export:
+    if: github.head_ref == 'export/permit-csv-reader' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconcile existing public JSON, CSV and HTML reader
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import csv
+          from html import unescape
+          import json
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from colorado_permits.dashboard import write_public_data
+          from colorado_permits.models import Permit
+
+          snapshot = json.loads(Path('public/data/permits.json').read_text())
+          original = [Permit.from_dict(row) for row in snapshot['permits']]
+          health = json.loads(Path('public/data/sources.json').read_text())
+          def signature(row):
+              return row['state'], row['jurisdiction'], row['permit_number'], row['issued_date']
+          with TemporaryDirectory() as folder:
+              public = Path(folder)
+              write_public_data(public, original, health['sources'], snapshot['generated_at'])
+              data = public / 'data'
+              with (data / 'permits.csv').open(newline='', encoding='utf-8') as stream:
+                  reader = csv.DictReader(stream)
+                  assert not {'owner','raw'} & set(reader.fieldnames)
+                  csv_rows = list(reader)
+              assert [signature(row) for row in snapshot['permits']] == [signature(row) for row in csv_rows]
+              assert [row['key'] for row in csv_rows] == [p.key for p in original if p.qualifies]
+              assert json.loads((data / 'permits.json').read_text()) == snapshot
+              reader_text = (data / 'permits.csv.html').read_text(encoding='utf-8')
+              assert unescape(reader_text.split('<pre>', 1)[1].split('</pre>', 1)[0]) == (data / 'permits.csv').read_text(encoding='utf-8')
+              print(f'Reconciled {len(csv_rows)} published permit IDs and source dates.')
