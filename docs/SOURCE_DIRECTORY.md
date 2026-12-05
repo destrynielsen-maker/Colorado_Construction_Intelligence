@@ -13,6 +13,7 @@
 | Douglas County | https://apps.douglas.co.us/building/services/Default.aspx?PossePresentation=AdvancedPermitSearch | Advanced permit search/export | Permit details and manual research |
 | Parker | https://www.parkerco.gov/474/Monthly-Building-Reports | Monthly building / SFD reports | Next adapter |
 | Fort Collins | https://accela-aca-s.fcgov.com/CitizenAccess/Cap/CapHome.aspx?TabName=HOME&module=Building | Accela permit search | Rep research |
+| Larimer County | https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/search | Public issue-date search | Collects County-issued new single-family homes and new primary commercial buildings with a verified issue date in the past 30 days. The official issuer determines coverage, independent of postal city. |
 | Loveland | https://www.lovgov.org/services/development-services/building-division/policies-reports | Residential/commercial reports | Next adapter |
 | Boulder | https://energovcss.bouldercolorado.gov/EnerGov_Prod/SelfService | EnerGov permits/plans | Rep research |
 | Longmont | https://longmontcolorado.gov/building-inspection/permits/building-permit-reports/ | Permit reports | Next adapter |
