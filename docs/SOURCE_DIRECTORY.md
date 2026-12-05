@@ -20,7 +20,7 @@
 | Weld County | https://www.weld.gov/Live-Work/Property/Permits-Records | Permits / land-use records | Rep research |
 | Thornton | https://cityviewportal.thorntonco.gov/Permit/InspectionLocator | Permit search | Rep research |
 | Westminster | https://www.westminsterco.gov/617/Apply-for-a-Permit-Project | Permit/project records | Rep research |
-| Arvada | https://www.arvadapermits.org/eTRAKiT3/ | eTRAKiT permits/projects | Rep research |
+| Arvada | https://permits.arvada.org/eTRAKiT3/Search/permit.aspx | Public issued-date search and CSV export | Collects City of Arvada detached new homes and new multifamily buildings from the last 14 days. Search by official permit number for source evidence. |
 | Grand Junction | https://www.gjcity.org/562/Transparency-Portal | Permit/project search | Rep research |
 
 ## Strategy
