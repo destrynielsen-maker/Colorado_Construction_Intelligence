@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:59:51+00:00",
+  "generated_at": "2026-12-05T22:04:22+00:00",
   "sources": [
     {
       "source": "Aurora",
@@ -16,11 +16,32 @@
       "freshness_threshold_days": 10,
       "previous_records_seen": 25410,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-05T21:59:51+00:00",
-      "last_success_at": "2026-12-05T21:59:51+00:00",
+      "last_attempt_at": "2026-12-05T22:04:22+00:00",
+      "last_success_at": "2026-12-05T22:04:22+00:00",
       "cached_data_available": true,
       "source_url": "https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44",
       "note": "Official City of Aurora Building Permits ArcGIS layer; rolling ~18 months Future-dated issue fields excluded from freshness (1)."
+    },
+    {
+      "source": "Pikes Peak Regional Building Department",
+      "status": "healthy",
+      "technical_status": "ok",
+      "freshness_status": "fresh",
+      "volume_status": "normal",
+      "records_seen": 107,
+      "qualifying_records": 107,
+      "newest_permit_date": "2026-12-04",
+      "oldest_permit_date": "2026-11-02",
+      "days_since_newest_permit": 1,
+      "future_dates_excluded": 0,
+      "freshness_threshold_days": 8,
+      "previous_records_seen": null,
+      "record_count_change_pct": null,
+      "last_attempt_at": "2026-12-05T22:04:22+00:00",
+      "last_success_at": "2026-12-05T22:04:22+00:00",
+      "cached_data_available": true,
+      "source_url": "https://www.pprbd.org/Information/Reports",
+      "note": "Official public issued-building reports, Project Code 101 new single-family housing. monthly 2026-11-01 through 2026-11-30 (83 permits) and weekly 2026-11-28 through 2026-12-04 (28 permits). Overlapping reports reconcile to 107 unique issuer and permit IDs."
     }
   ]
 }

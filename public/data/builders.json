@@ -1,4 +1,365 @@
 {
-  "generated_at": "2026-12-05T21:59:51+00:00",
-  "builders": []
+  "generated_at": "2026-12-05T22:04:22+00:00",
+  "builders": [
+    {
+      "contractor": "CLAYTON PROPERTIES GROUP, INC.",
+      "permits_90d": 19,
+      "single_family": 19,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 7539045.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "ELITE PROPERTIES OF AMERICA, INC.",
+      "permits_90d": 17,
+      "single_family": 17,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 9763423.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "MELODY HOMES, INC.",
+      "permits_90d": 14,
+      "single_family": 14,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 5426944.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "EMPIRE COLORADO HOMES LP",
+      "permits_90d": 9,
+      "single_family": 9,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 5474030.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "CHALLENGER BUILDING, LLC",
+      "permits_90d": 7,
+      "single_family": 7,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2738244.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "WEEKLEY HOMES LLC",
+      "permits_90d": 4,
+      "single_family": 4,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2705103.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "BUILDER OF THE ROCKIES LTD.",
+      "permits_90d": 4,
+      "single_family": 4,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1952806.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "MERITAGE HOMES OF COLORADO, INC.",
+      "permits_90d": 4,
+      "single_family": 4,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1570171.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "VANTAGE HOMES CORP.",
+      "permits_90d": 3,
+      "single_family": 3,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2513861.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "TOLL BROS., INC.",
+      "permits_90d": 3,
+      "single_family": 3,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2401755.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "SKY VIEW HOMES OF COLORADO, INC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1700000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "CAMPBELL HOMES LTD.",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1604834.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "BLACK OAK HOMES & DESIGN, INC.",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1131550.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "NEWERA CONSTRUCTION, LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 5000000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 35
+    },
+    {
+      "contractor": "PALACE HOMES, INC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 3500000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "HIGH COUNTRY INTERNATIONAL LIMITED",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1286892.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "CANAAN COMPANY, LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1024685.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "TRALON HOMES, LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1014878.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "JS HOMES INC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1010651.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "SADDLETREE HOLDINGS, INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 976833.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "LOKAL COMMUNITIES, LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 976664.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "MCSTAIN CONSTRUCTORS, LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 858301.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "HOMEOWNER",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 849846.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "SCOTT HOMES LTD DESIGNERS & BUILDERS",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 756847.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "LENNAR COLORADO, LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 393811.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "BOB MCGRATH CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 316536.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "PANNUNZIO, INC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 308000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "BOUTIQUE HOMES, LLC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 303009.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "RBDTEST-016",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 185999.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "HIGH PLAINS HOME AND RANCH SERVICES INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 105343.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    }
+  ]
 }
