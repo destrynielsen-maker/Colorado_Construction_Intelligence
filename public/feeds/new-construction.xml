@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2671491-000-00</guid>
+      <title>[Aurora] AURORA PUBLIC SCHOOLS HEALTH SCIENCES HIGH SCHOOL - 8'X10' ALLEY CUT AND PATCHBACK TO CONNECT EXISTING PUBLIC SANITARY MANHOLE TO INSTALL 6" PRIVATE SANITARY SEWER LINE PER APPROVED CIVIL PLANS</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-2671491-000-00
+Issued: 2026-12-04
+Address: 
+Contractor: 
+Valuation: 2000.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2668069-000-00</guid>
+      <title>[Aurora] AURORA PUBLIC SCHOOLS HEALTH SCIENCES HIGH SCHOOL - 36'x34' STREET CUT AND 31'X10' STREET CUT FOR INSTALL PER APPROVED CIVIL PLANS</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-2668069-000-00
+Issued: 2026-12-04
+Address: 
+Contractor: 
+Valuation: 30000.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2668031-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-1932-GV-2021 ELEV-BT 1 GFA-30K AC WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -3481,34 +3509,6 @@ Issued: 2026-08-05
 Address: 3910 N ROME ST
 Contractor: 
 Valuation: 204120.0
-Units: </description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2642197-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-131CO-GV-2021 ELEV-D GFA-40K AC WH-ELEC WC-3  BSMT-NONE RAFT/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2642197-000-00
-Issued: 2026-08-05
-Address: 3914 N ROME ST
-Contractor: 
-Valuation: 153720.0
-Units: </description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2641485-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TAY-PIKE-AH-2021 ELEV-A GFA-66K AC CKTP-52K WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2641485-000-00
-Issued: 2026-08-05
-Address: 3211 N ELK WAY
-Contractor: 
-Valuation: 321825.0
 Units: </description>
       <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
     </item>
