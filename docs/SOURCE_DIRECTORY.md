@@ -9,7 +9,8 @@
 | Denver | https://aca-prod.accela.com/DENVER/Cap/CapHome.aspx?module=Development | Development/construction permit search | Rep research |
 | Castle Rock | https://www.crgov.com/1896/Building-Reports | Issued permit database/reports | High-priority next adapter |
 | Castle Rock | https://etrakitt9.crgov.com/ | Permit + project search | Rep research |
-| Douglas County | https://apps.douglas.co.us/building/services/Default.aspx?PossePresentation=AdvancedPermitSearch | Advanced permit search/export | High-priority next adapter |
+| Douglas County | https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0 | Official nightly issued permit export | Collects custom and stock new homes and new apartment and townhouse permits issued by the county in unincorporated areas. The geographic scope follows the issuing authority. |
+| Douglas County | https://apps.douglas.co.us/building/services/Default.aspx?PossePresentation=AdvancedPermitSearch | Advanced permit search/export | Permit details and manual research |
 | Parker | https://www.parkerco.gov/474/Monthly-Building-Reports | Monthly building / SFD reports | Next adapter |
 | Fort Collins | https://accela-aca-s.fcgov.com/CitizenAccess/Cap/CapHome.aspx?TabName=HOME&module=Building | Accela permit search | Rep research |
 | Loveland | https://www.lovgov.org/services/development-services/building-division/policies-reports | Residential/commercial reports | Next adapter |
