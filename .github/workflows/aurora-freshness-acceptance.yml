@@ -1,0 +1,64 @@
+name: Aurora official freshness check (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/colorado_permits/pipeline.py'
+      - 'tests/test_aurora.py'
+      - '.github/workflows/aurora-freshness-acceptance.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    if: github.head_ref == 'repair/aurora-issue-date-bound' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run repository tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+      - name: Verify source freshness and retained identities
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          from datetime import date
+          import json
+          import shutil
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from xml.etree import ElementTree as ET
+          from colorado_permits import pipeline
+          from colorado_permits.storage import load_permits
+
+          def feed_ids(folder):
+              return {p.name:{x.text for x in ET.parse(p).findall('.//item/guid')} for p in folder.glob('*.xml')}
+
+          with TemporaryDirectory() as tmp:
+              root = Path(tmp)
+              shutil.copytree('data', root / 'data')
+              shutil.copytree('public', root / 'public')
+              ledger = root / 'data/permits.json'
+              before = load_permits(ledger)
+              previous_rss = feed_ids(root / 'public/feeds')
+              pipeline.run(root)
+              after = load_permits(ledger)
+              current_rss = feed_ids(root / 'public/feeds')
+              health = json.loads((root / 'public/data/sources.json').read_text())['sources']
+              source = next(s for s in health if s['source'] == 'Aurora')
+              assert set(before) <= set(after)
+              assert previous_rss == current_rss
+              assert source['technical_status'] == 'ok' and source['records_seen'] > 0
+              assert date.fromisoformat(source['newest_permit_date']) <= date.today()
+              assert source['days_since_newest_permit'] >= 0
+              assert source['future_dates_excluded'] >= 1
+              print(json.dumps({'history_preserved':len(before),'latest_official_issue':source['newest_permit_date'],
+                                'future_fields_excluded':source['future_dates_excluded'],'production_writes':0}))
