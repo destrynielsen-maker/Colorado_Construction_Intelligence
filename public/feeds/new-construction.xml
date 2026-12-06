@@ -47,6 +47,20 @@ Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-com0049</guid>
+      <title>[Larimer County] Commercial - Water Testing Facility</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/10597186-d953-41d6-bd7b-7dc8a33c1835</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-COM0049
+Issued: 2026-12-04
+Address: 5887 S Taft Hill Rd UNIT J Fort Collins CO 80526
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2671491-000-00</guid>
       <title>[Aurora] AURORA PUBLIC SCHOOLS HEALTH SCIENCES HIGH SCHOOL - 8'X10' ALLEY CUT AND PATCHBACK TO CONNECT EXISTING PUBLIC SANITARY MANHOLE TO INSTALL 6" PRIVATE SANITARY SEWER LINE PER APPROVED CIVIL PLANS</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -71,20 +85,6 @@ Issued: 2026-12-04
 Address: 
 Contractor: 
 Valuation: 30000.0
-Units: </description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-com0049</guid>
-      <title>[Larimer County] Commercial - Water Testing Facility</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/10597186-d953-41d6-bd7b-7dc8a33c1835</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 26-COM0049
-Issued: 2026-12-04
-Address: 5887 S Taft Hill Rd UNIT J Fort Collins CO 80526
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -957,6 +957,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0543</guid>
+      <title>[Larimer County] Residential - Replacement Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/19d1c801-6830-4bdd-84a5-53b96dc3ad42</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0543
+Issued: 2026-11-24
+Address: 240 Leons Pl Lyons CO 80540
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2668433-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED OAK-411CO-GV-2021 ELEV- C GFA-58K AC CKTOP-32K WH-40K WC-2 NO BSMT-RAFT/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -1037,20 +1051,6 @@ Issued: 2026-11-24
 Address: 4623 N TIBET RD
 Contractor: 
 Valuation: 135870.0
-Units: </description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-res0543</guid>
-      <title>[Larimer County] Residential - Replacement Home</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/19d1c801-6830-4bdd-84a5-53b96dc3ad42</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-RES0543
-Issued: 2026-11-24
-Address: 240 Leons Pl Lyons CO 80540
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1265,6 +1265,20 @@ Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0314</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/6c087abe-c4d9-424f-98fb-23d13102c79a</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0314
+Issued: 2026-11-20
+Address: 9209 Four Wheel Dr Loveland CO 80537
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10122</guid>
       <title>[Douglas County] 8742 BUTTONWILLOW DR, LITTLETON CO 80125</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10122%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -1303,20 +1317,6 @@ Issued: 2026-11-20
 Address: 8134 S BERSSHINE ST
 Contractor: 
 Valuation: 352590.0
-Units: </description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-res0314</guid>
-      <title>[Larimer County] Residential - Single Family Home</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/6c087abe-c4d9-424f-98fb-23d13102c79a</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-RES0314
-Issued: 2026-11-20
-Address: 9209 Four Wheel Dr Loveland CO 80537
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1447,6 +1447,20 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0368</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/498862a1-9ef8-4657-b48e-8f5bf910d17c</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0368
+Issued: 2026-11-19
+Address: 6601 Hidden Springs Rd Fort Collins CO 80526
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-09834</guid>
       <title>[Douglas County] 8554 PIEDRA RIVER ST, LITTLETON CO 80125</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09834%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -1500,20 +1514,6 @@ Address: 1631 CASTLE POINTE DR, CASTLE ROCK CO 80104
 Contractor: 
 Valuation: 154099.671875
 Units: 1</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-res0368</guid>
-      <title>[Larimer County] Residential - Single Family Home</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/498862a1-9ef8-4657-b48e-8f5bf910d17c</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-RES0368
-Issued: 2026-11-19
-Address: 6601 Hidden Springs Rd Fort Collins CO 80526
-Contractor: 
-Valuation: 
-Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2056,6 +2056,20 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0489</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/75f9db67-e429-4911-9bc9-d50ea04d02c4</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0489
+Issued: 2026-11-16
+Address: 1630 E County Road 64 Wellington CO 80549
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10124</guid>
       <title>[Douglas County] 3409 FERVID ST, CASTLE ROCK CO 80108</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10124%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -2094,20 +2108,6 @@ Issued: 2026-11-16
 Address: 7885 S DEER PARK ST
 Contractor: 
 Valuation: 362565.0
-Units: </description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-res0489</guid>
-      <title>[Larimer County] Residential - Single Family Home</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/75f9db67-e429-4911-9bc9-d50ea04d02c4</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-RES0489
-Issued: 2026-11-16
-Address: 1630 E County Road 64 Wellington CO 80549
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2224,6 +2224,20 @@ Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0507</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/7b9c80e0-9e13-4efe-840f-cdf33b5059b6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0507
+Issued: 2026-11-13
+Address: 3650 Fox Crossing Pl Loveland CO 80537
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10610</guid>
       <title>[Douglas County] 8581 PIEDRA RIVER ST, LITTLETON CO 80125</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10610%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -2277,20 +2291,6 @@ Address: 5291 COMANCHE DR, LARKSPUR CO 80118
 Contractor: 
 Valuation: 411786.28125
 Units: 1</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-res0507</guid>
-      <title>[Larimer County] Residential - Single Family Home</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/7b9c80e0-9e13-4efe-840f-cdf33b5059b6</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-RES0507
-Issued: 2026-11-13
-Address: 3650 Fox Crossing Pl Loveland CO 80537
-Contractor: 
-Valuation: 
-Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2686,6 +2686,20 @@ Units: 1</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0494</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/454a0d59-9836-4080-a894-4c0014394740</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0494
+Issued: 2026-11-06
+Address: 5341 Ridge Park Way Loveland CO 80538
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-09558</guid>
       <title>[Douglas County] 11377 SPEARHEAD PL, PARKER CO 80138</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09558%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -2711,20 +2725,6 @@ Address: 13710 PAGODA DR, PARKER CO 80138
 Contractor: 
 Valuation: 370959
 Units: 1</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-res0494</guid>
-      <title>[Larimer County] Residential - Single Family Home</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/454a0d59-9836-4080-a894-4c0014394740</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-RES0494
-Issued: 2026-11-06
-Address: 5341 Ridge Park Way Loveland CO 80538
-Contractor: 
-Valuation: 
-Units: </description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

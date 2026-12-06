@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-com0049</guid>
+      <title>[Larimer County] Commercial - Water Testing Facility</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/10597186-d953-41d6-bd7b-7dc8a33c1835</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-COM0049
+Issued: 2026-12-04
+Address: 5887 S Taft Hill Rd UNIT J Fort Collins CO 80526
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2671491-000-00</guid>
       <title>[Aurora] AURORA PUBLIC SCHOOLS HEALTH SCIENCES HIGH SCHOOL - 8'X10' ALLEY CUT AND PATCHBACK TO CONNECT EXISTING PUBLIC SANITARY MANHOLE TO INSTALL 6" PRIVATE SANITARY SEWER LINE PER APPROVED CIVIL PLANS</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -29,20 +43,6 @@ Issued: 2026-12-04
 Address: 
 Contractor: 
 Valuation: 30000.0
-Units: </description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|larimer county|26-com0049</guid>
-      <title>[Larimer County] Commercial - Water Testing Facility</title>
-      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/10597186-d953-41d6-bd7b-7dc8a33c1835</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 26-COM0049
-Issued: 2026-12-04
-Address: 5887 S Taft Hill Rd UNIT J Fort Collins CO 80526
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
