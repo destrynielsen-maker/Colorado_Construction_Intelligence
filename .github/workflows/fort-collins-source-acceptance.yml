@@ -1,0 +1,22 @@
+name: Fort Collins official source acceptance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/check_fort_collins_source.py
+      - .github/workflows/fort-collins-source-acceptance.yml
+
+permissions:
+  contents: read
+
+jobs:
+  official-controls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify dated issuance and the ready-to-issue exclusion
+        run: python scripts/check_fort_collins_source.py
