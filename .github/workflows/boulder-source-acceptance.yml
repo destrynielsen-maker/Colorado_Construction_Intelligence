@@ -1,0 +1,157 @@
+name: Boulder official issued-permit check (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/colorado_permits/collectors/__init__.py'
+      - 'src/colorado_permits/collectors/boulder.py'
+      - 'src/colorado_permits/models.py'
+      - 'tests/test_boulder.py'
+      - '.github/workflows/boulder-source-acceptance.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    if: github.head_ref == 'collector/boulder-issued-residential' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run repository tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+      - name: Reconcile Boulder official issue windows, identifiers and retained exports
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import csv
+          import json
+          import shutil
+          from dataclasses import replace
+          from datetime import date
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+          from xml.etree import ElementTree as ET
+
+          from colorado_permits import pipeline
+          from colorado_permits.classify import classify_permit
+          from colorado_permits.collectors.base import new_session
+          from colorado_permits.collectors.boulder import BoulderCollector
+          from colorado_permits.models import Permit
+          from colorado_permits.storage import load_permits, save_permits
+
+          expected = {
+              "24f2ff57-ee3d-469e-8a9f-67da015ebcf8": ("BLD-SFD2025-00520", "2026-09-30", "SINGLE_FAMILY"),
+              "ad6ff970-fed0-4809-8644-8d19c997a427": ("BLD-SFD2026-00281", "2026-09-30", "SINGLE_FAMILY"),
+              "21234651-a486-46de-abfb-755325132cf8": ("BLD-SFD2026-00231", "2026-10-22", "SINGLE_FAMILY"),
+              "0562e8dd-dfe7-426e-ac92-23b93c097592": ("BLD-SFD2026-00046", "2026-11-06", "SINGLE_FAMILY"),
+              "2d9f4d30-3172-4019-bba4-7af22ddb7edd": ("BLD-SFD2024-00179", "2026-11-19", "SINGLE_FAMILY"),
+              "91fec8e9-4351-4085-8e04-7162e4efc23c": ("BLD-SFD2024-00500", "2026-11-30", "SINGLE_FAMILY"),
+              "02783379-e092-406b-91cd-f89e46044db9": ("BLD-SFA2026-00036", "2026-12-01", "MULTIFAMILY"),
+          }
+
+          def signatures(result):
+              return {
+                  permit.raw["official_permit_id"]: (permit.permit_number, permit.issued_date,
+                                                    classify_permit(permit).classification)
+                  for permit in result.permits
+              }
+
+          def published_json(path):
+              rows = json.loads(path.read_text(encoding="utf-8"))["permits"]
+              return {Permit.from_dict(row).key: row for row in rows}
+
+          def published_csv(path):
+              with path.open(encoding="utf-8", newline="") as stream:
+                  return {row["key"]: (row["permit_number"], row["issued_date"]) for row in csv.DictReader(stream)}
+
+          def feed_rows(path):
+              return {
+                  item.findtext("guid"): tuple((child.tag, child.text, child.attrib) for child in item)
+                  for item in ET.parse(path).findall(".//item")
+              }
+
+          collector = BoulderCollector()
+          collector.page_size = 2
+          windows = [("2026-11-06", "2026-11-20"), ("2026-11-21", "2026-12-05")]
+          with new_session() as session:
+              observed = collector.collect(session, date.fromisoformat("2026-12-05"))
+              assert len(observed.permits) == len(expected)
+              assert signatures(observed) == expected
+              collector.lookback_days = 15
+              for start, end in windows:
+                  control = {key: row for key, row in expected.items() if start <= row[1] <= end}
+                  bounded = collector.collect(session, date.fromisoformat(end))
+                  assert len(bounded.permits) == len(control) == 2
+                  assert signatures(bounded) == control
+
+          keys = {permit.key for permit in observed.permits}
+          assert keys == {f"CO|boulder|{source_id}" for source_id in expected}
+          baseline = published_json(Path("public/data/permits.json"))
+          with TemporaryDirectory(prefix="boulder-acceptance-") as folder:
+              root = Path(folder)
+              ledger = root / "data/permits.json"
+              public = root / "public"
+              public_data = public / "data"
+              ledger.parent.mkdir(parents=True)
+              public_data.mkdir(parents=True)
+              shutil.copy2("data/permits.json", ledger)
+              shutil.copy2("public/data/sources.json", public_data / "sources.json")
+              before = load_permits(ledger)
+              with patch.object(pipeline, "COLLECTORS", [collector]):
+                  with patch.object(collector, "collect", return_value=observed):
+                      pipeline.run(root)
+                      success = pipeline.run(root)["sources"][0]
+                  after = load_permits(ledger)
+                  assert set(after) == set(before) | keys
+                  assert all(after[key].to_dict() == permit.to_dict() for key, permit in before.items())
+                  assert success["technical_status"] == "ok"
+                  assert success["newest_permit_date"] == "2026-12-01"
+                  assert success["records_seen"] == success["qualifying_records"] == 7
+
+                  public_rows = published_json(public_data / "permits.json")
+                  csv_rows = published_csv(public_data / "permits.csv")
+                  assert set(public_rows) == set(csv_rows) == set(baseline) | keys
+                  assert all(public_rows[key] == row for key, row in baseline.items())
+                  assert all(csv_rows[key] == (row["permit_number"], row["issued_date"])
+                             for key, row in public_rows.items())
+                  for original in sorted(Path("public/feeds").glob("*.xml")):
+                      old = feed_rows(original)
+                      new = feed_rows(public / "feeds" / original.name)
+                      assert set(new) - set(old) <= keys
+                      assert set(old) - set(new) <= set(baseline)
+                      assert len(old.keys() - new.keys()) <= len(new.keys() - old.keys())
+                      assert all(new[key] == old[key] for key in old.keys() & new.keys())
+                  assert "CO|boulder|02783379-e092-406b-91cd-f89e46044db9" in feed_rows(public / "feeds/multifamily.xml")
+                  assert "CO|boulder|91fec8e9-4351-4085-8e04-7162e4efc23c" in feed_rows(public / "feeds/single-family.xml")
+
+                  with patch.object(collector, "collect", side_effect=TimeoutError("Isolated Boulder timeout")):
+                      failure = pipeline.run(root)["sources"][0]
+                  assert load_permits(ledger) == after
+                  assert published_json(public_data / "permits.json") == public_rows
+                  assert published_csv(public_data / "permits.csv") == csv_rows
+                  assert failure["technical_status"] == "error" and failure["cached_records"] == 7
+                  assert failure["last_success_at"] == success["last_success_at"]
+                  assert failure["newest_permit_date"] == success["newest_permit_date"]
+
+              duplicate_number_permits = [replace(permit, permit_number="DUPLICATE-FIXTURE") for permit in observed.permits[:2]]
+              fixture = root / "fixture/permits.json"
+              save_permits(fixture, duplicate_number_permits, success["last_success_at"])
+              restored = load_permits(fixture)
+              assert len(restored) == 2 and set(restored) == {permit.key for permit in duplicate_number_permits}
+              assert {permit.permit_number for permit in restored.values()} == {"DUPLICATE-FIXTURE"}
+
+              print(json.dumps({"accepted": len(keys), "issue_windows": windows,
+                                "latest_official_issue_date": success["newest_permit_date"],
+                                "history_preserved": len(before), "public_rows_preserved": len(baseline),
+                                "failure_cached": failure["cached_records"],
+                                "duplicate_fixture_keys": len(restored), "production_writes": 0}))

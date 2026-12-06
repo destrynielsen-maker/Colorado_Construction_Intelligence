@@ -15,6 +15,7 @@
 | Fort Collins | https://accela-aca-s.fcgov.com/CitizenAccess/Cap/CapHome.aspx?TabName=HOME&module=Building | Accela permit search | Rep research |
 | Larimer County | https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/search | Public issue-date search | Collects County-issued new single-family homes and new primary commercial buildings with a verified issue date in the past 30 days. The official issuer determines coverage, independent of postal city. |
 | Loveland | https://www.lovgov.org/services/development-services/building-division/policies-reports | Residential/commercial reports | Next adapter |
+| City of Boulder | https://open-data.bouldercolorado.gov/datasets/e3ff6248e4a547bcba31025d2c5c9fee | City Construction Permits ArcGIS table | Collects the last 90 days of City-issued new detached homes and duplexes with official issue dates, structured new work, and matching descriptions. The displayed permit number is preserved. CSV keys and RSS GUIDs use the official PermitID, also in JSON raw.official_permit_id. Boulder County has its own permitting source. |
 | Boulder | https://energovcss.bouldercolorado.gov/EnerGov_Prod/SelfService | EnerGov permits/plans | Rep research |
 | Longmont | https://longmontcolorado.gov/building-inspection/permits/building-permit-reports/ | Permit reports | Next adapter |
 | Greeley | https://trakit.greeleygov.com/etrakit/ | eTRAKiT permits/projects/map | Rep research |
