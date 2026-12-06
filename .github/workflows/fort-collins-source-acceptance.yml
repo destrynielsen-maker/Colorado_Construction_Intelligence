@@ -5,10 +5,16 @@ on:
     branches: [main]
     paths:
       - scripts/check_fort_collins_source.py
+      - src/colorado_permits/fort_collins_public.py
+      - src/colorado_permits/collectors/fort_collins.py
+      - tests/test_fort_collins.py
       - .github/workflows/fort-collins-source-acceptance.yml
 
 permissions:
   contents: read
+
+env:
+  PYTHONPATH: src
 
 jobs:
   official-controls:
@@ -20,3 +26,32 @@ jobs:
           persist-credentials: false
       - name: Verify dated issuance and the ready-to-issue exclusion
         run: python scripts/check_fort_collins_source.py
+
+  current-detached-cohort:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install existing repository requirements
+        run: pip install -r requirements.txt
+      - name: Verify workflow gating, cached identity and failure retention
+        run: python -m unittest discover -s tests -p test_fort_collins.py -v
+      - name: Collect the scoped official cohort without publishing
+        shell: python
+        run: |
+          from colorado_permits.classify import classify_permit
+          from colorado_permits.collectors.fort_collins import FortCollinsCollector
+
+          result = FortCollinsCollector().collect()
+          permits = {row.permit_number: classify_permit(row) for row in result.permits}
+          assert len(permits) == len(result.permits)
+          assert permits['B2608651'].issued_date == '2026-11-13'
+          assert permits['B2608618'].issued_date == '2026-11-16'
+          assert 'B2609069' not in permits
+          assert 'B2607184' not in permits
+          assert all(row.qualifies and row.classification == 'SINGLE_FAMILY' for row in permits.values())
+          print(result.note)
+          print('Verified issue dates', min(row.issued_date for row in permits.values()),
+                'through', max(row.issued_date for row in permits.values()))
