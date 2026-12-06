@@ -29,7 +29,11 @@ class Permit:
 
     @property
     def key(self) -> str:
-        return f"{self.state}|{self.jurisdiction.strip().lower()}|{self.permit_number.strip().lower()}"
+        jurisdiction = self.jurisdiction.strip().lower()
+        identity = self.permit_number
+        if jurisdiction == "boulder":
+            identity = (self.raw or {}).get("official_permit_id") or identity
+        return f"{self.state}|{jurisdiction}|{identity.strip().lower()}"
 
     def to_dict(self) -> dict:
         return asdict(self)
