@@ -145,6 +145,34 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|boulder|02783379-e092-406b-91cd-f89e46044db9</guid>
+      <title>[Boulder] 1084 GRANT PL, BOULDER CO 80302</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2702783379-e092-406b-91cd-f89e46044db9%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: BLD-SFA2026-00036
+Issued: 2026-12-01
+Address: 1084 GRANT PL, BOULDER CO 80302
+Contractor: ROG &amp; WILCO CONSTRUCTION
+Valuation: 1285000.0
+Units: 2</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|91fec8e9-4351-4085-8e04-7162e4efc23c</guid>
+      <title>[Boulder] 425 IRIS AVE, BOULDER CO 80304</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2791fec8e9-4351-4085-8e04-7162e4efc23c%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2024-00500
+Issued: 2026-11-30
+Address: 425 IRIS AVE, BOULDER CO 80304
+Contractor: WEST BD LLC
+Valuation: 1850000.0
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71036</guid>
       <title>[Pikes Peak Regional Building Department] 16735 HAPPY LANDING DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -295,6 +323,20 @@ Issued: 2026-11-19
 Address: 10741 HUDSON YARD DR COLORADO SPRINGS 80924
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 1093167.0
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|2d9f4d30-3172-4019-bba4-7af22ddb7edd</guid>
+      <title>[Boulder] 1333 SCRUB OAK CIR, BOULDER CO 80305</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%272d9f4d30-3172-4019-bba4-7af22ddb7edd%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2024-00179
+Issued: 2026-11-19
+Address: 1333 SCRUB OAK CIR, BOULDER CO 80305
+Contractor: BURKE BUILDERS LLC
+Valuation: 1400000.0
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -500,6 +542,20 @@ Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|boulder|0562e8dd-dfe7-426e-ac92-23b93c097592</guid>
+      <title>[Boulder] 2550 LINDEN AVE, BOULDER CO 80304</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%270562e8dd-dfe7-426e-ac92-23b93c097592%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 35
+Permit: BLD-SFD2026-00046
+Issued: 2026-11-06
+Address: 2550 LINDEN AVE, BOULDER CO 80304
+Contractor: MURPHY CONSTRUCTION SERVICES, INC.
+Valuation: 5555612.9
+Units: 1</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2605852-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | PRAIRIE POINT MAINTENANCE FACILITY
 S-1 = 7,484  B = 4,588  R-3 = 1,800</title>
@@ -541,6 +597,20 @@ Contractor: HIGH COUNTRY INTERNATIONAL LIMITED
 Valuation: 1286892.0
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|21234651-a486-46de-abfb-755325132cf8</guid>
+      <title>[Boulder] 918 JUNIPER AVE, BOULDER CO 80304</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2721234651-a486-46de-abfb-755325132cf8%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2026-00231
+Issued: 2026-10-22
+Address: 918 JUNIPER AVE, BOULDER CO 80304
+Contractor: HAMMERWELL INCORPORATED
+Valuation: 2400000.0
+Units: 1</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|25-2525363-000-00</guid>
@@ -597,6 +667,20 @@ Contractor:
 Valuation: 53000000.0
 Units: </description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|ad6ff970-fed0-4809-8644-8d19c997a427</guid>
+      <title>[Boulder] 2535 KENWOOD DR, BOULDER CO 80305</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%27ad6ff970-fed0-4809-8644-8d19c997a427%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2026-00281
+Issued: 2026-09-30
+Address: 2535 KENWOOD DR, BOULDER CO 80305
+Contractor: CDC DEVELOPMENT/PORCHFRONT HOMES
+Valuation: 1765000.0
+Units: 1</description>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2656804-000-00</guid>
@@ -3437,90 +3521,6 @@ Contractor:
 Valuation: 206309176.0
 Units: </description>
       <pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|24-2469585-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | AERO 70 BUILDING 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 50
-Permit: 24-2469585-000-00
-Issued: 2025-07-17
-Address: 25150 E SMITH RD
-Contractor: 
-Valuation: 34743621.0
-Units: </description>
-      <pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|24-2469583-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE |AERO 70 BUILDING 1</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 50
-Permit: 24-2469583-000-00
-Issued: 2025-07-17
-Address: 25100 E SMITH RD
-Contractor: 
-Valuation: 36877514.0
-Units: </description>
-      <pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2539799-000-00</guid>
-      <title>[Aurora] OVERLAND HIGH SCHOOL | HOOD SUPPRESSION | 3 SYSTEMS 40 FLOW POINTS</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 25-2539799-000-00
-Issued: 2025-07-15
-Address: 12500 E JEWELL AVE
-Contractor: 
-Valuation: 25115.0
-Units: </description>
-      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2541217-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | OVERLAND HIGH SCHOOL | FIRE ALARM - 1 NEW FACP, 1 NEW NAC EXTENDER PANEL, 77 ADD NEW NOTIFICATION APPLIANCES, 39 REPLACE WITH NEW NOTIFICATION APPLIANCES</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 25-2541217-000-00
-Issued: 2025-07-14
-Address: 12500 E JEWELL AVE
-Contractor: 
-Valuation: 43350.0
-Units: </description>
-      <pubDate>Mon, 14 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542339-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2-ACCESSIBLE FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542339-000-00
-Issued: 2025-07-08
-Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2542336-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2-ACCESSIBLE FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2542336-000-00
-Issued: 2025-07-08
-Address: 15582 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

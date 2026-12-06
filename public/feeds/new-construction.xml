@@ -495,6 +495,20 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|boulder|02783379-e092-406b-91cd-f89e46044db9</guid>
+      <title>[Boulder] 1084 GRANT PL, BOULDER CO 80302</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2702783379-e092-406b-91cd-f89e46044db9%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: BLD-SFA2026-00036
+Issued: 2026-12-01
+Address: 1084 GRANT PL, BOULDER CO 80302
+Contractor: ROG &amp; WILCO CONSTRUCTION
+Valuation: 1285000.0
+Units: 2</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71449</guid>
       <title>[Pikes Peak Regional Building Department] 9549 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -647,6 +661,20 @@ Contractor:
 Valuation: 160335.0
 Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|91fec8e9-4351-4085-8e04-7162e4efc23c</guid>
+      <title>[Boulder] 425 IRIS AVE, BOULDER CO 80304</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2791fec8e9-4351-4085-8e04-7162e4efc23c%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2024-00500
+Issued: 2026-11-30
+Address: 425 IRIS AVE, BOULDER CO 80304
+Contractor: WEST BD LLC
+Valuation: 1850000.0
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71374</guid>
@@ -1401,6 +1429,20 @@ Issued: 2026-11-19
 Address: 10741 HUDSON YARD DR COLORADO SPRINGS 80924
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 1093167.0
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|2d9f4d30-3172-4019-bba4-7af22ddb7edd</guid>
+      <title>[Boulder] 1333 SCRUB OAK CIR, BOULDER CO 80305</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%272d9f4d30-3172-4019-bba4-7af22ddb7edd%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2024-00179
+Issued: 2026-11-19
+Address: 1333 SCRUB OAK CIR, BOULDER CO 80305
+Contractor: BURKE BUILDERS LLC
+Valuation: 1400000.0
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2658,6 +2700,20 @@ Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|boulder|0562e8dd-dfe7-426e-ac92-23b93c097592</guid>
+      <title>[Boulder] 2550 LINDEN AVE, BOULDER CO 80304</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%270562e8dd-dfe7-426e-ac92-23b93c097592%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 35
+Permit: BLD-SFD2026-00046
+Issued: 2026-11-06
+Address: 2550 LINDEN AVE, BOULDER CO 80304
+Contractor: MURPHY CONSTRUCTION SERVICES, INC.
+Valuation: 5555612.9
+Units: 1</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q68563</guid>
       <title>[Pikes Peak Regional Building Department] 8854 POCATELLO TRL COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -3455,62 +3511,6 @@ Contractor:
 Valuation: 481643.625
 Units: 1</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660658-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-239.2390-MC-2021 ELEV-A GFA -79K AC CKTP-15K WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660658-000-00
-Issued: 2026-10-23
-Address: 24792 E COLORADO PL
-Contractor: 
-Valuation: 362040.0
-Units: </description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660655-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-139.1942-MC-2021 ELEV-C GFA-79K AC CKTP-15K WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660655-000-00
-Issued: 2026-10-23
-Address: 24774 E MONTANA PL
-Contractor: 
-Valuation: 333165.0
-Units: </description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09554</guid>
-      <title>[Douglas County] 13701 MAHANA CT, PARKER CO 80138</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09554%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 26-09554
-Issued: 2026-10-22
-Address: 13701 MAHANA CT, PARKER CO 80138
-Contractor: 
-Valuation: 516568.3125
-Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09606</guid>
-      <title>[Douglas County] 11238 AMBER LIGHT TRL, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09606%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09606
-Issued: 2026-10-22
-Address: 11238 AMBER LIGHT TRL, LITTLETON CO 80125
-Contractor: 
-Valuation: 314235.03125
-Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
