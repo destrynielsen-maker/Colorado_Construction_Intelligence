@@ -131,20 +131,6 @@ Units: </description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
-      <title>[Arvada] 15724 W 91ST WAY</title>
-      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
-      <description>Category: MULTIFAMILY
-Score: 55
-Permit: COMM25-00156
-Issued: 2026-12-01
-Address: 15724 W 91ST WAY
-Contractor: COLORADO STRUCTURES INC
-Valuation: 2311212.0
-Units: </description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|boulder|02783379-e092-406b-91cd-f89e46044db9</guid>
       <title>[Boulder] 1084 GRANT PL, BOULDER CO 80302</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2702783379-e092-406b-91cd-f89e46044db9%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -156,6 +142,20 @@ Address: 1084 GRANT PL, BOULDER CO 80302
 Contractor: ROG &amp; WILCO CONSTRUCTION
 Valuation: 1285000.0
 Units: 2</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
+      <title>[Arvada] 15724 W 91ST WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: COMM25-00156
+Issued: 2026-12-01
+Address: 15724 W 91ST WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 2311212.0
+Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

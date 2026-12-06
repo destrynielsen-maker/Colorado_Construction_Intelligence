@@ -313,6 +313,20 @@ Units: </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-07917</guid>
+      <title>[Douglas County] 7207 COMANCHE CT, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07917%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-07917
+Issued: 2026-12-03
+Address: 7207 COMANCHE CT, LARKSPUR CO 80118
+Contractor: 
+Valuation: 368628
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|larimer county|26-com0006</guid>
       <title>[Larimer County] Commercial - Pump Station</title>
       <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/98651c05-8b31-42c0-ab7b-60b44db7b3ec</link>
@@ -481,20 +495,6 @@ Units: </description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
-      <title>[Arvada] 15724 W 91ST WAY</title>
-      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
-      <description>Category: MULTIFAMILY
-Score: 55
-Permit: COMM25-00156
-Issued: 2026-12-01
-Address: 15724 W 91ST WAY
-Contractor: COLORADO STRUCTURES INC
-Valuation: 2311212.0
-Units: </description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|boulder|02783379-e092-406b-91cd-f89e46044db9</guid>
       <title>[Boulder] 1084 GRANT PL, BOULDER CO 80302</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2702783379-e092-406b-91cd-f89e46044db9%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -506,6 +506,20 @@ Address: 1084 GRANT PL, BOULDER CO 80302
 Contractor: ROG &amp; WILCO CONSTRUCTION
 Valuation: 1285000.0
 Units: 2</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|comm25-00156</guid>
+      <title>[Arvada] 15724 W 91ST WAY</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: COMM25-00156
+Issued: 2026-12-01
+Address: 15724 W 91ST WAY
+Contractor: COLORADO STRUCTURES INC
+Valuation: 2311212.0
+Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3497,20 +3511,6 @@ Contractor:
 Valuation: 193095.0
 Units: </description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-08714</guid>
-      <title>[Douglas County] 5183 SOLEDAD CIR, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08714%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-08714
-Issued: 2026-10-26
-Address: 5183 SOLEDAD CIR, PARKER CO 80134
-Contractor: 
-Valuation: 481643.625
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

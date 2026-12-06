@@ -215,6 +215,20 @@ Units: </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-07917</guid>
+      <title>[Douglas County] 7207 COMANCHE CT, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07917%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-07917
+Issued: 2026-12-03
+Address: 7207 COMANCHE CT, LARKSPUR CO 80118
+Contractor: 
+Valuation: 368628
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71671</guid>
       <title>[Pikes Peak Regional Building Department] 9430 SUNSET VALE GRV COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -3489,20 +3503,6 @@ Issued: 2026-10-09
 Address: 425 CASTLEWOOD CANYON RD, FRANKTOWN CO 80116
 Contractor: 
 Valuation: 587828.125
-Units: 1</description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-08259</guid>
-      <title>[Douglas County] 4230 HEADLAMP CT, CASTLE ROCK CO 80108</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08259%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-08259
-Issued: 2026-10-09
-Address: 4230 HEADLAMP CT, CASTLE ROCK CO 80108
-Contractor: 
-Valuation: 322744.34375
 Units: 1</description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>
