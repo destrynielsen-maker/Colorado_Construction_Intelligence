@@ -131,6 +131,48 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|douglas county|26-10229</guid>
+      <title>[Douglas County] 5221 SOLEDAD CIR, PARKER CO 80134</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10229%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10229
+Issued: 2026-12-04
+Address: 5221 SOLEDAD CIR, PARKER CO 80134
+Contractor: 
+Valuation: 410892.34375
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10073</guid>
+      <title>[Douglas County] 11161 BEATRICE CT, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10073%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10073
+Issued: 2026-12-04
+Address: 11161 BEATRICE CT, LITTLETON CO 80125
+Contractor: 
+Valuation: 446466.09375
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|23-06662</guid>
+      <title>[Douglas County] 3375 VARDA CT, CASTLE ROCK CO 80109</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2723-06662%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 23-06662
+Issued: 2026-12-04
+Address: 3375 VARDA CT, CASTLE ROCK CO 80109
+Contractor: 
+Valuation: 387032.53125
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|comm25-00065</guid>
       <title>[Arvada] 15776 W 91ST WAY</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -3468,48 +3510,6 @@ Address: 11000 STATE HIGHWAY 83, FRANKTOWN CO 80116
 Contractor: 
 Valuation: 199780.703125
 Units: 1</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656598-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-BURKLEE-OR-2021 ELEV-MC MODERN GFA-97K AC FPL-35K CKTP-65K WH-200K WC-4 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656598-000-00
-Issued: 2026-10-29
-Address: 8103 S BERSSHINE ST
-Contractor: 
-Valuation: 285075.0
-Units: </description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619511-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1483-HU-2021 ELEV-C GFA-60K AC CKTOP-45K WH-160K WC-1 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619511-000-00
-Issued: 2026-10-29
-Address: 22506 E 7TH PL
-Contractor: 
-Valuation: 155715.0
-Units: </description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619508-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1447-HU-2021 ELEV-C GFA-60K AC CKTOP-45K WH-160K WC-3 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619508-000-00
-Issued: 2026-10-29
-Address: 22498 E 7TH PL
-Contractor: 
-Valuation: 151935.0
-Units: </description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
