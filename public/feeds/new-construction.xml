@@ -1153,42 +1153,14 @@ Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|aurora|26-2667550-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-235.2504-MC-2021 ELEV-A GFA-79K AC CKTOP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <guid isPermaLink="false">CO|fort collins|b2608072</guid>
+      <title>[Fort Collins] 2020   SQUIB LN </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00345&amp;agencyCode=FTCOLLINS</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 26-2667550-000-00
+Permit: B2608072
 Issued: 2026-11-23
-Address: 1675 S HALEYVILLE ST
-Contractor: 
-Valuation: 263865.0
-Units: </description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2605721</guid>
-      <title>[Fort Collins] 1720   MIDSHIP WAY </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00274&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605721
-Issued: 2026-11-23
-Address: 1720   MIDSHIP WAY 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2605730</guid>
-      <title>[Fort Collins] 1721   MIDSHIP WAY </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00275&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2605730
-Issued: 2026-11-23
-Address: 1721   MIDSHIP WAY 
+Address: 2020   SQUIB LN 
 Contractor: 
 Valuation: 
 Units: </description>
@@ -1209,16 +1181,44 @@ Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|fort collins|b2608072</guid>
-      <title>[Fort Collins] 2020   SQUIB LN </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00345&amp;agencyCode=FTCOLLINS</link>
+      <guid isPermaLink="false">CO|fort collins|b2605730</guid>
+      <title>[Fort Collins] 1721   MIDSHIP WAY </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00275&amp;agencyCode=FTCOLLINS</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: B2608072
+Permit: B2605730
 Issued: 2026-11-23
-Address: 2020   SQUIB LN 
+Address: 1721   MIDSHIP WAY 
 Contractor: 
 Valuation: 
+Units: </description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|fort collins|b2605721</guid>
+      <title>[Fort Collins] 1720   MIDSHIP WAY </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00274&amp;agencyCode=FTCOLLINS</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2605721
+Issued: 2026-11-23
+Address: 1720   MIDSHIP WAY 
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2667550-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-235.2504-MC-2021 ELEV-A GFA-79K AC CKTOP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2667550-000-00
+Issued: 2026-11-23
+Address: 1675 S HALEYVILLE ST
+Contractor: 
+Valuation: 263865.0
 Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2182,6 +2182,20 @@ Units: </description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|fort collins|b2608618</guid>
+      <title>[Fort Collins] 2004   SKIFF LN </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00348&amp;agencyCode=FTCOLLINS</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2608618
+Issued: 2026-11-16
+Address: 2004   SKIFF LN 
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10124</guid>
       <title>[Douglas County] 3409 FERVID ST, CASTLE ROCK CO 80108</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10124%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -2220,20 +2234,6 @@ Issued: 2026-11-16
 Address: 7885 S DEER PARK ST
 Contractor: 
 Valuation: 362565.0
-Units: </description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2608618</guid>
-      <title>[Fort Collins] 2004   SKIFF LN </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00348&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2608618
-Issued: 2026-11-16
-Address: 2004   SKIFF LN 
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2364,6 +2364,20 @@ Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|fort collins|b2608651</guid>
+      <title>[Fort Collins] 3115   WINDWARD WAY </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00350&amp;agencyCode=FTCOLLINS</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2608651
+Issued: 2026-11-13
+Address: 3115   WINDWARD WAY 
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10610</guid>
       <title>[Douglas County] 8581 PIEDRA RIVER ST, LITTLETON CO 80125</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10610%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -2417,20 +2431,6 @@ Address: 5291 COMANCHE DR, LARKSPUR CO 80118
 Contractor: 
 Valuation: 411786.28125
 Units: 1</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2608651</guid>
-      <title>[Fort Collins] 3115   WINDWARD WAY </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00350&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2608651
-Issued: 2026-11-13
-Address: 3115   WINDWARD WAY 
-Contractor: 
-Valuation: 
-Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3037,42 +3037,14 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|douglas county|26-09672</guid>
-      <title>[Douglas County] 8637 YELLOWCRESS ST, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09672%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <guid isPermaLink="false">CO|fort collins|b2601828</guid>
+      <title>[Fort Collins] 1739   CARNOUSTIE DR </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00133&amp;agencyCode=FTCOLLINS</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 26-09672
+Permit: B2601828
 Issued: 2026-11-04
-Address: 8637 YELLOWCRESS ST, LITTLETON CO 80125
-Contractor: 
-Valuation: 317897.375
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2601746</guid>
-      <title>[Fort Collins] 1727   CARNOUSTIE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00093&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2601746
-Issued: 2026-11-04
-Address: 1727   CARNOUSTIE DR 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2601811</guid>
-      <title>[Fort Collins] 1721   CARNOUSTIE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00117&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2601811
-Issued: 2026-11-04
-Address: 1721   CARNOUSTIE DR 
+Address: 1739   CARNOUSTIE DR 
 Contractor: 
 Valuation: 
 Units: </description>
@@ -3093,17 +3065,45 @@ Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|fort collins|b2601828</guid>
-      <title>[Fort Collins] 1739   CARNOUSTIE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00133&amp;agencyCode=FTCOLLINS</link>
+      <guid isPermaLink="false">CO|fort collins|b2601811</guid>
+      <title>[Fort Collins] 1721   CARNOUSTIE DR </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00117&amp;agencyCode=FTCOLLINS</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: B2601828
+Permit: B2601811
 Issued: 2026-11-04
-Address: 1739   CARNOUSTIE DR 
+Address: 1721   CARNOUSTIE DR 
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|fort collins|b2601746</guid>
+      <title>[Fort Collins] 1727   CARNOUSTIE DR </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00093&amp;agencyCode=FTCOLLINS</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2601746
+Issued: 2026-11-04
+Address: 1727   CARNOUSTIE DR 
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-09672</guid>
+      <title>[Douglas County] 8637 YELLOWCRESS ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09672%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-09672
+Issued: 2026-11-04
+Address: 8637 YELLOWCRESS ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 317897.375
+Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
