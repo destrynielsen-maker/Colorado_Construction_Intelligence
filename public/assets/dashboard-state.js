@@ -14,6 +14,10 @@ window.PermitDashboardConfig = Object.freeze({
         route === '/zdb7qr0btyrg0xpl/arcgis/rest/services/odc_dev_residentialconstpermit_p/featureserver/316/query' &&
         url.searchParams.get('where') === `PERMIT_NUM = '${permit.permit_number}'` &&
         url.searchParams.get('f') === 'html') return url.href;
+    if (permit?.jurisdiction === 'Thornton' && /^PR[RC]NEW20\d{7}$/.test(permit.permit_number) &&
+        url.hostname === 'maps.thorntonco.gov' && route === '/citydevweb/rest/services/permits/mapserver/1/query' &&
+        url.searchParams.get('where') === `PermitNumber = '${permit.permit_number}'` &&
+        url.searchParams.get('f') === 'html') return url.href;
     if (url.hostname === 'services.arcgis.com' && route.endsWith('/query') && url.searchParams.has('where') &&
         (route.includes('/all_permits_view/') || route.includes('/construction_permits/'))) return url.href;
     return '';

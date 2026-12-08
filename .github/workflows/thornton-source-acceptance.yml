@@ -1,0 +1,28 @@
+name: Thornton issued-building source check
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/colorado_permits/collectors/thornton.py'
+      - 'tests/test_thornton.py'
+      - '.github/workflows/thornton-source-acceptance.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Check official dates, address deduplication and retained exports
+        env:
+          PYTHONPATH: src
+          THORNTON_HOSTED_ACCEPTANCE: '1'
+        run: python -m unittest discover -s tests -p test_thornton.py -v
