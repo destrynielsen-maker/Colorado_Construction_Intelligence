@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:31:22+00:00",
+  "generated_at": "2026-12-08T19:31:30+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -106,6 +106,18 @@
       "combined_valuation": 1570171.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "PREMIER HOMES INC.",
+      "permits_90d": 4,
+      "single_family": 4,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 604230.0,
+      "jurisdictions": [
+        "Pueblo and Boone"
       ],
       "top_score": 20
     },
@@ -312,6 +324,18 @@
         "Boulder"
       ],
       "top_score": 30
+    },
+    {
+      "contractor": "HARCO SERVICES LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 1761000.0,
+      "jurisdictions": [
+        "Pueblo and Boone"
+      ],
+      "top_score": 45
     },
     {
       "contractor": "BURKE BUILDERS LLC",
@@ -758,6 +782,18 @@
       "top_score": 20
     },
     {
+      "contractor": "RH ENTERPRISES INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 235859.0,
+      "jurisdictions": [
+        "Pueblo and Boone"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "RBDTEST-016",
       "permits_90d": 1,
       "single_family": 1,
@@ -766,6 +802,18 @@
       "combined_valuation": 185999.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "SKY CREEK HOMES LTD",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 144601.0,
+      "jurisdictions": [
+        "Pueblo and Boone"
       ],
       "top_score": 20
     },

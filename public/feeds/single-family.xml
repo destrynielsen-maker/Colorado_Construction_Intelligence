@@ -341,6 +341,48 @@ Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610772</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610772
+Issued: 2026-12-03
+Address: 4745 DESERT CANDLE DR 81001
+Contractor: SKY CREEK HOMES LTD
+Valuation: 144601.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610794</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610794
+Issued: 2026-12-03
+Address: 2304 STARBOARD LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 179095.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610796</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610796
+Issued: 2026-12-03
+Address: 2903 W 18TH ST 81003
+Contractor: PREMIER HOMES INC.
+Valuation: 96177.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-07917</guid>
       <title>[Douglas County] 7207 COMANCHE CT, LARKSPUR CO 80118</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07917%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -771,6 +813,20 @@ Issued: 2026-11-30
 Address: 11261 PURA VIDA WAY FOUNTAIN 80817
 Contractor: CHALLENGER BUILDING, LLC
 Valuation: 400236.0
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610572</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-30&amp;endyear=2026-11-30</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610572
+Issued: 2026-11-30
+Address: 4929 WILLOWCREST CT 81005
+Contractor: RH ENTERPRISES INC
+Valuation: 235859.0
 Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2177,6 +2233,34 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610095</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-16&amp;endyear=2026-11-16</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610095
+Issued: 2026-11-16
+Address: 2309 STARBOARD LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 154997.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610093</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-16&amp;endyear=2026-11-16</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610093
+Issued: 2026-11-16
+Address: 6214 SAWYER RIDGE DR 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 173961.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|larimer county|26-res0489</guid>
       <title>[Larimer County] Residential - Single Family Home</title>
       <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/75f9db67-e429-4911-9bc9-d50ea04d02c4</link>
@@ -3420,90 +3504,6 @@ Address: 3578 EVELYN LN COLORADO SPRINGS 80907
 Contractor: MELODY HOMES, INC.
 Valuation: 298275.0
 Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67696</guid>
-      <title>[Pikes Peak Regional Building Department] 3584 EVELYN LN COLORADO SPRINGS 80907</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q67696
-Issued: 2026-11-02
-Address: 3584 EVELYN LN COLORADO SPRINGS 80907
-Contractor: MELODY HOMES, INC.
-Valuation: 320595.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09254</guid>
-      <title>[Douglas County] 14854 PERRY PARK RD, LARKSPUR CO 80118</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09254%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 26-09254
-Issued: 2026-11-02
-Address: 14854 PERRY PARK RD, LARKSPUR CO 80118
-Contractor: 
-Valuation: 666028.75
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09676</guid>
-      <title>[Douglas County] 6974 PERRY PARK RD, LARKSPUR CO 80118</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09676%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09676
-Issued: 2026-11-02
-Address: 6974 PERRY PARK RD, LARKSPUR CO 80118
-Contractor: 
-Valuation: 411698.59375
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2658052-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2140-HR-2021 ELEV- FH GFA-72K AC WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2658052-000-00
-Issued: 2026-11-02
-Address: 2456 S GRAND BAKER ST
-Contractor: 
-Valuation: 224385.0
-Units: </description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2658050-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2379-HR-2021 ELEV-FH GFA-60K AC-1 WH-ELEC WC-3 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2658050-000-00
-Issued: 2026-11-02
-Address: 2455 S GRAND BAKER ST
-Contractor: 
-Valuation: 249480.0
-Units: </description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2658049-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2379-HR-2021 ELEV-CR GFA-60K AC-1 WH-ELEC WC-3 BSMT-NONE CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2658049-000-00
-Issued: 2026-11-02
-Address: 2444 S GOLD BUG ST
-Contractor: 
-Valuation: 249480.0
-Units: </description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610939</guid>
+      <title>[Pueblo and Boone] New non-residential building</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-07&amp;endyear=2026-12-07</link>
+      <description>Category: COMMERCIAL
+Score: 45
+Permit: 2610939
+Issued: 2026-12-07
+Address: 415 E 40TH ST 81008
+Contractor: HARCO SERVICES LLC
+Valuation: 1761000.0
+Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|comm25-00149</guid>
       <title>[Arvada] 9178 NOBLE WAY</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -3507,20 +3521,6 @@ Contractor:
 Valuation: 1.0
 Units: </description>
       <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2546272-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2546272-000-00
-Issued: 2025-07-24
-Address: 15574 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
