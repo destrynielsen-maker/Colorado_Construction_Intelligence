@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:42:44+00:00",
+  "generated_at": "2026-12-08T06:48:21+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -398,7 +398,7 @@
       "top_score": 30
     },
     {
-      "contractor": "REDSTONE CONSTRUCTION INC",
+      "contractor": "1111 PAPPASARC EUDORA LLC",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
@@ -410,7 +410,7 @@
       "top_score": 30
     },
     {
-      "contractor": "1111 PAPPASARC EUDORA LLC",
+      "contractor": "REDSTONE CONSTRUCTION INC",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
@@ -542,7 +542,7 @@
       "top_score": 25
     },
     {
-      "contractor": "RYAN HOMES INC",
+      "contractor": "DUBLIN HOMES LLC",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
@@ -554,7 +554,7 @@
       "top_score": 25
     },
     {
-      "contractor": "DUBLIN HOMES LLC",
+      "contractor": "RYAN HOMES INC",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
@@ -578,7 +578,7 @@
       "top_score": 25
     },
     {
-      "contractor": "COLUMBINE HOME BUILDERS",
+      "contractor": "KGN ASSET MANAGEMENT INC",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
@@ -590,7 +590,7 @@
       "top_score": 25
     },
     {
-      "contractor": "KGN ASSET MANAGEMENT INC",
+      "contractor": "COLUMBINE HOME BUILDERS",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
