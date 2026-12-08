@@ -5,6 +5,62 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|westminster|bldg26-4765</guid>
+      <title>[Westminster] 10170 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-4765</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDG26-4765
+Issued: 2026-12-08
+Address: 10170 AMES ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|westminster|bldg26-4767</guid>
+      <title>[Westminster] 10168 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-4767</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDG26-4767
+Issued: 2026-12-08
+Address: 10168 AMES ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|westminster|bldg26-5246</guid>
+      <title>[Westminster] 10142 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-5246</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDG26-5246
+Issued: 2026-12-08
+Address: 10142 AMES ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|westminster|bldg26-5247</guid>
+      <title>[Westminster] 10140 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-5247</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDG26-5247
+Issued: 2026-12-08
+Address: 10140 AMES ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2610939</guid>
       <title>[Pueblo and Boone] New non-residential building</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-07&amp;endyear=2026-12-07</link>
@@ -341,6 +397,48 @@ Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610796</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610796
+Issued: 2026-12-03
+Address: 2903 W 18TH ST 81003
+Contractor: PREMIER HOMES INC.
+Valuation: 96177.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610794</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610794
+Issued: 2026-12-03
+Address: 2304 STARBOARD LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 179095.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610772</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610772
+Issued: 2026-12-03
+Address: 4745 DESERT CANDLE DR 81001
+Contractor: SKY CREEK HOMES LTD
+Valuation: 144601.0
+Units: 1</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71933</guid>
       <title>[Pikes Peak Regional Building Department] 10262 SPRY ST COLORADO SPRINGS 80924</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -449,48 +547,6 @@ Issued: 2026-12-03
 Address: 8720 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 405816.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pueblo and boone|2610772</guid>
-      <title>[Pueblo and Boone] New single-family detached residence</title>
-      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 2610772
-Issued: 2026-12-03
-Address: 4745 DESERT CANDLE DR 81001
-Contractor: SKY CREEK HOMES LTD
-Valuation: 144601.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pueblo and boone|2610794</guid>
-      <title>[Pueblo and Boone] New single-family detached residence</title>
-      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 2610794
-Issued: 2026-12-03
-Address: 2304 STARBOARD LN 81008
-Contractor: PREMIER HOMES INC.
-Valuation: 179095.0
-Units: 1</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pueblo and boone|2610796</guid>
-      <title>[Pueblo and Boone] New single-family detached residence</title>
-      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-03&amp;endyear=2026-12-03</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 2610796
-Issued: 2026-12-03
-Address: 2903 W 18TH ST 81003
-Contractor: PREMIER HOMES INC.
-Valuation: 96177.0
 Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -957,20 +1013,6 @@ Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q71212</guid>
-      <title>[Pikes Peak Regional Building Department] 11261 PURA VIDA WAY FOUNTAIN 80817</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q71212
-Issued: 2026-11-30
-Address: 11261 PURA VIDA WAY FOUNTAIN 80817
-Contractor: CHALLENGER BUILDING, LLC
-Valuation: 400236.0
-Units: 1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2610572</guid>
       <title>[Pueblo and Boone] New single-family detached residence</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-30&amp;endyear=2026-11-30</link>
@@ -981,6 +1023,20 @@ Issued: 2026-11-30
 Address: 4929 WILLOWCREST CT 81005
 Contractor: RH ENTERPRISES INC
 Valuation: 235859.0
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71212</guid>
+      <title>[Pikes Peak Regional Building Department] 11261 PURA VIDA WAY FOUNTAIN 80817</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: Q71212
+Issued: 2026-11-30
+Address: 11261 PURA VIDA WAY FOUNTAIN 80817
+Contractor: CHALLENGER BUILDING, LLC
+Valuation: 400236.0
 Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2504,6 +2560,34 @@ Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610095</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-16&amp;endyear=2026-11-16</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610095
+Issued: 2026-11-16
+Address: 2309 STARBOARD LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 154997.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2610093</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-16&amp;endyear=2026-11-16</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2610093
+Issued: 2026-11-16
+Address: 6214 SAWYER RIDGE DR 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 173961.0
+Units: 1</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q69754</guid>
       <title>[Pikes Peak Regional Building Department] 1000 SOFTWARE TESTING BLVD COLORADO SPRINGS 80910</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -2612,34 +2696,6 @@ Issued: 2026-11-16
 Address: 6635 DRAGONTAIL TER COLORADO SPRINGS 80925
 Contractor: MELODY HOMES, INC.
 Valuation: 322624.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pueblo and boone|2610095</guid>
-      <title>[Pueblo and Boone] New single-family detached residence</title>
-      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-16&amp;endyear=2026-11-16</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 2610095
-Issued: 2026-11-16
-Address: 2309 STARBOARD LN 81008
-Contractor: PREMIER HOMES INC.
-Valuation: 154997.0
-Units: 1</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pueblo and boone|2610093</guid>
-      <title>[Pueblo and Boone] New single-family detached residence</title>
-      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-11-16&amp;endyear=2026-11-16</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 2610093
-Issued: 2026-11-16
-Address: 6214 SAWYER RIDGE DR 81008
-Contractor: PREMIER HOMES INC.
-Valuation: 173961.0
 Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3453,62 +3509,6 @@ Address: 8770 POCATELLO TRL COLORADO SPRINGS 80908
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 966011.0
 Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68295</guid>
-      <title>[Pikes Peak Regional Building Department] 3382 ASPIRE DR COLORADO SPRINGS 80922</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q68295
-Issued: 2026-11-05
-Address: 3382 ASPIRE DR COLORADO SPRINGS 80922
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 276631.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68283</guid>
-      <title>[Pikes Peak Regional Building Department] 3378 ASPIRE DR COLORADO SPRINGS 80922</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q68283
-Issued: 2026-11-05
-Address: 3378 ASPIRE DR COLORADO SPRINGS 80922
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 276631.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2664018-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-TELLER-OR-2021 ELEV-PRAIRIE (2)GFA-97K/78K AC - 2 FPL-35K CKTP-65K WH-200K BBQ-40K WC-6 UNFIN BSMT-WALKOUT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2664018-000-00
-Issued: 2026-11-05
-Address: 8124 S BERSSHINE ST
-Contractor: 
-Valuation: 478905.0
-Units: </description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2664011-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-WESLYN-OR-2021 ELEV-FH (2)GFA-78K/78K (2)AC FPL-35K CKTP-65K WH-200K BBQ-40K WC-5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2664011-000-00
-Issued: 2026-11-05
-Address: 8113 S BERSSHINE ST
-Contractor: 
-Valuation: 397005.0
-Units: </description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
