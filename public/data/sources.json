@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:34:44+00:00",
+  "generated_at": "2026-12-08T12:34:34+00:00",
   "sources": [
     {
       "source": "Aurora",
@@ -16,8 +16,8 @@
       "freshness_threshold_days": 10,
       "previous_records_seen": 25239,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44",
       "note": "Official City of Aurora Building Permits ArcGIS layer; rolling ~18 months Future-dated issue fields excluded from freshness (1)."
@@ -37,8 +37,8 @@
       "freshness_threshold_days": 8,
       "previous_records_seen": 107,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://www.pprbd.org/Information/Reports",
       "note": "Official public issued-building reports, Project Code 101 new single-family housing. monthly 2026-11-01 through 2026-11-30 (83 permits) and weekly 2026-11-28 through 2026-12-04 (28 permits). Overlapping reports reconcile to 107 unique issuer and permit IDs."
@@ -58,8 +58,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 101,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0",
       "note": "Unincorporated Douglas County. Official issue dates searched from 2026-09-10 through 2026-12-08. 101 records reconciled. Source scope covers explicit custom and stock new homes and new apartment and townhouse permits. Building records in incorporated towns are separate."
@@ -79,11 +79,11 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 5,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://permits.arvada.org/eTRAKiT3/Search/permit.aspx",
-      "note": "City of Arvada official issue dates from 2026-11-25 through 2026-12-08. 202 export records reconciled to the city's search count. Coverage includes detached new homes and new multifamily building permits with issued or finaled status. 1 source issue date(s) were after the collection date and excluded."
+      "note": "City of Arvada official issue dates from 2026-11-25 through 2026-12-08. 203 export records reconciled to the city's search count. Coverage includes detached new homes and new multifamily building permits with issued or finaled status. 1 source issue date(s) were after the collection date and excluded."
     },
     {
       "source": "Larimer County",
@@ -100,8 +100,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 7,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/search",
       "note": "Larimer County Building Division issuances. 345 public permit records reconciled from 2026-11-09 through 2026-12-08; 7 issued new single-family homes and new principal commercial buildings collected. County issuer follows the official permitting source, independent of postal city."
@@ -121,8 +121,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 7,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0",
       "note": "City of Boulder issue dates from 2026-09-10 through 2026-12-08. 7 source candidates reconciled, 7 confirmed new detached homes and duplexes. Scope is limited to issued principal permits with matching work descriptions."
@@ -142,7 +142,7 @@
       "freshness_threshold_days": 30,
       "previous_records_seen": 54,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
       "last_success_at": null,
       "cached_data_available": true,
       "source_url": "https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/Building_Permits/FeatureServer/0",
@@ -163,8 +163,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 31,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316",
       "note": "City-issued residential New Building records from 2026-09-10 through 2026-12-08: 197 GIS rows reconciled, 31 qualifying detached one-family permits. Latest issue date among scanned New Building rows: 2026-12-04. Scope requires certificate of occupancy, one reported unit, sole statistical code 001, and no reported cancellation or accessory work in the address. Issue date basis: Denver ArcGIS DATE_ISSUED, the day the construction permit fee was paid. Latest status is unreported. Other residential types, commercial permits and planning records are outside coverage."
@@ -184,11 +184,11 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 42,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-08T07:34:44+00:00",
-      "last_success_at": "2026-12-08T07:34:44+00:00",
+      "last_attempt_at": "2026-12-08T12:34:34+00:00",
+      "last_success_at": "2026-12-08T12:34:34+00:00",
       "cached_data_available": true,
       "source_url": "https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1",
-      "note": "City issue dates from 2026-09-10 through 2026-12-08: 1125 GIS rows reconciled; 42 unique scoped permits accepted. 4 foundation-only or similarly restricted permit identities held outside coverage. Scope covers detached single-family boilerplate homes, primary multifamily shells and selected ground-up commercial records. Townhome child permits and accessory work are excluded. Shell address rows share one permit number and valuation. Dates use the City's Mountain time zone. Coverage is limited to the City's mapped records."
+      "note": "City issue dates from 2026-09-10 through 2026-12-08: 1134 GIS rows reconciled; 42 unique scoped permits accepted. 4 foundation-only or similarly restricted permit identities held outside coverage. Scope covers detached single-family boilerplate homes, primary multifamily shells and selected ground-up commercial records. Townhome child permits and accessory work are excluded. Shell address rows share one permit number and valuation. Dates use the City's Mountain time zone. Coverage is limited to the City's mapped records."
     }
   ]
 }
