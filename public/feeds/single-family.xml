@@ -103,16 +103,16 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q72072</guid>
-      <title>[Pikes Peak Regional Building Department] 8712 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908</title>
-      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <guid isPermaLink="false">CO|thornton|prrnew202605839</guid>
+      <title>[Thornton] 6319 JUNIPER DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605839%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: Q72072
+Permit: PRRNEW202605839
 Issued: 2026-12-04
-Address: 8712 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 376902.0
+Address: 6319 JUNIPER DR
+Contractor: 
+Valuation: 953349.48
 Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -131,16 +131,16 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605839</guid>
-      <title>[Thornton] 6319 JUNIPER DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605839%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q72072</guid>
+      <title>[Pikes Peak Regional Building Department] 8712 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
-Permit: PRRNEW202605839
+Permit: Q72072
 Issued: 2026-12-04
-Address: 6319 JUNIPER DR
-Contractor: 
-Valuation: 953349.48
+Address: 8712 CEDAR RAPIDS LOOP COLORADO SPRINGS 80908
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 376902.0
 Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -621,6 +621,20 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605569</guid>
+      <title>[Thornton] 6915 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605569%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605569
+Issued: 2026-12-01
+Address: 6915 E 149TH DR
+Contractor: 
+Valuation: 437203.65
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-09853</guid>
       <title>[Douglas County] 8542 PIEDRA RIVER ST, LITTLETON CO 80125</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09853%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -691,20 +705,6 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605569</guid>
-      <title>[Thornton] 6915 E 149TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605569%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605569
-Issued: 2026-12-01
-Address: 6915 E 149TH DR
-Contractor: 
-Valuation: 437203.65
-Units: 1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|boulder|91fec8e9-4351-4085-8e04-7162e4efc23c</guid>
       <title>[Boulder] 425 IRIS AVE, BOULDER CO 80304</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2791fec8e9-4351-4085-8e04-7162e4efc23c%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -771,6 +771,20 @@ Issued: 2026-11-30
 Address: 11261 PURA VIDA WAY FOUNTAIN 80817
 Contractor: CHALLENGER BUILDING, LLC
 Valuation: 400236.0
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605568</guid>
+      <title>[Thornton] 6905 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605568%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605568
+Issued: 2026-11-30
+Address: 6905 E 149TH DR
+Contractor: 
+Valuation: 430714.23
 Units: 1</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -873,20 +887,6 @@ Units: </description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605568</guid>
-      <title>[Thornton] 6905 E 149TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605568%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605568
-Issued: 2026-11-30
-Address: 6905 E 149TH DR
-Contractor: 
-Valuation: 430714.23
-Units: 1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71036</guid>
       <title>[Pikes Peak Regional Building Department] 16735 HAPPY LANDING DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -901,20 +901,6 @@ Units: 1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|douglas county|26-10916</guid>
-      <title>[Douglas County] 13740 SKY POND WAY, PARKER CO 80138</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10916%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-10916
-Issued: 2026-11-25
-Address: 13740 SKY POND WAY, PARKER CO 80138
-Contractor: 
-Valuation: 369053.53125
-Units: 1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|thornton|prrnew202601497</guid>
       <title>[Thornton] 2622 E 103RD AVE</title>
       <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202601497%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
@@ -925,6 +911,20 @@ Issued: 2026-11-25
 Address: 2622 E 103RD AVE
 Contractor: 
 Valuation: 457473.5
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-10916</guid>
+      <title>[Douglas County] 13740 SKY POND WAY, PARKER CO 80138</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10916%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-10916
+Issued: 2026-11-25
+Address: 13740 SKY POND WAY, PARKER CO 80138
+Contractor: 
+Valuation: 369053.53125
 Units: 1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1223,6 +1223,48 @@ Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605564</guid>
+      <title>[Thornton] 6865 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605564%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605564
+Issued: 2026-11-23
+Address: 6865 E 149TH DR
+Contractor: 
+Valuation: 441410.7
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605563</guid>
+      <title>[Thornton] 6875 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605563%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605563
+Issued: 2026-11-23
+Address: 6875 E 149TH DR
+Contractor: 
+Valuation: 430714.23
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605562</guid>
+      <title>[Thornton] 6885 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605562%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605562
+Issued: 2026-11-23
+Address: 6885 E 149TH DR
+Contractor: 
+Valuation: 415472.52
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|fort collins|b2608072</guid>
       <title>[Fort Collins] 2020   SQUIB LN </title>
       <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00345&amp;agencyCode=FTCOLLINS</link>
@@ -1290,48 +1332,6 @@ Address: 1675 S HALEYVILLE ST
 Contractor: 
 Valuation: 263865.0
 Units: </description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605563</guid>
-      <title>[Thornton] 6875 E 149TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605563%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605563
-Issued: 2026-11-23
-Address: 6875 E 149TH DR
-Contractor: 
-Valuation: 430714.23
-Units: 1</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605564</guid>
-      <title>[Thornton] 6865 E 149TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605564%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605564
-Issued: 2026-11-23
-Address: 6865 E 149TH DR
-Contractor: 
-Valuation: 441410.7
-Units: 1</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605562</guid>
-      <title>[Thornton] 6885 E 149TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605562%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605562
-Issued: 2026-11-23
-Address: 6885 E 149TH DR
-Contractor: 
-Valuation: 415472.52
-Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1615,20 +1615,6 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605093</guid>
-      <title>[Thornton] 6309 JUNIPER DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605093%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: PRRNEW202605093
-Issued: 2026-11-19
-Address: 6309 JUNIPER DR
-Contractor: 
-Valuation: 713887.78
-Units: 1</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|thornton|prrnew202605131</guid>
       <title>[Thornton] 14826 LEYDEN ST</title>
       <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605131%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
@@ -1643,6 +1629,20 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605093</guid>
+      <title>[Thornton] 6309 JUNIPER DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605093%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605093
+Issued: 2026-11-19
+Address: 6309 JUNIPER DR
+Contractor: 
+Valuation: 713887.78
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|thornton|prrnew202604902</guid>
       <title>[Thornton] 14875 E 148TH CT</title>
       <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604902%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
@@ -1653,6 +1653,34 @@ Issued: 2026-11-19
 Address: 14875 E 148TH CT
 Contractor: 
 Valuation: 947671.16
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605543</guid>
+      <title>[Thornton] 6662 E 148TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605543%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605543
+Issued: 2026-11-19
+Address: 6662 E 148TH DR
+Contractor: 
+Valuation: 353650.15
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604160</guid>
+      <title>[Thornton] 6861 E 148TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604160%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604160
+Issued: 2026-11-19
+Address: 6861 E 148TH DR
+Contractor: 
+Valuation: 353225.82
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1723,34 +1751,6 @@ Issued: 2026-11-19
 Address: 1631 CASTLE POINTE DR, CASTLE ROCK CO 80104
 Contractor: 
 Valuation: 154099.671875
-Units: 1</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605543</guid>
-      <title>[Thornton] 6662 E 148TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605543%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605543
-Issued: 2026-11-19
-Address: 6662 E 148TH DR
-Contractor: 
-Valuation: 353650.15
-Units: 1</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202604160</guid>
-      <title>[Thornton] 6861 E 148TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604160%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202604160
-Issued: 2026-11-19
-Address: 6861 E 148TH DR
-Contractor: 
-Valuation: 353225.82
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2695,6 +2695,48 @@ Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605570</guid>
+      <title>[Thornton] 6925 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605570%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605570
+Issued: 2026-11-10
+Address: 6925 E 149TH DR
+Contractor: 
+Valuation: 394651.14
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604252</guid>
+      <title>[Thornton] 2549 E 151ST AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604252%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604252
+Issued: 2026-11-10
+Address: 2549 E 151ST AVE
+Contractor: 
+Valuation: 353784.97
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202601500</guid>
+      <title>[Thornton] 2621 E 102ND PL</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202601500%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202601500
+Issued: 2026-11-10
+Address: 2621 E 102ND PL
+Contractor: 
+Valuation: 476776.18
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10205</guid>
       <title>[Douglas County] 6031 MOXIE CIR, PARKER CO 80134</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10205%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -2748,48 +2790,6 @@ Address: 5289 N DENALI BLVD
 Contractor: 
 Valuation: 262185.0
 Units: </description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605570</guid>
-      <title>[Thornton] 6925 E 149TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605570%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202605570
-Issued: 2026-11-10
-Address: 6925 E 149TH DR
-Contractor: 
-Valuation: 394651.14
-Units: 1</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202604252</guid>
-      <title>[Thornton] 2549 E 151ST AVE</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604252%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202604252
-Issued: 2026-11-10
-Address: 2549 E 151ST AVE
-Contractor: 
-Valuation: 353784.97
-Units: 1</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202601500</guid>
-      <title>[Thornton] 2621 E 102ND PL</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202601500%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202601500
-Issued: 2026-11-10
-Address: 2621 E 102ND PL
-Contractor: 
-Valuation: 476776.18
-Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3059,6 +3059,48 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604250</guid>
+      <title>[Thornton] 3391 E 152ND CIR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604250%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604250
+Issued: 2026-11-04
+Address: 3391 E 152ND CIR
+Contractor: 
+Valuation: 489315.95
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604249</guid>
+      <title>[Thornton] 3387 E 152ND CIR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604249%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604249
+Issued: 2026-11-04
+Address: 3387 E 152ND CIR
+Contractor: 
+Valuation: 386838.83
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202603927</guid>
+      <title>[Thornton] 6851 E 148TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202603927%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202603927
+Issued: 2026-11-04
+Address: 6851 E 148TH DR
+Contractor: 
+Valuation: 441955.04
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|fort collins|b2601828</guid>
       <title>[Fort Collins] 1739   CARNOUSTIE DR </title>
       <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00133&amp;agencyCode=FTCOLLINS</link>
@@ -3129,48 +3171,6 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202603927</guid>
-      <title>[Thornton] 6851 E 148TH DR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202603927%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202603927
-Issued: 2026-11-04
-Address: 6851 E 148TH DR
-Contractor: 
-Valuation: 441955.04
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202604249</guid>
-      <title>[Thornton] 3387 E 152ND CIR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604249%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202604249
-Issued: 2026-11-04
-Address: 3387 E 152ND CIR
-Contractor: 
-Valuation: 386838.83
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202604250</guid>
-      <title>[Thornton] 3391 E 152ND CIR</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604250%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: PRRNEW202604250
-Issued: 2026-11-04
-Address: 3391 E 152ND CIR
-Contractor: 
-Valuation: 489315.95
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q67915</guid>
       <title>[Pikes Peak Regional Building Department] 3810 EDGECLIFF CT COLORADO SPRINGS 80904</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -3213,6 +3213,34 @@ Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605295</guid>
+      <title>[Thornton] 15221 OLIVE ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605295%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605295
+Issued: 2026-11-03
+Address: 15221 OLIVE ST
+Contractor: 
+Valuation: 751001.21
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605236</guid>
+      <title>[Thornton] 15205 PONTIAC ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605236%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605236
+Issued: 2026-11-03
+Address: 15205 PONTIAC ST
+Contractor: 
+Valuation: 632429.93
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q67908</guid>
       <title>[Pikes Peak Regional Building Department] 16840 BLUEBERRY LN MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -3251,34 +3279,6 @@ Issued: 2026-11-03
 Address: 4900 EDDLEMAN CT COLORADO SPRINGS 80925
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 473452.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605236</guid>
-      <title>[Thornton] 15205 PONTIAC ST</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605236%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: PRRNEW202605236
-Issued: 2026-11-03
-Address: 15205 PONTIAC ST
-Contractor: 
-Valuation: 632429.93
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605295</guid>
-      <title>[Thornton] 15221 OLIVE ST</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605295%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: PRRNEW202605295
-Issued: 2026-11-03
-Address: 15221 OLIVE ST
-Contractor: 
-Valuation: 751001.21
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>

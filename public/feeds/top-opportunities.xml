@@ -598,6 +598,20 @@ Units: 1</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605045</guid>
+      <title>[Thornton] 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605045%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: PRRNEW202605045
+Issued: 2026-11-04
+Address: 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST
+Contractor: 
+Valuation: 899171.23
+Units: 3</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2605852-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | PRAIRIE POINT MAINTENANCE FACILITY
 S-1 = 7,484  B = 4,588  R-3 = 1,800</title>
@@ -610,20 +624,6 @@ Address: 17801 E NOVA DR
 Contractor: 
 Valuation: 5077369.0
 Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605045</guid>
-      <title>[Thornton] 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605045%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 45
-Permit: PRRNEW202605045
-Issued: 2026-11-04
-Address: 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST
-Contractor: 
-Valuation: 899171.23
-Units: 3</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
