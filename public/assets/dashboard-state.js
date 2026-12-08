@@ -1,3 +1,31 @@
+const thorntonReportFiles = {
+  '2026-09': 'building-permit-report-september',
+  '2026-10': 'building-permit-report-october-2026'
+};
+
+const thorntonReportedPermits = {
+  PRRNEW202600453: ['2026-09-24', 111],
+  PRRNEW202601543: ['2026-09-23', 112],
+  PRRNEW202603926: ['2026-09-16', 115],
+  PRRNEW202604239: ['2026-09-18', 116],
+  PRRNEW202604240: ['2026-09-18', 116],
+  PRRNEW202604246: ['2026-09-18', 116],
+  PRRNEW202604247: ['2026-09-18', 116],
+  PRRNEW202604465: ['2026-09-16', 118],
+  PRRNEW202604466: ['2026-09-24', 118],
+  PRCNEW202601028: ['2026-10-05', 4],
+  PRCNEW202601049: ['2026-10-21', 4],
+  PRCNEW202601050: ['2026-10-22', 4],
+  PRRNEW202604251: ['2026-10-16', 98],
+  PRRNEW202604400: ['2026-10-02', 98],
+  PRRNEW202604416: ['2026-10-29', 98],
+  PRRNEW202604974: ['2026-10-07', 99],
+  PRRNEW202604986: ['2026-10-07', 99],
+  PRRNEW202605075: ['2026-10-29', 99],
+  PRRNEW202605129: ['2026-10-22', 100],
+  PRRNEW202605134: ['2026-10-15', 100]
+};
+
 window.PermitDashboardConfig = Object.freeze({
   filename: 'colorado-construction-matching.csv',
   showConfidence: true,
@@ -17,12 +45,22 @@ window.PermitDashboardConfig = Object.freeze({
     if (permit?.jurisdiction === 'Thornton' && /^PR[RC]NEW20\d{7}$/.test(permit.permit_number) &&
         url.hostname === 'maps.thorntonco.gov' && route === '/citydevweb/rest/services/permits/mapserver/1/query' &&
         url.searchParams.get('where') === `PermitNumber = '${permit.permit_number}'` &&
-        url.searchParams.get('f') === 'html') return url.href;
+        url.searchParams.get('f') === 'html') {
+      const reported = thorntonReportedPermits[permit.permit_number];
+      if (reported?.[0] === permit.issued_date) {
+        const [issued, page] = reported;
+        return `https://www.thorntonco.gov/media/file/${thorntonReportFiles[issued.slice(0, 7)]}#page=${page}`;
+      }
+      return url.href;
+    }
     if (url.hostname === 'services.arcgis.com' && route.endsWith('/query') && url.searchParams.has('where') &&
         (route.includes('/all_permits_view/') || route.includes('/construction_permits/'))) return url.href;
     return '';
   },
   issuerScope(issuer) {
+    if (issuer === 'Thornton') {
+      return 'Matched September and October permits link to City report pages. Newer records link to the City GIS, which may block browser access.';
+    }
     return issuer === 'Pikes Peak Regional Building Department'
       ? 'Verified scope: new single-family permits from the official Pikes Peak report.' : '';
   }
