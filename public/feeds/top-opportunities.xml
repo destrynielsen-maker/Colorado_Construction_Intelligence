@@ -613,6 +613,20 @@ Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605045</guid>
+      <title>[Thornton] 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605045%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: PRRNEW202605045
+Issued: 2026-11-04
+Address: 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST
+Contractor: 
+Valuation: 899171.23
+Units: 3</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q68150</guid>
       <title>[Pikes Peak Regional Building Department] 10541 ALAMAR WAY COLORADO SPRINGS 80908</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -641,6 +655,20 @@ Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604416</guid>
+      <title>[Thornton] 14875 ONEIDA ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604416%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: PRRNEW202604416
+Issued: 2026-10-29
+Address: 14875 ONEIDA ST
+Contractor: 
+Valuation: 1466257.69
+Units: 5</description>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|denver|2026-rescon-0001677</guid>
       <title>[Denver] 4560 W Evans AVE</title>
       <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001677%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
@@ -655,6 +683,20 @@ Units: 1</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prcnew202601050</guid>
+      <title>[Thornton] 650 E 148TH AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRCNEW202601050%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: COMMERCIAL
+Score: 50
+Permit: PRCNEW202601050
+Issued: 2026-10-22
+Address: 650 E 148TH AVE
+Contractor: 
+Valuation: 10485198.57
+Units: </description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|boulder|21234651-a486-46de-abfb-755325132cf8</guid>
       <title>[Boulder] 918 JUNIPER AVE, BOULDER CO 80304</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2721234651-a486-46de-abfb-755325132cf8%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -667,6 +709,20 @@ Contractor: HAMMERWELL INCORPORATED
 Valuation: 2400000.0
 Units: 1</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prcnew202601049</guid>
+      <title>[Thornton] 14642 GRANT ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRCNEW202601049%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: COMMERCIAL
+Score: 45
+Permit: PRCNEW202601049
+Issued: 2026-10-21
+Address: 14642 GRANT ST
+Contractor: 
+Valuation: 9965086.43
+Units: </description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|denver|2026-rescon-0003298</guid>
@@ -723,6 +779,20 @@ Contractor:
 Valuation: 6500.0
 Units: </description>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prcnew202601028</guid>
+      <title>[Thornton] 7030 E 128TH AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRCNEW202601028%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: PRCNEW202601028
+Issued: 2026-10-05
+Address: 7030 E 128TH AVE
+Contractor: 
+Valuation: 1051566.0
+Units: </description>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|denver|2026-rescon-0002131</guid>
@@ -3445,76 +3515,6 @@ Units: </description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 25-2546272-000-00
-Issued: 2025-07-24
-Address: 15574 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2546267-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2546267-000-00
-Issued: 2025-07-24
-Address: 15574 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2546263-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2546263-000-00
-Issued: 2025-07-24
-Address: 15574 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2546260-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2546260-000-00
-Issued: 2025-07-24
-Address: 15574 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2546257-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2546257-000-00
-Issued: 2025-07-24
-Address: 15574 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2546255-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2546255-000-00
 Issued: 2025-07-24
 Address: 15574 E 12TH AVE
 Contractor: 

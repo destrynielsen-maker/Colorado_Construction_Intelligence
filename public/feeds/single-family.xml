@@ -117,6 +117,34 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604972</guid>
+      <title>[Thornton] 14856 LEYDEN ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604972%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202604972
+Issued: 2026-12-04
+Address: 14856 LEYDEN ST
+Contractor: 
+Valuation: 609528.27
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605839</guid>
+      <title>[Thornton] 6319 JUNIPER DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605839%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605839
+Issued: 2026-12-04
+Address: 6319 JUNIPER DR
+Contractor: 
+Valuation: 953349.48
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-10229</guid>
       <title>[Douglas County] 5221 SOLEDAD CIR, PARKER CO 80134</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10229%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -663,6 +691,20 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605569</guid>
+      <title>[Thornton] 6915 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605569%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605569
+Issued: 2026-12-01
+Address: 6915 E 149TH DR
+Contractor: 
+Valuation: 437203.65
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|boulder|91fec8e9-4351-4085-8e04-7162e4efc23c</guid>
       <title>[Boulder] 425 IRIS AVE, BOULDER CO 80304</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2791fec8e9-4351-4085-8e04-7162e4efc23c%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -831,6 +873,20 @@ Units: </description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605568</guid>
+      <title>[Thornton] 6905 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605568%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605568
+Issued: 2026-11-30
+Address: 6905 E 149TH DR
+Contractor: 
+Valuation: 430714.23
+Units: 1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71036</guid>
       <title>[Pikes Peak Regional Building Department] 16735 HAPPY LANDING DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -855,6 +911,20 @@ Issued: 2026-11-25
 Address: 13740 SKY POND WAY, PARKER CO 80138
 Contractor: 
 Valuation: 369053.53125
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202601497</guid>
+      <title>[Thornton] 2622 E 103RD AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202601497%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202601497
+Issued: 2026-11-25
+Address: 2622 E 103RD AVE
+Contractor: 
+Valuation: 457473.5
 Units: 1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1223,6 +1293,48 @@ Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605563</guid>
+      <title>[Thornton] 6875 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605563%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605563
+Issued: 2026-11-23
+Address: 6875 E 149TH DR
+Contractor: 
+Valuation: 430714.23
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605564</guid>
+      <title>[Thornton] 6865 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605564%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605564
+Issued: 2026-11-23
+Address: 6865 E 149TH DR
+Contractor: 
+Valuation: 441410.7
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605562</guid>
+      <title>[Thornton] 6885 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605562%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605562
+Issued: 2026-11-23
+Address: 6885 E 149TH DR
+Contractor: 
+Valuation: 415472.52
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|denver|2026-rescon-0002643</guid>
       <title>[Denver] 4891 N Lincoln ST</title>
       <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002643%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
@@ -1503,6 +1615,48 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605093</guid>
+      <title>[Thornton] 6309 JUNIPER DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605093%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605093
+Issued: 2026-11-19
+Address: 6309 JUNIPER DR
+Contractor: 
+Valuation: 713887.78
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605131</guid>
+      <title>[Thornton] 14826 LEYDEN ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605131%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605131
+Issued: 2026-11-19
+Address: 14826 LEYDEN ST
+Contractor: 
+Valuation: 596890.53
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604902</guid>
+      <title>[Thornton] 14875 E 148TH CT</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604902%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202604902
+Issued: 2026-11-19
+Address: 14875 E 148TH CT
+Contractor: 
+Valuation: 947671.16
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|larimer county|26-res0368</guid>
       <title>[Larimer County] Residential - Single Family Home</title>
       <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/498862a1-9ef8-4657-b48e-8f5bf910d17c</link>
@@ -1569,6 +1723,34 @@ Issued: 2026-11-19
 Address: 1631 CASTLE POINTE DR, CASTLE ROCK CO 80104
 Contractor: 
 Valuation: 154099.671875
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605543</guid>
+      <title>[Thornton] 6662 E 148TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605543%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605543
+Issued: 2026-11-19
+Address: 6662 E 148TH DR
+Contractor: 
+Valuation: 353650.15
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604160</guid>
+      <title>[Thornton] 6861 E 148TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604160%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604160
+Issued: 2026-11-19
+Address: 6861 E 148TH DR
+Contractor: 
+Valuation: 353225.82
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2569,6 +2751,48 @@ Units: </description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605570</guid>
+      <title>[Thornton] 6925 E 149TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605570%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202605570
+Issued: 2026-11-10
+Address: 6925 E 149TH DR
+Contractor: 
+Valuation: 394651.14
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604252</guid>
+      <title>[Thornton] 2549 E 151ST AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604252%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604252
+Issued: 2026-11-10
+Address: 2549 E 151ST AVE
+Contractor: 
+Valuation: 353784.97
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202601500</guid>
+      <title>[Thornton] 2621 E 102ND PL</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202601500%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202601500
+Issued: 2026-11-10
+Address: 2621 E 102ND PL
+Contractor: 
+Valuation: 476776.18
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q68791</guid>
       <title>[Pikes Peak Regional Building Department] 6421 CRIBBAGE TRL COLORADO SPRINGS 80923</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -2905,6 +3129,48 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202603927</guid>
+      <title>[Thornton] 6851 E 148TH DR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202603927%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202603927
+Issued: 2026-11-04
+Address: 6851 E 148TH DR
+Contractor: 
+Valuation: 441955.04
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604249</guid>
+      <title>[Thornton] 3387 E 152ND CIR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604249%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604249
+Issued: 2026-11-04
+Address: 3387 E 152ND CIR
+Contractor: 
+Valuation: 386838.83
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604250</guid>
+      <title>[Thornton] 3391 E 152ND CIR</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604250%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: PRRNEW202604250
+Issued: 2026-11-04
+Address: 3391 E 152ND CIR
+Contractor: 
+Valuation: 489315.95
+Units: 1</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q67915</guid>
       <title>[Pikes Peak Regional Building Department] 3810 EDGECLIFF CT COLORADO SPRINGS 80904</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -2985,6 +3251,34 @@ Issued: 2026-11-03
 Address: 4900 EDDLEMAN CT COLORADO SPRINGS 80925
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 473452.0
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605236</guid>
+      <title>[Thornton] 15205 PONTIAC ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605236%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605236
+Issued: 2026-11-03
+Address: 15205 PONTIAC ST
+Contractor: 
+Valuation: 632429.93
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605295</guid>
+      <title>[Thornton] 15221 OLIVE ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605295%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: PRRNEW202605295
+Issued: 2026-11-03
+Address: 15221 OLIVE ST
+Contractor: 
+Valuation: 751001.21
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3211,300 +3505,6 @@ Contractor:
 Valuation: 249480.0
 Units: </description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2657834-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-2612-HR-2021 ELEV-FH GFA-46K/53K (2)AC WH-ELEC WC-4 BSMT-NONE CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2657834-000-00
-Issued: 2026-11-02
-Address: 2413 S GOLD BUG ST
-Contractor: 
-Valuation: 274155.0
-Units: </description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2657833-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LEN-1974-HR-2021 ELEV-CR GFA-59K AC WH-ELEC WC-2 BSMT-NONE CS/FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2657833-000-00
-Issued: 2026-11-02
-Address: 2403 S GOLD BUG ST
-Contractor: 
-Valuation: 207270.0
-Units: </description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-06788</guid>
-      <title>[Douglas County] 5437 FREDDYS TRL, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-06788%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-06788
-Issued: 2026-10-30
-Address: 5437 FREDDYS TRL, PARKER CO 80134
-Contractor: 
-Valuation: 488192.625
-Units: 1</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-08628</guid>
-      <title>[Douglas County] 11000 STATE HIGHWAY 83, FRANKTOWN CO 80116</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08628%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-08628
-Issued: 2026-10-29
-Address: 11000 STATE HIGHWAY 83, FRANKTOWN CO 80116
-Contractor: 
-Valuation: 199780.703125
-Units: 1</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2656598-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-BURKLEE-OR-2021 ELEV-MC MODERN GFA-97K AC FPL-35K CKTP-65K WH-200K WC-4 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2656598-000-00
-Issued: 2026-10-29
-Address: 8103 S BERSSHINE ST
-Contractor: 
-Valuation: 285075.0
-Units: </description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619511-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1483-HU-2021 ELEV-C GFA-60K AC CKTOP-45K WH-160K WC-1 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619511-000-00
-Issued: 2026-10-29
-Address: 22506 E 7TH PL
-Contractor: 
-Valuation: 155715.0
-Units: </description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2619508-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DRH-1447-HU-2021 ELEV-C GFA-60K AC CKTOP-45K WH-160K WC-3 NO BSMT-CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2619508-000-00
-Issued: 2026-10-29
-Address: 22498 E 7TH PL
-Contractor: 
-Valuation: 151935.0
-Units: </description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|denver|2026-rescon-0002088</guid>
-      <title>[Denver] 1390 S Elizabeth ST</title>
-      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002088%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: 2026-RESCON-0002088
-Issued: 2026-10-28
-Address: 1390 S Elizabeth ST
-Contractor: BARONGER COLORADO
-Valuation: 653189
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09312</guid>
-      <title>[Douglas County] 8654 YELLOWCRESS ST, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09312%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 26-09312
-Issued: 2026-10-28
-Address: 8654 YELLOWCRESS ST, LITTLETON CO 80125
-Contractor: 
-Valuation: 551059.25
-Units: 1</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2601825</guid>
-      <title>[Fort Collins] 3532   BETHPAGE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00130&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2601825
-Issued: 2026-10-28
-Address: 3532   BETHPAGE DR 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2601775</guid>
-      <title>[Fort Collins] 3514   BETHPAGE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00098&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2601775
-Issued: 2026-10-28
-Address: 3514   BETHPAGE DR 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09937</guid>
-      <title>[Douglas County] 13895 SKY POND ST, PARKER CO 80138</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09937%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09937
-Issued: 2026-10-27
-Address: 13895 SKY POND ST, PARKER CO 80138
-Contractor: 
-Valuation: 382546.21875
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09898</guid>
-      <title>[Douglas County] 6262 BRIO LN, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09898%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09898
-Issued: 2026-10-27
-Address: 6262 BRIO LN, PARKER CO 80134
-Contractor: 
-Valuation: 246840.609375
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09896</guid>
-      <title>[Douglas County] 6275 BRIO LN, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09896%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09896
-Issued: 2026-10-27
-Address: 6275 BRIO LN, PARKER CO 80134
-Contractor: 
-Valuation: 260100.1875
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09895</guid>
-      <title>[Douglas County] 6115 MOXIE CIR, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09895%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09895
-Issued: 2026-10-27
-Address: 6115 MOXIE CIR, PARKER CO 80134
-Contractor: 
-Valuation: 241749.921875
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09882</guid>
-      <title>[Douglas County] 8568 PIEDRA RIVER ST, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09882%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09882
-Issued: 2026-10-27
-Address: 8568 PIEDRA RIVER ST, LITTLETON CO 80125
-Contractor: 
-Valuation: 370196.625
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09263</guid>
-      <title>[Douglas County] 1998 MOUNTAIN RANCH RD, LARKSPUR CO 80118</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09263%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09263
-Issued: 2026-10-27
-Address: 1998 MOUNTAIN RANCH RD, LARKSPUR CO 80118
-Contractor: 
-Valuation: 391972.0625
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-08766</guid>
-      <title>[Douglas County] 7808 MAJESTIC SKY DR, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08766%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-08766
-Issued: 2026-10-27
-Address: 7808 MAJESTIC SKY DR, PARKER CO 80134
-Contractor: 
-Valuation: 369301.15625
-Units: 1</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660149-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DWH-B986-AH-2021 ELEV-C (2)GFA-110K/45K (2)AC WH-180K WC-6 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660149-000-00
-Issued: 2026-10-27
-Address: 23855 E RIVER FRONT DR
-Contractor: 
-Valuation: 494760.0
-Units: </description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2555298-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED EPI-2214-WI-2021 ELEV-A GFA-60K AC CKTP-44K WH-199K WC-2.5 BSMT-NONE CS/SOG *SITE PLAN APPROVED AFTER 06/01/2007*</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 25-2555298-000-00
-Issued: 2026-10-27
-Address: 5471 N ELK ST
-Contractor: 
-Valuation: 193095.0
-Units: </description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|denver|2026-rescon-0001677</guid>
-      <title>[Denver] 4560 W Evans AVE</title>
-      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001677%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 30
-Permit: 2026-RESCON-0001677
-Issued: 2026-10-26
-Address: 4560 W Evans AVE
-Contractor: SIERRA BUILDING &amp; DESIGN LTD
-Valuation: 1175000
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

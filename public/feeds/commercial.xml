@@ -193,6 +193,34 @@ Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prcnew202601050</guid>
+      <title>[Thornton] 650 E 148TH AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRCNEW202601050%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: COMMERCIAL
+Score: 50
+Permit: PRCNEW202601050
+Issued: 2026-10-22
+Address: 650 E 148TH AVE
+Contractor: 
+Valuation: 10485198.57
+Units: </description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prcnew202601049</guid>
+      <title>[Thornton] 14642 GRANT ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRCNEW202601049%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: COMMERCIAL
+Score: 45
+Permit: PRCNEW202601049
+Issued: 2026-10-21
+Address: 14642 GRANT ST
+Contractor: 
+Valuation: 9965086.43
+Units: </description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|25-2525363-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | QUIKTRIP 4238|WITH CANOPIES-2|TRASH ENCLOSURE AND VACUUM HUT|</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -233,6 +261,20 @@ Contractor:
 Valuation: 6500.0
 Units: </description>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prcnew202601028</guid>
+      <title>[Thornton] 7030 E 128TH AVE</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRCNEW202601028%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: PRCNEW202601028
+Issued: 2026-10-05
+Address: 7030 E 128TH AVE
+Contractor: 
+Valuation: 1051566.0
+Units: </description>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|25-2572858-000-00</guid>

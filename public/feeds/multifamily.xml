@@ -257,6 +257,34 @@ Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202605045</guid>
+      <title>[Thornton] 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605045%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: PRRNEW202605045
+Issued: 2026-11-04
+Address: 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST
+Contractor: 
+Valuation: 899171.23
+Units: 3</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|thornton|prrnew202604416</guid>
+      <title>[Thornton] 14875 ONEIDA ST</title>
+      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202604416%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: PRRNEW202604416
+Issued: 2026-10-29
+Address: 14875 ONEIDA ST
+Contractor: 
+Valuation: 1466257.69
+Units: 5</description>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2615138-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | GROVE AT PINEWOOD APARTMENT CONDOMINIUM</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
