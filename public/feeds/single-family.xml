@@ -495,6 +495,20 @@ Units: </description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0002324</guid>
+      <title>[Denver] 1395 S Milwaukee ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002324%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: 2026-RESCON-0002324
+Issued: 2026-12-01
+Address: 1395 S Milwaukee ST
+Contractor: COGGESHALL CONSTRUCTION INC
+Valuation: 1237000
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q71449</guid>
       <title>[Pikes Peak Regional Building Department] 9549 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -859,6 +873,20 @@ Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2025-rescon-0002795</guid>
+      <title>[Denver] 4500 W 17th AVE</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272025-RESCON-0002795%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: 2025-RESCON-0002795
+Issued: 2026-11-24
+Address: 4500 W 17th AVE
+Contractor: 1111 PAPPASARC EUDORA LLC
+Valuation: 1100000
+Units: 1</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70933</guid>
       <title>[Pikes Peak Regional Building Department] 16753 MYSTIC CANYON DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1083,6 +1111,20 @@ Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0002561</guid>
+      <title>[Denver] 3890 N Wolff ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002561%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 2026-RESCON-0002561
+Issued: 2026-11-23
+Address: 3890 N Wolff ST
+Contractor: Q BUILDERS
+Valuation: 638330
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70744</guid>
       <title>[Pikes Peak Regional Building Department] 9559 HOLSTEIN WAY COLORADO SPRINGS 80927</title>
       <link>https://www.pprbd.org/File/Report?report=46</link>
@@ -1179,6 +1221,20 @@ Contractor:
 Valuation: 263865.0
 Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0002643</guid>
+      <title>[Denver] 4891 N Lincoln ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002643%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2026-RESCON-0002643
+Issued: 2026-11-21
+Address: 4891 N Lincoln ST
+Contractor: BURNHAM CUSTOM BUILDS, LLC.
+Valuation: 450000
+Units: 1</description>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q70539</guid>
@@ -1433,6 +1489,20 @@ Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0001973</guid>
+      <title>[Denver] 1150 S Cook ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001973%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 2026-RESCON-0001973
+Issued: 2026-11-19
+Address: 1150 S Cook ST
+Contractor: KGN ASSET MANAGEMENT INC
+Valuation: 750000
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|larimer county|26-res0368</guid>
       <title>[Larimer County] Residential - Single Family Home</title>
       <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/498862a1-9ef8-4657-b48e-8f5bf910d17c</link>
@@ -1513,6 +1583,20 @@ Issued: 2026-11-18
 Address: 10683 HORTON DR COLORADO SPRINGS 80925
 Contractor: TRALON HOMES, LLC
 Valuation: 1014878.0
+Units: 1</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0001124</guid>
+      <title>[Denver] 490 N Madison St</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001124%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: 2026-RESCON-0001124
+Issued: 2026-11-18
+Address: 490 N Madison St
+Contractor: DEJULIO CONSTRUCTION, INC.
+Valuation: 2000000
 Units: 1</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2065,6 +2149,20 @@ Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0002140</guid>
+      <title>[Denver] 5218 E Thrill PL</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002140%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2026-RESCON-0002140
+Issued: 2026-11-13
+Address: 5218 E Thrill PL
+Contractor: HABITAT FOR HUMANITY OF METRO DENVER INC
+Valuation: 150000
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|larimer county|26-res0507</guid>
       <title>[Larimer County] Residential - Single Family Home</title>
       <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/7b9c80e0-9e13-4efe-840f-cdf33b5059b6</link>
@@ -2173,6 +2271,20 @@ Issued: 2026-11-12
 Address: 8729 POCATELLO TRL COLORADO SPRINGS 80908
 Contractor: ELITE PROPERTIES OF AMERICA, INC.
 Valuation: 752450.0
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0000671</guid>
+      <title>[Denver] 2434 S Steele St SFR</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0000671%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2026-RESCON-0000671
+Issued: 2026-11-12
+Address: 2434 S Steele St SFR
+Contractor: BERVILLE INC
+Valuation: 420000
 Units: 1</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2383,6 +2495,20 @@ Issued: 2026-11-10
 Address: 5447 REMUDA RANCH PKWY, SEDALIA CO 80135
 Contractor: 
 Valuation: 506016.25
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0001816</guid>
+      <title>[Denver] 3547 N Glencoe ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001816%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2026-RESCON-0001816
+Issued: 2026-11-10
+Address: 3547 N Glencoe ST
+Contractor: HABITAT FOR HUMANITY OF METRO DENVER INC
+Valuation: 105093
 Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3185,6 +3311,20 @@ Units: </description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0002088</guid>
+      <title>[Denver] 1390 S Elizabeth ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0002088%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 2026-RESCON-0002088
+Issued: 2026-10-28
+Address: 1390 S Elizabeth ST
+Contractor: BARONGER COLORADO
+Valuation: 653189
+Units: 1</description>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|douglas county|26-09312</guid>
       <title>[Douglas County] 8654 YELLOWCRESS ST, LITTLETON CO 80125</title>
       <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09312%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
@@ -3353,158 +3493,18 @@ Units: </description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|douglas county|26-08714</guid>
-      <title>[Douglas County] 5183 SOLEDAD CIR, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08714%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-08714
-Issued: 2026-10-26
-Address: 5183 SOLEDAD CIR, PARKER CO 80134
-Contractor: 
-Valuation: 481643.625
-Units: 1</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2608202</guid>
-      <title>[Fort Collins] 459   WHISPERWIND LN </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00346&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2608202
-Issued: 2026-10-23
-Address: 459   WHISPERWIND LN 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660658-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-239.2390-MC-2021 ELEV-A GFA -79K AC CKTP-15K WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660658-000-00
-Issued: 2026-10-23
-Address: 24792 E COLORADO PL
-Contractor: 
-Valuation: 362040.0
-Units: </description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660655-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-139.1942-MC-2021 ELEV-C GFA-79K AC CKTP-15K WH-200K WC-3.5 FIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660655-000-00
-Issued: 2026-10-23
-Address: 24774 E MONTANA PL
-Contractor: 
-Valuation: 333165.0
-Units: </description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|boulder|21234651-a486-46de-abfb-755325132cf8</guid>
-      <title>[Boulder] 918 JUNIPER AVE, BOULDER CO 80304</title>
-      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2721234651-a486-46de-abfb-755325132cf8%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0001677</guid>
+      <title>[Denver] 4560 W Evans AVE</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001677%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
-Permit: BLD-SFD2026-00231
-Issued: 2026-10-22
-Address: 918 JUNIPER AVE, BOULDER CO 80304
-Contractor: HAMMERWELL INCORPORATED
-Valuation: 2400000.0
+Permit: 2026-RESCON-0001677
+Issued: 2026-10-26
+Address: 4560 W Evans AVE
+Contractor: SIERRA BUILDING &amp; DESIGN LTD
+Valuation: 1175000
 Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09554</guid>
-      <title>[Douglas County] 13701 MAHANA CT, PARKER CO 80138</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09554%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: 26-09554
-Issued: 2026-10-22
-Address: 13701 MAHANA CT, PARKER CO 80138
-Contractor: 
-Valuation: 516568.3125
-Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09606</guid>
-      <title>[Douglas County] 11238 AMBER LIGHT TRL, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09606%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09606
-Issued: 2026-10-22
-Address: 11238 AMBER LIGHT TRL, LITTLETON CO 80125
-Contractor: 
-Valuation: 314235.03125
-Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09588</guid>
-      <title>[Douglas County] 9727 PEAKBRIGHT CIR, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09588%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09588
-Issued: 2026-10-22
-Address: 9727 PEAKBRIGHT CIR, LITTLETON CO 80125
-Contractor: 
-Valuation: 322986.5
-Units: 1</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660688-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-224.1886-PP-2021 ELEV-B GFA-79K AC CKTP-15K WH-200K WC-3.5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660688-000-00
-Issued: 2026-10-22
-Address: 20427 E 56TH PL
-Contractor: 
-Valuation: 197925.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660685-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-222.1755-PP-2021 ELEV-B GFA-79K AC CKTP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660685-000-00
-Issued: 2026-10-22
-Address: 20417 E 56TH PL
-Contractor: 
-Valuation: 184170.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2660653-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-135.1384-MC-2021 ELEV-A GFA-79K AC FPL-25K CKTP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2660653-000-00
-Issued: 2026-10-22
-Address: 1654 S HALEYVILLE ST
-Contractor: 
-Valuation: 145110.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

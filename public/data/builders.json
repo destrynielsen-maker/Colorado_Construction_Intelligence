@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:38:03+00:00",
+  "generated_at": "2026-12-08T06:42:44+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -158,6 +158,30 @@
       "top_score": 25
     },
     {
+      "contractor": "LUX BUILDERS LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1346557,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "REDEUX DEVELOPMENTS LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1225272,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "BLACK OAK HOMES & DESIGN, INC.",
       "permits_90d": 2,
       "single_family": 2,
@@ -178,6 +202,18 @@
       "combined_valuation": 739910.6,
       "jurisdictions": [
         "Arvada"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "HABITAT FOR HUMANITY OF METRO DENVER INC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 255093,
+      "jurisdictions": [
+        "Denver"
       ],
       "top_score": 20
     },
@@ -226,6 +262,30 @@
       "combined_valuation": 2400000.0,
       "jurisdictions": [
         "Boulder"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "WELLS CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2100000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "DEJULIO CONSTRUCTION, INC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2000000,
+      "jurisdictions": [
+        "Denver"
       ],
       "top_score": 30
     },
@@ -290,6 +350,78 @@
       "top_score": 55
     },
     {
+      "contractor": "NEYER CONSTRUCTION INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1250000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "COGGESHALL CONSTRUCTION INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1237000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "ONE RESIDENTIAL BUILDERS",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1204935,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "SIERRA BUILDING & DESIGN LTD",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1175000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "REDSTONE CONSTRUCTION INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1100000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "1111 PAPPASARC EUDORA LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1100000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
       "contractor": "CANAAN COMPANY, LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -326,6 +458,18 @@
       "top_score": 30
     },
     {
+      "contractor": "HENRY DEVELOPMENT LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1000000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
+    },
+    {
       "contractor": "SADDLETREE HOLDINGS, INC",
       "permits_90d": 1,
       "single_family": 1,
@@ -346,6 +490,30 @@
       "combined_valuation": 976664.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "PINNACLE PROPERTIES & CONSTRUCTION SERVICES INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 974500,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "VINTAGE DENVER HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 900000,
+      "jurisdictions": [
+        "Denver"
       ],
       "top_score": 25
     },
@@ -374,6 +542,30 @@
       "top_score": 25
     },
     {
+      "contractor": "RYAN HOMES INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 800000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "DUBLIN HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 800000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "SCOTT HOMES LTD DESIGNERS & BUILDERS",
       "permits_90d": 1,
       "single_family": 1,
@@ -384,6 +576,114 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "COLUMBINE HOME BUILDERS",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 750000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "KGN ASSET MANAGEMENT INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 750000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "WEAVER'S CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 702561,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "BARONGER COLORADO",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 653189,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "Q BUILDERS",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 638330,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "DOKKEN BUILT LLC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 600866,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "COLSON BUILDERS LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 580000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "BURNHAM CUSTOM BUILDS, LLC.",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 450000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "BERVILLE INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 420000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 20
     },
     {
       "contractor": "BOULDER CREEK BUILDERS LLC",
@@ -406,6 +706,18 @@
       "combined_valuation": 393811.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "JUSTIN AND DYLAN LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 325000,
+      "jurisdictions": [
+        "Denver"
       ],
       "top_score": 20
     },
@@ -458,6 +770,18 @@
       "top_score": 20
     },
     {
+      "contractor": "MJF CONSTRUCTION & SUPPLIES",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 110000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "HIGH PLAINS HOME AND RANCH SERVICES INC",
       "permits_90d": 1,
       "single_family": 1,
@@ -466,6 +790,18 @@
       "combined_valuation": 105343.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "AGAINST THE GRAIN WORKSHOP LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 100000,
+      "jurisdictions": [
+        "Denver"
       ],
       "top_score": 20
     }
