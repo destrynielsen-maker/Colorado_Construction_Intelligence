@@ -53,6 +53,12 @@ window.PermitDashboardConfig = Object.freeze({
       }
       return url.href;
     }
+    if (permit?.jurisdiction === 'Pueblo and Boone' && /^\d{7}$/.test(permit.permit_number) &&
+        url.protocol === 'https:' && !url.port && !url.username && !url.password && !url.hash &&
+        url.hostname === 'socobd.com' && route === '/e-content/building-permit-pdf-generation.php' &&
+        permit.raw?.source_section === 'City Buildings' && /^20\d{2}-\d{2}-\d{2}$/.test(permit.issued_date) &&
+        url.searchParams.size === 2 && url.searchParams.get('startyear') === permit.issued_date &&
+        url.searchParams.get('endyear') === permit.issued_date) return url.href;
     if (url.hostname === 'services.arcgis.com' && route.endsWith('/query') && url.searchParams.has('where') &&
         (route.includes('/all_permits_view/') || route.includes('/construction_permits/'))) return url.href;
     return '';
