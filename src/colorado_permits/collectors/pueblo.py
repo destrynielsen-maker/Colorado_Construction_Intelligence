@@ -80,7 +80,7 @@ def _permit(row, issued):
     if not re.fullmatch(r"\$[\d,]+(?:\.\d{2})?", value):
         raise ValueError("SoCoBD primary building has an unrecognized printed valuation")
     building_use, units = scope
-    label = "New Single Family Residence" if units == 1 else "New Commercial Building"
+    label = "New single-family detached residence" if units == 1 else "New non-residential building"
     evidence = PDF + "?" + urlencode({"startyear": issued.isoformat(), "endyear": issued.isoformat()})
     company = contractor if contractor and contractor.upper() not in {"OWNER", "HOMEOWNER", "N/A", "NONE", "0"} else None
     return Permit(
@@ -111,7 +111,7 @@ def parse_report(html, start, end):
         if not table or table[0] != COLUMNS:
             raise ValueError("SoCoBD issued report column layout changed")
         data = table[1:]
-        if count == 0 and data == [("0",) * len(COLUMNS)]:
+        if data == [("0",) * len(COLUMNS)]:
             data = []
         if len(data) != count:
             raise ValueError(f"SoCoBD {heading} rows do not match its printed subtotal")
