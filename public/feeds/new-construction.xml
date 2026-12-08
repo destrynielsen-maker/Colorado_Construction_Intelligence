@@ -5,28 +5,14 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">CO|westminster|bldg26-4765</guid>
-      <title>[Westminster] 10170 AMES ST</title>
-      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-4765</link>
+      <guid isPermaLink="false">CO|westminster|bldg26-5247</guid>
+      <title>[Westminster] 10140 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-5247</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BLDG26-4765
+Permit: BLDG26-5247
 Issued: 2026-12-08
-Address: 10170 AMES ST
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|westminster|bldg26-4767</guid>
-      <title>[Westminster] 10168 AMES ST</title>
-      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-4767</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLDG26-4767
-Issued: 2026-12-08
-Address: 10168 AMES ST
+Address: 10140 AMES ST
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -47,14 +33,28 @@ Units: 1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">CO|westminster|bldg26-5247</guid>
-      <title>[Westminster] 10140 AMES ST</title>
-      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-5247</link>
+      <guid isPermaLink="false">CO|westminster|bldg26-4767</guid>
+      <title>[Westminster] 10168 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-4767</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BLDG26-5247
+Permit: BLDG26-4767
 Issued: 2026-12-08
-Address: 10140 AMES ST
+Address: 10168 AMES ST
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|westminster|bldg26-4765</guid>
+      <title>[Westminster] 10170 AMES ST</title>
+      <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-4765</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BLDG26-4765
+Issued: 2026-12-08
+Address: 10170 AMES ST
 Contractor: 
 Valuation: 
 Units: 1</description>
