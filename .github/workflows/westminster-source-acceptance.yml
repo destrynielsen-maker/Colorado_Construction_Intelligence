@@ -1,0 +1,35 @@
+name: Westminster issued-building source check
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/colorado_permits/collectors/arvada.py'
+      - 'src/colorado_permits/collectors/etrakit.py'
+      - 'src/colorado_permits/collectors/westminster.py'
+      - 'tests/test_westminster.py'
+      - '.github/workflows/westminster-source-acceptance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Verify public date windows, exact permit links, exports, and preservation
+        env:
+          PYTHONPATH: src
+          WESTMINSTER_HOSTED_ACCEPTANCE: '1'
+        run: |
+          python -m unittest discover -s tests -p 'test_arvada.py' -v
+          python -m unittest discover -s tests -p 'test_westminster.py' -v
