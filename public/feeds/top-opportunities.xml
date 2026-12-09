@@ -33,6 +33,20 @@ Units: </description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0001341</guid>
+      <title>[Denver] 880 S Race ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0001341%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: 2026-RESCON-0001341
+Issued: 2026-12-07
+Address: 880 S Race ST
+Contractor: BERVILLE INC
+Valuation: 1118077
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|comm25-00149</guid>
       <title>[Arvada] 9178 NOBLE WAY</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -3505,20 +3519,6 @@ Contractor:
 Valuation: 507879.0
 Units: </description>
       <pubDate>Thu, 31 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2547521-000-00</guid>
-      <title>[Aurora] XCEL ENERGY - STREET LIGHT EMERGENCY WO TO REPLACE A STREETLIGHT POLE AND OH WIRE THAT FEEDS THE SCHOOL LIGHTS*** NO FEE***</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 25-2547521-000-00
-Issued: 2025-07-28
-Address: 12445 E 2ND AVE
-Contractor: 
-Valuation: 1.0
-Units: </description>
-      <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

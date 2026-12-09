@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:44:16+00:00",
+  "generated_at": "2026-12-09T12:39:04+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -168,6 +168,18 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "BERVILLE INC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1538077,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 30
     },
     {
       "contractor": "LUX BUILDERS LLC",
@@ -692,18 +704,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 450000,
-      "jurisdictions": [
-        "Denver"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "BERVILLE INC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 420000,
       "jurisdictions": [
         "Denver"
       ],
