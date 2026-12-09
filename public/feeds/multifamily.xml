@@ -244,7 +244,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2647930-000-00</guid>
-      <title>[Aurora] CROSSBAR COMMONS - NEW MULTI-FAMILY BUILDING FOR AURORA HOUSING AUTHORITY</title>
+      <title>[Aurora] BUILDINGONLINE|CROSSBAR COMMONS - NEW MULTI-FAMILY BUILDING FOR AURORA HOUSING AUTHORITY</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: MULTIFAMILY
 Score: 60
@@ -325,22 +325,6 @@ Contractor:
 Valuation: 1000.0
 Units: 1</description>
       <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2562236-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | ALTA METRO CENTER
-
-R-2 Occupancy 110009 SF</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 60
-Permit: 25-2562236-000-00
-Issued: 2026-07-09
-Address: 15205 E CENTER AVE
-Contractor: 
-Valuation: 18000000.0
-Units: </description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2625363-000-00</guid>

@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2666961-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-ZIEGLER-OR-2021 ELEV-PRAIRIE (2)GFA-97K/78K (2)AC FPL-35K CKTP-65K WH-200K BBQ-40K WC-6 UNFINISHED BSMT - WALKOUT FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 26-2666961-000-00
+Issued: 2026-12-08
+Address: 28491 E PHILLIPS AVE
+Contractor: 
+Valuation: 505260.0
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|westminster|bldg26-5247</guid>
       <title>[Westminster] 10140 AMES ST</title>
       <link>https://develop.cityofwestminster.us/eTRAKiT/Search/Permit.aspx?ActivityNo=BLDG26-5247</link>
@@ -71,6 +85,48 @@ Issued: 2026-12-08
 Address: 215 N County Road 3 Johnstown CO 80534
 Contractor: 
 Valuation: 
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2642390-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-2805-AH-2021 ELEV-A GFA-80K AC CKTOP-15K WH- 199K OVEN-27K WC-2.5 FULL UNFIN BSMT FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2642390-000-00
+Issued: 2026-12-08
+Address: 3380 N HALEYVILLE CT
+Contractor: 
+Valuation: 226380.0
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2669512-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED LSH-4901-AH-2021 ELEV-B GFA-100K AC FPL-22K CKTP-57K WH-180K WC-3 UNFIN BSMT-WO FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669512-000-00
+Issued: 2026-12-08
+Address: 24487 E RIVER FRONT DR
+Contractor: 
+Valuation: 214515.0
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2669838-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED EPI-5007-MC-2021 ELEV-A (REAR ENH) (2)GFA-60K/40K (2)AC FPL-20K CKTP-51K WH-180K OVEN-18K WC-5 UNFIN BSMT-WO FTG/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669838-000-00
+Issued: 2026-12-08
+Address: 1981 S EATON PARK WAY
+Contractor: 
+Valuation: 370020.0
 Units: </description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3448,62 +3504,6 @@ Address: 8755 BUTTONWILLOW DR, LITTLETON CO 80125
 Contractor: 
 Valuation: 325051.3125
 Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2643706-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TPH-3201-AH-2021 ELEV- A GFA-60K AC CKTOP-15K WH-199K OVEN-27K WC-2.5 UNFIN FULL BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2643706-000-00
-Issued: 2026-11-03
-Address: 3384 N HALEYVILLE CT
-Contractor: 
-Valuation: 189735.0
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2612497-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED EPI-5005-MC-2021 ELEV-A GFA-40K/26K AC WH-199K WC-2.5 UNFINISHED WALKOUT BSMT FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2612497-000-00
-Issued: 2026-11-03
-Address: 1961 S EATON PARK WAY
-Contractor: 
-Valuation: 318045.0
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2519637-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED RIC-D945-HP-2021 ELEV-D GFA-40K AC CKTOP-56K WH-199K WC-2 NO BSMT-CS/SOG**SITE PLAN APPROVED AFTER 6/1/07**</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 25-2519637-000-00
-Issued: 2026-11-03
-Address: 6620 N NETHERLAND ST
-Contractor: 
-Valuation: 161910.0
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2519632-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED RIC-D944-HP-DIA ELEV-D GFA-40K AC CKTOP-56K WH-199K WC-2 NO BSMT-CS/SOG**SITE PLAN APPROVED AFTER 6/1/07**</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 25-2519632-000-00
-Issued: 2026-11-03
-Address: 6630 N NETHERLAND ST
-Contractor: 
-Valuation: 154875.0
-Units: </description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

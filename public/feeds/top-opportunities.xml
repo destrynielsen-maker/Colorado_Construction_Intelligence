@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|25-2504393-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | PICADILLY CROSSING BUILDING 2 - CORE AND SHELL</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 50
+Permit: 25-2504393-000-00
+Issued: 2026-12-08
+Address: 21201 E 6TH AVE
+Contractor: 
+Valuation: 16900500.0
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2610939</guid>
       <title>[Pueblo and Boone] New non-residential building</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-07&amp;endyear=2026-12-07</link>
@@ -543,7 +557,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2647930-000-00</guid>
-      <title>[Aurora] CROSSBAR COMMONS - NEW MULTI-FAMILY BUILDING FOR AURORA HOUSING AUTHORITY</title>
+      <title>[Aurora] BUILDINGONLINE|CROSSBAR COMMONS - NEW MULTI-FAMILY BUILDING FOR AURORA HOUSING AUTHORITY</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: MULTIFAMILY
 Score: 60
@@ -1115,22 +1129,6 @@ Contractor:
 Valuation: 6053.0
 Units: </description>
       <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2562236-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | ALTA METRO CENTER
-
-R-2 Occupancy 110009 SF</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 60
-Permit: 25-2562236-000-00
-Issued: 2026-07-09
-Address: 15205 E CENTER AVE
-Contractor: 
-Valuation: 18000000.0
-Units: </description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2631126-000-00</guid>
