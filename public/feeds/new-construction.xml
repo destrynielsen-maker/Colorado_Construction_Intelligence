@@ -61,6 +61,20 @@ Units: 1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0542</guid>
+      <title>[Larimer County] Residential - Single Famly Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/363104f1-73a2-4287-9f99-fca55cdf4049</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0542
+Issued: 2026-12-08
+Address: 215 N County Road 3 Johnstown CO 80534
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2610939</guid>
       <title>[Pueblo and Boone] New non-residential building</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-07&amp;endyear=2026-12-07</link>
@@ -3496,20 +3510,6 @@ Contractor:
 Valuation: 370959
 Units: 1</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68237</guid>
-      <title>[Pikes Peak Regional Building Department] 8770 POCATELLO TRL COLORADO SPRINGS 80908</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q68237
-Issued: 2026-11-05
-Address: 8770 POCATELLO TRL COLORADO SPRINGS 80908
-Contractor: ELITE PROPERTIES OF AMERICA, INC.
-Valuation: 966011.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
