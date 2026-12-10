@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|arvada|res26-01377</guid>
+      <title>[Arvada] 17067 W 92ND DR</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: RES26-01377
+Issued: 2026-12-10
+Address: 17067 W 92ND DR
+Contractor: TAYLOR MORRISON
+Valuation: 516382.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|res26-01376</guid>
+      <title>[Arvada] 17088 W 92ND DR</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: RES26-01376
+Issued: 2026-12-10
+Address: 17088 W 92ND DR
+Contractor: TAYLOR MORRISON
+Valuation: 414779.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2650055-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | IRA GRAY DUPLEX GARAGE 4 CAR GARAGE AND (1) 5 X 50 CONCRETE APRON</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -3481,34 +3509,6 @@ Address: 6031 MOXIE CIR, PARKER CO 80134
 Contractor: 
 Valuation: 250548.734375
 Units: 1</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09683</guid>
-      <title>[Douglas County] 3525 RECESS LN, CASTLE ROCK CO 80108</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09683%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09683
-Issued: 2026-11-10
-Address: 3525 RECESS LN, CASTLE ROCK CO 80108
-Contractor: 
-Valuation: 316214.28125
-Units: 1</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2665104-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-149.2483-WM-2021 ELEV- A GFA-80K AC FPL-25K CKTOP-15K WH-200K WC-3.5 FINISHED BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2665104-000-00
-Issued: 2026-11-10
-Address: 5129 N DENALI BLVD
-Contractor: 
-Valuation: 402255.0
-Units: </description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

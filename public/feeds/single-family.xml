@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|arvada|res26-01377</guid>
+      <title>[Arvada] 17067 W 92ND DR</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: RES26-01377
+Issued: 2026-12-10
+Address: 17067 W 92ND DR
+Contractor: TAYLOR MORRISON
+Valuation: 516382.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|arvada|res26-01376</guid>
+      <title>[Arvada] 17088 W 92ND DR</title>
+      <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: RES26-01376
+Issued: 2026-12-10
+Address: 17088 W 92ND DR
+Contractor: TAYLOR MORRISON
+Valuation: 414779.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2611099</guid>
       <title>[Pueblo and Boone] New single-family detached residence</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-09&amp;endyear=2026-12-09</link>
@@ -3475,34 +3503,6 @@ Issued: 2026-11-03
 Address: 9533 RUSSEL GULCH DR COLORADO SPRINGS 80927
 Contractor: CLAYTON PROPERTIES GROUP, INC.
 Valuation: 550895.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67875</guid>
-      <title>[Pikes Peak Regional Building Department] 9545 RUSSEL GULCH DR COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q67875
-Issued: 2026-11-03
-Address: 9545 RUSSEL GULCH DR COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 640344.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|thornton|prrnew202605295</guid>
-      <title>[Thornton] 15221 OLIVE ST</title>
-      <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605295%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: PRRNEW202605295
-Issued: 2026-11-03
-Address: 15221 OLIVE ST
-Contractor: 
-Valuation: 751001.21
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
