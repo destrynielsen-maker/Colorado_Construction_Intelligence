@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2650055-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | IRA GRAY DUPLEX GARAGE 4 CAR GARAGE AND (1) 5 X 50 CONCRETE APRON</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-2650055-000-00
+Issued: 2026-12-09
+Address: 1763 N BEELER ST
+Contractor: 
+Valuation: 84083.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|comm25-00149</guid>
       <title>[Arvada] 9178 NOBLE WAY</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>

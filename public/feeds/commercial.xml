@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2623565-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | CCSD - SITE CONCESSION STAND LOCATED AT CHEROKEE TRAIL HIGH SCHOOL (25901 S ARAPAHOE RD)</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 26-2623565-000-00
+Issued: 2026-12-09
+Address: 26081 E ARAPAHOE RD
+Contractor: 
+Valuation: 1600000.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|25-2504393-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | PICADILLY CROSSING BUILDING 2 - CORE AND SHELL</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>

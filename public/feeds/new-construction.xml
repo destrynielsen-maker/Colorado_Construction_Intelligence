@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2623565-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | CCSD - SITE CONCESSION STAND LOCATED AT CHEROKEE TRAIL HIGH SCHOOL (25901 S ARAPAHOE RD)</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 26-2623565-000-00
+Issued: 2026-12-09
+Address: 26081 E ARAPAHOE RD
+Contractor: 
+Valuation: 1600000.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2650055-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | IRA GRAY DUPLEX GARAGE 4 CAR GARAGE AND (1) 5 X 50 CONCRETE APRON</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-2650055-000-00
+Issued: 2026-12-09
+Address: 1763 N BEELER ST
+Contractor: 
+Valuation: 84083.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2611099</guid>
       <title>[Pueblo and Boone] New single-family detached residence</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-09&amp;endyear=2026-12-09</link>
@@ -268,6 +296,34 @@ Address: 24124 E 55TH AVE
 Contractor: 
 Valuation: 227325.0
 Units: </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-08981</guid>
+      <title>[Douglas County] 5471 COUNTRY CLUB DR, LARKSPUR CO 80118</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-08981%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-08981
+Issued: 2026-12-07
+Address: 5471 COUNTRY CLUB DR, LARKSPUR CO 80118
+Contractor: 
+Valuation: 350894.75
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|douglas county|26-05361</guid>
+      <title>[Douglas County] 8435 PIEDRA RIVER ST, LITTLETON CO 80125</title>
+      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-05361%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-05361
+Issued: 2026-12-07
+Address: 8435 PIEDRA RIVER ST, LITTLETON CO 80125
+Contractor: 
+Valuation: 435119.125
+Units: 1</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3454,62 +3510,6 @@ Contractor:
 Valuation: 402255.0
 Units: </description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2665103-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-149.2483-WM-2021 ELEV-A GFA-80K AC FPL-25K CKTP-15K WH-200K WC-3.5 UNFIN BSMT-FULL FTG/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2665103-000-00
-Issued: 2026-11-10
-Address: 5289 N DENALI BLVD
-Contractor: 
-Valuation: 262185.0
-Units: </description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2664282-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | WIC HQ EXPANSION - AUTOMATED GATE PERMIT | ELEC, STRUCT, FLS | STORAGE/WAREHOUSE</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 26-2664282-000-00
-Issued: 2026-11-09
-Address: 25751 E 64TH AVE
-Contractor: 
-Valuation: 20716.0
-Units: </description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2574493-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | CAPITAL IMPROVEMENTS PROJECT TO AURORA WATER AT SEAM WAREHOUSE AND TRADES BUILDI</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 25-2574493-000-00
-Issued: 2026-11-09
-Address: 26711 E QUINCY AVE
-Contractor: 
-Valuation: 25000.0
-Units: </description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q68791</guid>
-      <title>[Pikes Peak Regional Building Department] 6421 CRIBBAGE TRL COLORADO SPRINGS 80923</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 25
-Permit: Q68791
-Issued: 2026-11-09
-Address: 6421 CRIBBAGE TRL COLORADO SPRINGS 80923
-Contractor: TOLL BROS., INC.
-Valuation: 779674.0
-Units: 1</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
