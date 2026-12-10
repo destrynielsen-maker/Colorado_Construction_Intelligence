@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2611099</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-09&amp;endyear=2026-12-09</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2611099
+Issued: 2026-12-09
+Address: 5928 HARPER LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 173618.0
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|25-res0692</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/86393dfe-8db8-4445-81c3-487b2253ce0d</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 25-RES0692
+Issued: 2026-12-09
+Address: 1185 Turkey Trail Ln Estes Park CO 80517
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|25-2504393-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | PICADILLY CROSSING BUILDING 2 - CORE AND SHELL</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -3481,34 +3509,6 @@ Address: 6421 CRIBBAGE TRL COLORADO SPRINGS 80923
 Contractor: TOLL BROS., INC.
 Valuation: 779674.0
 Units: 1</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-07544</guid>
-      <title>[Douglas County] 3223 FERVID ST, CASTLE ROCK CO 80108</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07544%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-07544
-Issued: 2026-11-09
-Address: 3223 FERVID ST, CASTLE ROCK CO 80108
-Contractor: 
-Valuation: 401463.96875
-Units: 1</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2664745-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-139.1942-MC-2021 ELEV-C GFA-79K AC CKTOP-15K WH-200K WC-2.5 BSMT- NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2664745-000-00
-Issued: 2026-11-09
-Address: 24723 E COLORADO PL
-Contractor: 
-Valuation: 208425.0
-Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

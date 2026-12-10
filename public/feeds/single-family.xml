@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2611099</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-09&amp;endyear=2026-12-09</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2611099
+Issued: 2026-12-09
+Address: 5928 HARPER LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 173618.0
+Units: 1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|larimer county|25-res0692</guid>
+      <title>[Larimer County] Residential - Single Family Home</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/86393dfe-8db8-4445-81c3-487b2253ce0d</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 25-RES0692
+Issued: 2026-12-09
+Address: 1185 Turkey Trail Ln Estes Park CO 80517
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2666961-000-00</guid>
       <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED TOL-ZIEGLER-OR-2021 ELEV-PRAIRIE (2)GFA-97K/78K (2)AC FPL-35K CKTP-65K WH-200K BBQ-40K WC-6 UNFINISHED BSMT - WALKOUT FTG/SOG</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -3475,34 +3503,6 @@ Issued: 2026-11-03
 Address: 16840 BLUEBERRY LN MONUMENT 80132
 Contractor: MERITAGE HOMES OF COLORADO, INC.
 Valuation: 369631.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67895</guid>
-      <title>[Pikes Peak Regional Building Department] 11423 SHADBUSH LN COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q67895
-Issued: 2026-11-03
-Address: 11423 SHADBUSH LN COLORADO SPRINGS 80925
-Contractor: MERITAGE HOMES OF COLORADO, INC.
-Valuation: 461278.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67862</guid>
-      <title>[Pikes Peak Regional Building Department] 4900 EDDLEMAN CT COLORADO SPRINGS 80925</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q67862
-Issued: 2026-11-03
-Address: 4900 EDDLEMAN CT COLORADO SPRINGS 80925
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 473452.0
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>

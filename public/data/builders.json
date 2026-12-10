@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:32:22+00:00",
+  "generated_at": "2026-12-10T00:52:53+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -74,6 +74,18 @@
       "top_score": 60
     },
     {
+      "contractor": "PREMIER HOMES INC.",
+      "permits_90d": 5,
+      "single_family": 5,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 777848.0,
+      "jurisdictions": [
+        "Pueblo and Boone"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "WEEKLEY HOMES LLC",
       "permits_90d": 4,
       "single_family": 4,
@@ -106,18 +118,6 @@
       "combined_valuation": 1570171.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "PREMIER HOMES INC.",
-      "permits_90d": 4,
-      "single_family": 4,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 604230.0,
-      "jurisdictions": [
-        "Pueblo and Boone"
       ],
       "top_score": 20
     },
