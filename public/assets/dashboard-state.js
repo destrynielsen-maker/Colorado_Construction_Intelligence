@@ -54,6 +54,15 @@ window.PermitDashboardConfig = Object.freeze({
   },
   evidence(url, permit) {
     const route = url.pathname.toLowerCase();
+    if (permit?.jurisdiction === 'Pikes Peak Regional Building Department' &&
+        /^[A-Z0-9]{5,12}$/.test(permit.permit_number) &&
+        url.protocol === 'https:' && !url.port && !url.username && !url.password && !url.hash &&
+        url.hostname === 'www.pprbd.org' && route === '/file/report' &&
+        url.searchParams.size === 1 && ['45', '46'].includes(url.searchParams.get('report'))) {
+      const detail = new URL('https://account.pprbd.org/PublicAccess/Permit_Details.aspx');
+      detail.searchParams.set('Permit', permit.permit_number);
+      return detail.href;
+    }
     if (url.hostname === 'accela-aca.fcgov.com' && route === '/citizenaccess/cap/capdetail.aspx' &&
         url.searchParams.get('agencyCode') === 'FTCOLLINS' && url.searchParams.has('capID1')) return url.href;
     if (url.hostname === 'onlineportal.larimer.org' && url.hash.startsWith('#/permit/')) return url.href;

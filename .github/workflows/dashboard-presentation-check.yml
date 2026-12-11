@@ -25,6 +25,21 @@ jobs:
         run: |
           for script in public/assets/*.js; do node --check "$script"; done
           python -m unittest discover -s tests -p test_classify.py -v
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          global.window = {};
+          require('./public/assets/dashboard-state.js');
+          const config = window.PermitDashboardConfig;
+          const permit = {jurisdiction: 'Pikes Peak Regional Building Department', permit_number: 'Q70507'};
+          const expected = 'https://account.pprbd.org/PublicAccess/Permit_Details.aspx?Permit=Q70507';
+          for (const report of ['45', '46']) {
+            const file = new URL('https://www.pprbd.org/File/Report?report=' + report);
+            assert.equal(config.evidence(file, permit), expected);
+            assert.equal(config.evidence(file, {...permit, jurisdiction: 'Other issuer'}), '');
+            assert.equal(config.evidence(file, {...permit, permit_number: 'Q7&000'}), '');
+          }
+          assert.equal(config.evidence(new URL('https://www.pprbd.org/File/Report?report=3'), permit), '');
+          JS
       - name: Verify snapshot IDs and public subscription links
         shell: python
         run: |
