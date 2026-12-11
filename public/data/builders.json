@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-11T18:19:03+00:00",
+  "generated_at": "2026-12-11T18:25:52+00:00",
   "builders": [
+    {
+      "contractor": "BLACK OAK HOMES & DESIGN, INC.",
+      "permits_90d": 22,
+      "single_family": 2,
+      "multifamily": 20,
+      "commercial": 0,
+      "combined_valuation": 12447896.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 50
+    },
+    {
+      "contractor": "MORROW CONSTRUCTION COMPANY, INC.",
+      "permits_90d": 20,
+      "single_family": 0,
+      "multifamily": 20,
+      "commercial": 0,
+      "combined_valuation": 7457880.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 45
+    },
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
       "permits_90d": 19,
@@ -15,15 +39,15 @@
     },
     {
       "contractor": "ELITE PROPERTIES OF AMERICA, INC.",
-      "permits_90d": 17,
+      "permits_90d": 18,
       "single_family": 17,
-      "multifamily": 0,
+      "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 9763423.0,
+      "combined_valuation": 10264606.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
-      "top_score": 30
+      "top_score": 50
     },
     {
       "contractor": "MELODY HOMES, INC.",
@@ -60,6 +84,30 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 20
+    },
+    {
+      "contractor": "TOLL BROS., INC.",
+      "permits_90d": 6,
+      "single_family": 3,
+      "multifamily": 3,
+      "commercial": 0,
+      "combined_valuation": 3743822.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 45
+    },
+    {
+      "contractor": "CASCO ENTERPRISES, INC.",
+      "permits_90d": 6,
+      "single_family": 0,
+      "multifamily": 6,
+      "commercial": 0,
+      "combined_valuation": 1310784.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 45
     },
     {
       "contractor": "COLORADO STRUCTURES INC",
@@ -146,18 +194,6 @@
       "top_score": 25
     },
     {
-      "contractor": "TOLL BROS., INC.",
-      "permits_90d": 3,
-      "single_family": 3,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 2401755.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
-      ],
-      "top_score": 25
-    },
-    {
       "contractor": "SKY VIEW HOMES OF COLORADO, INC",
       "permits_90d": 2,
       "single_family": 2,
@@ -214,18 +250,6 @@
       "combined_valuation": 1225272,
       "jurisdictions": [
         "Denver"
-      ],
-      "top_score": 25
-    },
-    {
-      "contractor": "BLACK OAK HOMES & DESIGN, INC.",
-      "permits_90d": 2,
-      "single_family": 2,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 1131550.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
     },

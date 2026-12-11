@@ -75,6 +75,20 @@ Units: </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q71781</guid>
+      <title>[Pikes Peak Regional Building Department] 3546-3548 GREENWAYS MAIN BLVD COLORADO SPRINGS 80922</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q71781
+Issued: 2026-12-03
+Address: 3546-3548 GREENWAYS MAIN BLVD COLORADO SPRINGS 80922
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 501183.0
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|boulder|02783379-e092-406b-91cd-f89e46044db9</guid>
       <title>[Boulder] 1084 GRANT PL, BOULDER CO 80302</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2702783379-e092-406b-91cd-f89e46044db9%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -171,6 +185,62 @@ Contractor:
 Valuation: 199461.71875
 Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69869</guid>
+      <title>[Pikes Peak Regional Building Department] 7603 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q69869
+Issued: 2026-11-17
+Address: 7603 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69870</guid>
+      <title>[Pikes Peak Regional Building Department] 7609 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q69870
+Issued: 2026-11-17
+Address: 7609 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69872</guid>
+      <title>[Pikes Peak Regional Building Department] 7615 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q69872
+Issued: 2026-11-17
+Address: 7615 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69875</guid>
+      <title>[Pikes Peak Regional Building Department] 7621 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q69875
+Issued: 2026-11-17
+Address: 7621 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|douglas county|25-07727</guid>
@@ -271,6 +341,552 @@ Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69449</guid>
+      <title>[Pikes Peak Regional Building Department] 1712 KEYSTONE CREST LN COLORADO SPRINGS 80905</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q69449
+Issued: 2026-11-13
+Address: 1712 KEYSTONE CREST LN COLORADO SPRINGS 80905
+Contractor: TOLL BROS., INC.
+Valuation: 447074.0
+Units: </description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69462</guid>
+      <title>[Pikes Peak Regional Building Department] 1716 KEYSTONE CREST LN COLORADO SPRINGS 80905</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q69462
+Issued: 2026-11-13
+Address: 1716 KEYSTONE CREST LN COLORADO SPRINGS 80905
+Contractor: TOLL BROS., INC.
+Valuation: 447919.0
+Units: </description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q69463</guid>
+      <title>[Pikes Peak Regional Building Department] 1720 KEYSTONE CREST LN COLORADO SPRINGS 80905</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q69463
+Issued: 2026-11-13
+Address: 1720 KEYSTONE CREST LN COLORADO SPRINGS 80905
+Contractor: TOLL BROS., INC.
+Valuation: 447074.0
+Units: </description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68313</guid>
+      <title>[Pikes Peak Regional Building Department] 7729 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68313
+Issued: 2026-11-05
+Address: 7729 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68314</guid>
+      <title>[Pikes Peak Regional Building Department] 7735 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68314
+Issued: 2026-11-05
+Address: 7735 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68315</guid>
+      <title>[Pikes Peak Regional Building Department] 7741 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68315
+Issued: 2026-11-05
+Address: 7741 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68317</guid>
+      <title>[Pikes Peak Regional Building Department] 7747 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68317
+Issued: 2026-11-05
+Address: 7747 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68287</guid>
+      <title>[Pikes Peak Regional Building Department] 9143 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68287
+Issued: 2026-11-05
+Address: 9143 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 384511.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68288</guid>
+      <title>[Pikes Peak Regional Building Department] 9143 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68288
+Issued: 2026-11-05
+Address: 9143 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68291</guid>
+      <title>[Pikes Peak Regional Building Department] 9163 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68291
+Issued: 2026-11-05
+Address: 9163 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 384511.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68292</guid>
+      <title>[Pikes Peak Regional Building Department] 9163 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68292
+Issued: 2026-11-05
+Address: 9163 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68299</guid>
+      <title>[Pikes Peak Regional Building Department] 9133 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68299
+Issued: 2026-11-05
+Address: 9133 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 384511.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68300</guid>
+      <title>[Pikes Peak Regional Building Department] 9133 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68300
+Issued: 2026-11-05
+Address: 9133 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68301</guid>
+      <title>[Pikes Peak Regional Building Department] 9133 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68301
+Issued: 2026-11-05
+Address: 9133 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68302</guid>
+      <title>[Pikes Peak Regional Building Department] 9133 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68302
+Issued: 2026-11-05
+Address: 9133 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 346296.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68319</guid>
+      <title>[Pikes Peak Regional Building Department] 9134 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68319
+Issued: 2026-11-05
+Address: 9134 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 384511.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68321</guid>
+      <title>[Pikes Peak Regional Building Department] 9134 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68321
+Issued: 2026-11-05
+Address: 9134 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68322</guid>
+      <title>[Pikes Peak Regional Building Department] 9134 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68322
+Issued: 2026-11-05
+Address: 9134 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68323</guid>
+      <title>[Pikes Peak Regional Building Department] 9134 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68323
+Issued: 2026-11-05
+Address: 9134 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 346296.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68332</guid>
+      <title>[Pikes Peak Regional Building Department] 9153 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68332
+Issued: 2026-11-05
+Address: 9153 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 384511.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68333</guid>
+      <title>[Pikes Peak Regional Building Department] 9153 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68333
+Issued: 2026-11-05
+Address: 9153 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68334</guid>
+      <title>[Pikes Peak Regional Building Department] 9153 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68334
+Issued: 2026-11-05
+Address: 9153 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68335</guid>
+      <title>[Pikes Peak Regional Building Department] 9153 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68335
+Issued: 2026-11-05
+Address: 9153 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 346296.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68337</guid>
+      <title>[Pikes Peak Regional Building Department] 9173 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68337
+Issued: 2026-11-05
+Address: 9173 HIGHLAND RIDGE HTS 105 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 384511.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68338</guid>
+      <title>[Pikes Peak Regional Building Department] 9173 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68338
+Issued: 2026-11-05
+Address: 9173 HIGHLAND RIDGE HTS 102 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68339</guid>
+      <title>[Pikes Peak Regional Building Department] 9173 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68339
+Issued: 2026-11-05
+Address: 9173 HIGHLAND RIDGE HTS 104 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 376563.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68340</guid>
+      <title>[Pikes Peak Regional Building Department] 9173 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q68340
+Issued: 2026-11-05
+Address: 9173 HIGHLAND RIDGE HTS 103 COLORADO SPRINGS 80920
+Contractor: MORROW CONSTRUCTION COMPANY, INC.
+Valuation: 346296.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68102</guid>
+      <title>[Pikes Peak Regional Building Department] 7740 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68102
+Issued: 2026-11-04
+Address: 7740 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68103</guid>
+      <title>[Pikes Peak Regional Building Department] 7722 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68103
+Issued: 2026-11-04
+Address: 7722 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68104</guid>
+      <title>[Pikes Peak Regional Building Department] 7728 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68104
+Issued: 2026-11-04
+Address: 7728 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68105</guid>
+      <title>[Pikes Peak Regional Building Department] 7734 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68105
+Issued: 2026-11-04
+Address: 7734 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68122</guid>
+      <title>[Pikes Peak Regional Building Department] 7620 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68122
+Issued: 2026-11-04
+Address: 7620 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68123</guid>
+      <title>[Pikes Peak Regional Building Department] 7614 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68123
+Issued: 2026-11-04
+Address: 7614 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68124</guid>
+      <title>[Pikes Peak Regional Building Department] 7608 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68124
+Issued: 2026-11-04
+Address: 7608 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68126</guid>
+      <title>[Pikes Peak Regional Building Department] 7602 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68126
+Issued: 2026-11-04
+Address: 7602 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68131</guid>
+      <title>[Pikes Peak Regional Building Department] 7764 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68131
+Issued: 2026-11-04
+Address: 7764 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 566621.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68134</guid>
+      <title>[Pikes Peak Regional Building Department] 7758 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68134
+Issued: 2026-11-04
+Address: 7758 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68135</guid>
+      <title>[Pikes Peak Regional Building Department] 7752 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68135
+Issued: 2026-11-04
+Address: 7752 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q68136</guid>
+      <title>[Pikes Peak Regional Building Department] 7746 ALMOND WOOD LOOP COLORADO SPRINGS 80908</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: Q68136
+Issued: 2026-11-04
+Address: 7746 ALMOND WOOD LOOP COLORADO SPRINGS 80908
+Contractor: BLACK OAK HOMES &amp; DESIGN, INC.
+Valuation: 565775.0
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|thornton|prrnew202605045</guid>
       <title>[Thornton] 15292 ELIZABETH ST | 15296 ELIZABETH ST | 15302 ELIZABETH ST</title>
       <link>https://maps.thorntonco.gov/citydevweb/rest/services/Permits/MapServer/1/query?where=PermitNumber+%3D+%27PRRNEW202605045%27&amp;outFields=PermitNumber%2CDateIssued%2CType%2CTypeOfWork%2CStatus%2CDescription%2CADDRESS%2CTotalValuation&amp;returnGeometry=false&amp;f=html</link>
@@ -283,6 +899,90 @@ Contractor:
 Valuation: 899171.23
 Units: 3</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67730</guid>
+      <title>[Pikes Peak Regional Building Department] 1860 S CASCADE AVE 101 COLORADO SPRINGS 80906</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q67730
+Issued: 2026-11-02
+Address: 1860 S CASCADE AVE 101 COLORADO SPRINGS 80906
+Contractor: CASCO ENTERPRISES, INC.
+Valuation: 218464.0
+Units: </description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67731</guid>
+      <title>[Pikes Peak Regional Building Department] 1860 S CASCADE AVE 102 COLORADO SPRINGS 80906</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q67731
+Issued: 2026-11-02
+Address: 1860 S CASCADE AVE 102 COLORADO SPRINGS 80906
+Contractor: CASCO ENTERPRISES, INC.
+Valuation: 218464.0
+Units: </description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67732</guid>
+      <title>[Pikes Peak Regional Building Department] 1860 S CASCADE AVE 103 COLORADO SPRINGS 80906</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q67732
+Issued: 2026-11-02
+Address: 1860 S CASCADE AVE 103 COLORADO SPRINGS 80906
+Contractor: CASCO ENTERPRISES, INC.
+Valuation: 218464.0
+Units: </description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67734</guid>
+      <title>[Pikes Peak Regional Building Department] 1870 S CASCADE AVE 101 COLORADO SPRINGS 80906</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q67734
+Issued: 2026-11-02
+Address: 1870 S CASCADE AVE 101 COLORADO SPRINGS 80906
+Contractor: CASCO ENTERPRISES, INC.
+Valuation: 218464.0
+Units: </description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67736</guid>
+      <title>[Pikes Peak Regional Building Department] 1870 S CASCADE AVE 102 COLORADO SPRINGS 80906</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q67736
+Issued: 2026-11-02
+Address: 1870 S CASCADE AVE 102 COLORADO SPRINGS 80906
+Contractor: CASCO ENTERPRISES, INC.
+Valuation: 218464.0
+Units: </description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q67743</guid>
+      <title>[Pikes Peak Regional Building Department] 1870 S CASCADE AVE 103 COLORADO SPRINGS 80906</title>
+      <link>https://www.pprbd.org/File/Report?report=46</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q67743
+Issued: 2026-11-02
+Address: 1870 S CASCADE AVE 103 COLORADO SPRINGS 80906
+Contractor: CASCO ENTERPRISES, INC.
+Valuation: 218464.0
+Units: </description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">CO|thornton|prrnew202604416</guid>
@@ -2810,76 +3510,6 @@ Contractor:
 Valuation: 15000.0
 Units: </description>
       <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2514566-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2514566-000-00
-Issued: 2025-03-17
-Address: 15430 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2514559-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2514559-000-00
-Issued: 2025-03-17
-Address: 15430 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2514557-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2514557-000-00
-Issued: 2025-03-17
-Address: 15430 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2514518-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2514518-000-00
-Issued: 2025-03-17
-Address: 15430 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2514515-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 1 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2514515-000-00
-Issued: 2025-03-17
-Address: 15430 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Mon, 17 Mar 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
