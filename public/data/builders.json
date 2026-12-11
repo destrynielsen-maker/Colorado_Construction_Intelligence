@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:25:52+00:00",
+  "generated_at": "2026-12-11T18:36:34+00:00",
   "builders": [
     {
       "contractor": "BLACK OAK HOMES & DESIGN, INC.",
@@ -60,6 +60,18 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "COLORADO COMMERCIAL CONSTRUCTION, INC.",
+      "permits_90d": 10,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 10,
+      "combined_valuation": 10374192.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 45
     },
     {
       "contractor": "EMPIRE COLORADO HOMES LP",
@@ -194,6 +206,18 @@
       "top_score": 25
     },
     {
+      "contractor": "NEWERA CONSTRUCTION, LLC",
+      "permits_90d": 2,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 6700000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 45
+    },
+    {
       "contractor": "SKY VIEW HOMES OF COLORADO, INC",
       "permits_90d": 2,
       "single_family": 2,
@@ -274,18 +298,6 @@
       "combined_valuation": 5555612.9,
       "jurisdictions": [
         "Boulder"
-      ],
-      "top_score": 35
-    },
-    {
-      "contractor": "NEWERA CONSTRUCTION, LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 5000000.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
       ],
       "top_score": 35
     },
@@ -720,6 +732,18 @@
         "Denver"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "FINE CONSTRUCTION, INC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 500000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 40
     },
     {
       "contractor": "BURNHAM CUSTOM BUILDS, LLC.",
