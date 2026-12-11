@@ -1,4 +1,4 @@
-"""Read-only acceptance against the same official residential permit report pair."""
+"""Read-only acceptance against the official November and weekly issued building reports."""
 import csv
 from datetime import datetime, timezone
 import json
@@ -10,8 +10,24 @@ from xml.etree import ElementTree
 
 from colorado_permits import pipeline
 from colorado_permits.collectors.base import new_session
-from colorado_permits.collectors.pikes_peak import PikesPeakCollector, REPORTS, fetch_report, parse_report
+from colorado_permits.collectors.pikes_peak import COMMERCIAL_CODES, PikesPeakCollector, REPORTS, fetch_report, parse_report
 from colorado_permits.storage import load_permits
+
+
+COMMERCIAL_CONTROLS = {
+    "Q68096": ("2026-11-04", "324"),
+    "Q69124": ("2026-11-11", "327"),
+    "Q70507": ("2026-11-20", "327"),
+    "Q69121": ("2026-11-11", "328"),
+    "Q69125": ("2026-11-11", "328"),
+    "Q69126": ("2026-11-11", "328"),
+    "Q69127": ("2026-11-11", "328"),
+    "Q69129": ("2026-11-11", "328"),
+    "Q69130": ("2026-11-11", "328"),
+    "Q69131": ("2026-11-11", "328"),
+    "Q69132": ("2026-11-11", "328"),
+    "Q69271": ("2026-11-12", "328"),
+}
 
 
 def feed_map(folder):
@@ -33,7 +49,12 @@ def main():
                     permit.issued_date, permit.raw["project_code"])
                 entries[permit.key] = permit
     attached = {p.permit_number: (p.issued_date, p.raw["project_code"])
-                for p in entries.values() if p.raw["project_code"] != "101"}
+                for p in entries.values() if p.raw["project_code"] in {"102", "103"}}
+    commercial = {p.permit_number: (p.issued_date, p.raw["project_code"])
+                  for p in entries.values() if p.raw["project_code"] in COMMERCIAL_CODES}
+    assert commercial == COMMERCIAL_CONTROLS
+    assert {p.address for p in entries.values() if p.permit_number == "Q70507"} == {
+        "6640 CAMDEN BLVD FOUNTAIN 80817"}
     assert sum(code == "102" for _, code in attached.values()) == 49
     assert sum(code == "103" for _, code in attached.values()) == 1
     assert attached["Q69875"] == ("2026-11-17", "102") and attached["Q71781"] == ("2026-12-03", "103")
@@ -68,13 +89,20 @@ def main():
             with (data / "permits.csv").open(encoding="utf-8", newline="") as stream:
                 tabular = list(csv.DictReader(stream))
             fields = ("permit_number", "issued_date", "classification")
-            controls = [{tuple(row[field] for field in fields) for row in sample if row["permit_number"] in attached
+            controls = [{tuple(row[field] for field in fields) for row in sample
+                         if row["permit_number"] in (attached.keys() | commercial.keys())
                          and row["jurisdiction"] == collector.name} for sample in (rows, tabular)]
-            assert controls[0] == controls[1] == {(pid, day, "MULTIFAMILY") for pid, (day, _) in attached.items()}
+            assert controls[0] == controls[1] == (
+                {(pid, day, "MULTIFAMILY") for pid, (day, _) in attached.items()}
+                | {(pid, day, "COMMERCIAL") for pid, (day, _) in commercial.items()}
+            )
             active = feed_map(feeds)
             attached_keys = {permit.key for permit in entries.values() if permit.permit_number in attached}
             assert attached_keys <= active["multifamily.xml"].keys()
             assert not (attached_keys & active["single-family.xml"].keys())
+            commercial_keys = {permit.key for permit in entries.values() if permit.permit_number in commercial}
+            assert commercial_keys <= active["commercial.xml"].keys()
+            assert not (commercial_keys & (active["single-family.xml"].keys() | active["multifamily.xml"].keys()))
             for name, old in old_feeds.items():
                 assert all(active[name][key] == old[key] for key in active[name].keys() & old.keys())
                 if old.keys() - active[name].keys():
@@ -83,7 +111,8 @@ def main():
                 failure = pipeline.run(root)["sources"][0]
             assert failure["technical_status"] == "error" and failure["last_success_at"] == success["last_success_at"]
             assert load_permits(ledger) == live and feed_map(feeds) == active
-    print(json.dumps({"attached_controls": attached, "coverage": observed.note, "preserved": len(prior)}))
+    print(json.dumps({"attached_controls": attached, "commercial_controls": commercial,
+                      "coverage": observed.note, "preserved": len(prior)}))
 
 
 if __name__ == "__main__":

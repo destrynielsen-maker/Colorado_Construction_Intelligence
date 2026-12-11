@@ -45,6 +45,8 @@ class ThorntonRetentionTest(TestCase):
             assert "Access hold" in health["note"] and health["technical_status"] == "error"
             assert health["newest_permit_date"] == previous["newest_permit_date"]
             after = json.loads((public / "data/permits.json").read_text(encoding="utf-8"))["permits"]
+            for rows in (prior_statewide, after):
+                rows.sort(key=lambda record: (record["jurisdiction"], record["permit_number"]))
             assert prior_statewide == after
             after_feeds = feed_map(feeds)
             assert old_feeds == after_feeds

@@ -1,4 +1,4 @@
-name: Pikes Peak attached issued housing (no deployment)
+name: Pikes Peak issued building acceptance (no deployment)
 
 on:
   pull_request:
@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   verify:
-    if: github.head_ref == 'collector/pikes-peak-attached-issued' && github.event.pull_request.head.repo.full_name == github.repository
+    if: github.head_ref == 'collector/pikes-peak-commercial-issued' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
