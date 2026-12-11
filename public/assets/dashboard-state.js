@@ -1,6 +1,7 @@
 const thorntonReportFiles = {
   '2026-09': 'building-permit-report-september',
-  '2026-10': 'building-permit-report-october-2026'
+  '2026-10': 'building-permit-report-october-2026',
+  '2026-11': 'building-permit-report-november-2026'
 };
 
 const thorntonReportedPermits = {
@@ -23,7 +24,26 @@ const thorntonReportedPermits = {
   PRRNEW202604986: ['2026-10-07', 99],
   PRRNEW202605075: ['2026-10-29', 99],
   PRRNEW202605129: ['2026-10-22', 100],
-  PRRNEW202605134: ['2026-10-15', 100]
+  PRRNEW202605134: ['2026-10-15', 100],
+  PRRNEW202601497: ['2026-11-25', 83],
+  PRRNEW202601500: ['2026-11-10', 83],
+  PRRNEW202603927: ['2026-11-04', 84],
+  PRRNEW202604160: ['2026-11-19', 84],
+  PRRNEW202604249: ['2026-11-04', 84],
+  PRRNEW202604250: ['2026-11-04', 84],
+  PRRNEW202604252: ['2026-11-10', 85],
+  PRRNEW202604902: ['2026-11-19', 87],
+  PRRNEW202605045: ['2026-11-04', 87],
+  PRRNEW202605093: ['2026-11-19', 87],
+  PRRNEW202605131: ['2026-11-19', 88],
+  PRRNEW202605236: ['2026-11-03', 90],
+  PRRNEW202605295: ['2026-11-03', 91],
+  PRRNEW202605543: ['2026-11-19', 91],
+  PRRNEW202605562: ['2026-11-23', 91],
+  PRRNEW202605563: ['2026-11-23', 91],
+  PRRNEW202605564: ['2026-11-23', 92],
+  PRRNEW202605568: ['2026-11-30', 92],
+  PRRNEW202605570: ['2026-11-10', 92]
 };
 
 window.PermitDashboardConfig = Object.freeze({
@@ -70,7 +90,7 @@ window.PermitDashboardConfig = Object.freeze({
   },
   issuerScope(issuer) {
     if (issuer === 'Thornton') {
-      return 'Matched September and October permits link to City report pages. Newer records link to the City GIS, which may block browser access.';
+      return 'Verified September through November permits link to exact City report pages. Other records link to the City GIS, which may restrict browser access.';
     }
     return issuer === 'Pikes Peak Regional Building Department'
       ? 'Verified scope: new single-family permits from the official Pikes Peak report.' : '';
