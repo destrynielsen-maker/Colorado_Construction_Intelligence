@@ -1,10 +1,12 @@
-name: Thornton cached records and report evidence (no deployment)
+name: Colorado permit history and subscription retention (no deployment)
 
 on:
   pull_request:
     branches: [main]
     paths:
       - 'src/colorado_permits/pipeline.py'
+      - 'src/colorado_permits/feeds.py'
+      - 'tests/test_feeds.py'
       - 'tests/test_thornton_retention.py'
       - '.github/workflows/thornton-retention-review.yml'
 
@@ -13,7 +15,9 @@ permissions:
 
 jobs:
   verify:
-    if: github.head_ref == 'thornton-november-official-supplement' && github.event.pull_request.head.repo.full_name == github.repository
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (github.head_ref == 'thornton-november-official-supplement' || github.head_ref == 'collector/colorado-stable-rss-ties')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
