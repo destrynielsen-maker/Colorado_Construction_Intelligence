@@ -5,10 +5,25 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 from .models import Permit
 
+def _published_order(path: Path) -> dict[str, int]:
+    try:
+        guids = ET.parse(path).findall("./channel/item/guid")
+    except (FileNotFoundError, ET.ParseError):
+        return {}
+    return {item.text: len(guids) - index for index, item in enumerate(guids) if item.text}
+
+
 def _write(title: str, site: str, permits: list[Permit], out: Path) -> None:
     rss=ET.Element("rss",{"version":"2.0"}); channel=ET.SubElement(rss,"channel")
     ET.SubElement(channel,"title").text=title; ET.SubElement(channel,"link").text=site; ET.SubElement(channel,"description").text="Colorado new-construction permit intelligence"
-    for p in sorted(permits,key=lambda x:(x.issued_date or "",x.score),reverse=True)[:250]:
+    published_order = _published_order(out)
+    # Keep previously published IDs ahead of equal-ranked unseen IDs at the feed cap.
+    ranked = sorted(
+        permits,
+        key=lambda permit: (permit.issued_date or "", permit.score, published_order.get(permit.key, 0), permit.key),
+        reverse=True,
+    )
+    for p in ranked[:250]:
         item=ET.SubElement(channel,"item"); ET.SubElement(item,"guid",{"isPermaLink":"false"}).text=p.key
         ET.SubElement(item,"title").text=f"[{p.jurisdiction}] {p.project_name or p.address or p.permit_number}"; ET.SubElement(item,"link").text=p.source_url or site
         ET.SubElement(item,"description").text="\n".join([f"Category: {p.classification}",f"Score: {p.score}",f"Permit: {p.permit_number}",f"Issued: {p.issued_date}",f"Address: {p.address}",f"Contractor: {p.contractor or ''}",f"Valuation: {p.valuation or ''}",f"Units: {p.units or ''}"])
