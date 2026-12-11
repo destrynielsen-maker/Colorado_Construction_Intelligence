@@ -57,6 +57,25 @@ class PikesPeakTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "changed the meaning of Project Code 103"):
             parse_report(text.replace("NEW DUPLEX", "DUPLEX ALTERATIONS"), "https://example.test/weekly", date(2026, 12, 5), 7)
 
+    def test_commercial_code_requires_a_primary_building_description(self):
+        text = example() + """Project Code: 324   NEW OFFICES, BANKS, AND PROFESSIONAL BLDGS/INT FINISHES
+Q70507  B 30-Nov-2026  ADDRESS: 300 TEST WAY FOUNTAIN 80817
+  Project: NEW COMMERCIAL BUILDING (CONDITIONED) / CORE AND SHELL ONLY  Contr: EXAMPLE COMMERCIAL LLC
+Q71371  B 30-Nov-2026  ADDRESS: 400 TEST WAY FOUNTAIN 80817
+  Project: INTERIOR FINISH  Contr: EXAMPLE COMMERCIAL LLC
+TOTAL NUMBER OF PERMITS: 2
+"""
+        source = parse_report(text, "https://example.test/weekly", date(2026, 12, 5), 7)
+        self.assertEqual([permit.permit_number for permit in source.permits], ["Q72072", "Q70507"])
+        commercial = classify_permit(source.permits[1])
+        self.assertEqual(commercial.classification, "COMMERCIAL")
+        self.assertEqual(commercial.raw["description"], "NEW COMMERCIAL BUILDING (CONDITIONED) / CORE AND SHELL ONLY")
+        self.assertIsNone(commercial.status)
+        self.assertIsNone(commercial.units)
+        with self.assertRaisesRegex(RuntimeError, "no official project description"):
+            parse_report(text.replace("Project: INTERIOR FINISH", "Other: INTERIOR FINISH"),
+                         "https://example.test/weekly", date(2026, 12, 5), 7)
+
     @patch("colorado_permits.collectors.pikes_peak.datetime", wraps=datetime)
     @patch("colorado_permits.collectors.pikes_peak.fetch_report")
     def test_overlapping_reports_keep_one_id_and_reject_disagreeing_dates(self, fetch, clock):

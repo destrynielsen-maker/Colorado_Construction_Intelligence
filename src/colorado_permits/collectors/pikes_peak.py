@@ -1,4 +1,4 @@
-"""Verified new detached and attached housing permits from the Pikes Peak region."""
+"""Verified new housing and principal commercial buildings from the Pikes Peak region."""
 from __future__ import annotations
 
 from collections import Counter
@@ -27,10 +27,20 @@ SUBTOTAL = re.compile(r"^\s*TOTAL NUMBER OF PERMITS:\s*([\d,]+)\s*$", re.I)
 CONTRACTOR = re.compile(r"\bContr:\s*([^\r\n]+)", re.I)
 COST = re.compile(r"\bCOST:\s*\$?([\d,]+(?:\.\d+)?)", re.I)
 UNITS = re.compile(r"\bUNITS:\s*(\d+)\b", re.I)
+PROJECT_DESCRIPTION = re.compile(r"^[ \t]*Project:[ \t]*(.*?)(?:[ \t]+Contr:|$)", re.I | re.M)
+COMMERCIAL_DESCRIPTIONS = {
+    "NEW COMMERCIAL BUILDING (CONDITIONED)",
+    "NEW COMMERCIAL BUILDING (UNCONDITIONED)",
+    "NEW COMMERCIAL BUILDING (CONDITIONED) / CORE AND SHELL ONLY",
+}
+COMMERCIAL_CODES = {"324", "327", "328"}
 PROJECT_SCOPE = {
     "101": ("NEW SINGLE FAMILY HOUSING", "New Single Family Housing", "Single Family Residence (SFR)"),
     "102": ("NEW TOWN HOUSES (ATTACHED)", "New Attached Townhouse", "Townhouse"),
     "103": ("NEW DUPLEX", "New Duplex", "Duplex"),
+    "324": ("NEW OFFICES, BANKS, AND PROFESSIONAL BLDGS/INT FINISHES", "New Commercial Building", "Nonresidential"),
+    "327": ("STORES AND OTHER RETAIL BUILDINGS/INT FINISHES", "New Commercial Building", "Nonresidential"),
+    "328": ("NONRESIDENTIAL BUILDINGS (STORAGE SHEDS, ETC)", "New Commercial Building", "Nonresidential"),
 }
 
 
@@ -93,12 +103,22 @@ def parse_section(lines, url, start, end, code):
             raise RuntimeError("Pikes Peak building record had an out-of-window date or missing jobsite")
         stop = rows[position + 1][0] if position + 1 < len(rows) else len(scoped)
         details = "\n".join(scoped[index + 1:stop])
+        project = None
+        if code in COMMERCIAL_CODES:
+            description = PROJECT_DESCRIPTION.search(details)
+            if not description or not description[1].strip():
+                raise RuntimeError("Pikes Peak commercial building record had no official project description")
+            project = " ".join(description[1].split())
+            if project.upper() not in COMMERCIAL_DESCRIPTIONS:
+                continue
         contractor = CONTRACTOR.search(details)
         valuation = COST.search(details)
         units = UNITS.search(details)
         reported_units = int(units[1]) if units else None
         raw = {"project_code": code, "report_coverage_start": start.isoformat(),
                "report_coverage_end": end.isoformat(), "permit_lookup_url": LOOKUP}
+        if project:
+            raw["description"] = project
         if code != "101" and reported_units is not None:
             raw["report_units"] = reported_units
         permits.append(
@@ -174,7 +194,8 @@ class PikesPeakCollector:
         counts = Counter(permit.raw["project_code"] for permit in permits.values())
         scoped = ", ".join(f"Code {code}: {counts[code]}" for code in PROJECT_SCOPE)
         note = (
-            "Official public issued-building reports, Codes 101 detached homes, 102 attached townhouses and 103 duplex permits. "
+            "Official public issued-building reports, Codes 101 detached homes, 102 attached townhouses and "
+            "103 duplex permits. Codes 324, 327 and 328 qualify only with an explicit new commercial building description. "
             + " and ".join(periods)
             + f". Overlapping reports reconcile to {len(permits)} unique issuer and permit IDs ({scoped})."
         )

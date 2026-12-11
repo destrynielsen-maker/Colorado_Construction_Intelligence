@@ -93,6 +93,6 @@ window.PermitDashboardConfig = Object.freeze({
       return 'The City GIS collection is paused. Verified September through November permits link to exact City report pages. Other records retain their City GIS links.';
     }
     return issuer === 'Pikes Peak Regional Building Department'
-      ? 'Verified scope: new detached homes, attached townhouses and duplex permits from the official Pikes Peak reports.' : '';
+      ? 'Verified scope: new detached homes, attached townhouses, duplexes and explicitly documented new commercial buildings from the official Pikes Peak reports.' : '';
   }
 });
