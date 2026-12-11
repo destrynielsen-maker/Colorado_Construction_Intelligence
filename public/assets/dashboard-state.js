@@ -90,7 +90,7 @@ window.PermitDashboardConfig = Object.freeze({
   },
   issuerScope(issuer) {
     if (issuer === 'Thornton') {
-      return 'Verified September through November permits link to exact City report pages. Other records link to the City GIS, which may restrict browser access.';
+      return 'The City GIS collection is paused. Verified September through November permits link to exact City report pages. Other records retain their City GIS links.';
     }
     return issuer === 'Pikes Peak Regional Building Department'
       ? 'Verified scope: new single-family permits from the official Pikes Peak report.' : '';
