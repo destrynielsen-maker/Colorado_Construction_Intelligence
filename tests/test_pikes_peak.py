@@ -47,6 +47,16 @@ class PikesPeakTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "invalid date window"):
             parse_report(example(end="12-Dec-2026"), "https://example.test/weekly", date(2026, 12, 5), 7)
 
+    def test_attached_project_code_distinguishes_permits_and_defers_unit_and_status_claims(self):
+        text = example().replace("101   NEW SINGLE FAMILY HOUSING", "103   NEW DUPLEX").replace(
+            "101     NEW SINGLE FAMILY HOUSING", "103     NEW DUPLEX")
+        permit, = parse_report(text, "https://example.test/weekly", date(2026, 12, 5), 7).permits
+        self.assertEqual((permit.raw["project_code"], permit.raw["report_units"], permit.units, permit.status),
+                         ("103", 1, None, None))
+        self.assertEqual(classify_permit(permit).classification, "MULTIFAMILY")
+        with self.assertRaisesRegex(RuntimeError, "changed the meaning of Project Code 103"):
+            parse_report(text.replace("NEW DUPLEX", "DUPLEX ALTERATIONS"), "https://example.test/weekly", date(2026, 12, 5), 7)
+
     @patch("colorado_permits.collectors.pikes_peak.datetime", wraps=datetime)
     @patch("colorado_permits.collectors.pikes_peak.fetch_report")
     def test_overlapping_reports_keep_one_id_and_reject_disagreeing_dates(self, fetch, clock):

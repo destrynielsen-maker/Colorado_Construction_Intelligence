@@ -1,0 +1,31 @@
+name: Pikes Peak attached issued housing (no deployment)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/colorado_permits/collectors/pikes_peak.py'
+      - 'tests/test_pikes_peak.py'
+      - 'tests/verify_pikes_peak_attached.py'
+      - '.github/workflows/pikes-peak-attached-acceptance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.head_ref == 'collector/pikes-peak-attached-issued' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python tests/verify_pikes_peak_attached.py
