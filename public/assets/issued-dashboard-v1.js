@@ -90,7 +90,11 @@
     let sourceLabel = 'Open source information';
     let linkNote = '';
     if (evidence) {
-      if (/\.xlsx?$/i.test(evidence.pathname)) evidenceLabel = 'Open official workbook';
+      if (permit.jurisdiction === 'Aurora' && /\/MapServer\/44\/query$/.test(evidence.pathname)) {
+        evidenceLabel = 'Open official record data (access unverified)';
+        linkNote = 'This query uses the exact collected permit number. Access could not be verified during link review (HTTP 403); the full collected record remains available in View details.';
+      }
+      else if (/\.xlsx?$/i.test(evidence.pathname)) evidenceLabel = 'Open official workbook';
       else if (/^#page=\d+$/.test(evidence.hash)) evidenceLabel = 'Open official report, page ' + evidence.hash.slice(6);
       else if (evidence.hostname === 'socobd.com') evidenceLabel = 'Open official daily report';
     } else if (permit.jurisdiction === 'Kennewick' && original?.hostname === 'www.go2kennewick.com' &&

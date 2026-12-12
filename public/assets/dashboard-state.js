@@ -55,6 +55,20 @@ window.PermitDashboardConfig = Object.freeze({
   evidence(url, permit) {
     if (url.protocol !== 'https:' || url.username || url.password || url.port) return '';
     const route = url.pathname.toLowerCase();
+    if (permit.state === 'CO' && permit.jurisdiction === 'Aurora' &&
+        permit.source_name === 'Aurora Building Permits Open Data' &&
+        url.hostname === 'ags.auroragov.org' && route === '/aurora/rest/services/opendata/mapserver/44' &&
+        !url.search && !url.hash && /^\d{2}-\d{1,7}-\d{3}-\d{2}$/.test(permit.permit_number) &&
+        String(permit.raw?.Permit_ || '').trim() === permit.permit_number) {
+      const record = new URL(url.href);
+      record.pathname += '/query';
+      record.search = new URLSearchParams({
+        where: "Permit_ = '" + permit.permit_number + "'",
+        outFields: 'Permit_,IssueDate,FolderDesc,FolderGroupDesc,SubDesc,FolderDescription,valuation,Address',
+        returnGeometry: 'false', f: 'pjson'
+      }).toString();
+      return record.href;
+    }
     if (permit?.jurisdiction === 'Pikes Peak Regional Building Department' &&
         /^[A-Z0-9]{5,12}$/.test(permit.permit_number) &&
         url.protocol === 'https:' && !url.port && !url.username && !url.password && !url.hash &&
