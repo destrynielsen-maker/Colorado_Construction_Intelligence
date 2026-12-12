@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|larimer county|26-res0530</guid>
+      <title>[Larimer County] Residential - Accessory Living Area</title>
+      <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/e39410d5-f23b-4718-a497-1680548b8943</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-RES0530
+Issued: 2026-12-11
+Address: 3439 Taliesin Way Unit A Fort Collins CO 80524
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|res26-01377</guid>
       <title>[Arvada] 17067 W 92ND DR</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -3494,20 +3508,6 @@ Issued: 2026-11-11
 Address: 10545 RHINESTONE DR BLDG D COLORADO SPRINGS 80908
 Contractor: COLORADO COMMERCIAL CONSTRUCTION, INC.
 Valuation: 1546680.0
-Units: </description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69125</guid>
-      <title>[Pikes Peak Regional Building Department] 10545 RHINESTONE DR BLDG B COLORADO SPRINGS 80908</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: COMMERCIAL
-Score: 45
-Permit: Q69125
-Issued: 2026-11-11
-Address: 10545 RHINESTONE DR BLDG B COLORADO SPRINGS 80908
-Contractor: COLORADO COMMERCIAL CONSTRUCTION, INC.
-Valuation: 1247011.0
 Units: </description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
