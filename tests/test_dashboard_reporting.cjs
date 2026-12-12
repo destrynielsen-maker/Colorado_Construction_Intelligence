@@ -48,7 +48,7 @@ async function dashboard(permits) {
     static now() { return NativeDate.parse('2026-12-12T12:00:00Z'); }
   }
   const context = {
-    URL, Intl, Map, Set, Date: FixedDate,
+    URL, URLSearchParams, Intl, Map, Set, Date: FixedDate,
     document: {
       getElementById(id) { assert.ok(ids.has(id), 'missing DOM control ' + id); return ids.get(id); },
       querySelectorAll() { return sortButtons; },
@@ -178,7 +178,7 @@ test('permit number opens the matching official record and rejects a different p
 });
 
 test('rolling reports and search results keep accurate fallback labels', async () => {
-  const issuer = {WA: 'Kennewick', OR: 'Deschutes County', WY: 'Laramie County', CO: 'Aurora'}[stateCode];
+  const issuer = {WA: 'Kennewick', OR: 'Deschutes County', WY: 'Laramie County', CO: 'Arvada'}[stateCode];
   const native = published.permits.find(p => p.jurisdiction === issuer &&
     (stateCode !== 'WY' || /\.pdf$/i.test(new URL(p.source_url).pathname)));
   assert.ok(native, 'source fallback fixture exists');
@@ -187,8 +187,67 @@ test('rolling reports and search results keep accurate fallback labels', async (
   const detail = app.detail(key(original));
   assert.equal(detail.evidenceUrl, '');
   assert.equal(detail.sourceLabel, {WA: 'Open latest report', OR: 'Open issued report results',
-    WY: 'Open official report PDF', CO: 'Open source dataset'}[stateCode]);
+    WY: 'Open official report PDF', CO: 'Search official source'}[stateCode]);
   assert.ok(detail.linkNote);
   assert.ok(!app.get('rows').innerHTML.includes('data-action="official-record"'));
   assert.equal(detail.collectedRecord, original);
+});
+
+
+test('known source layers open exact official record data for every retained source permit', async () => {
+  const issuer = stateCode === 'CO' ? 'Aurora' : 'Bend';
+  const field = stateCode === 'CO' ? 'Permit_' : 'ApplicationNumber';
+  const records = published.permits.filter(p => p.jurisdiction === issuer);
+  assert.ok(records.length);
+  const app = await dashboard(records);
+  app.click('showAll');
+  assert.equal((app.get('rows').innerHTML.match(/data-action="official-record"/g) || []).length, Math.min(50, records.length));
+  for (const record of records) {
+    const detail = app.detail(key(record));
+    const target = new URL(detail.evidenceUrl);
+    assert.equal(target.origin, new URL(record.source_url).origin);
+    assert.equal(target.pathname, new URL(record.source_url).pathname + '/query');
+    assert.equal(target.searchParams.get('where'), field + " = '" + record.permit_number + "'");
+    assert.equal(target.searchParams.getAll('where').length, 1);
+    assert.equal(target.searchParams.get('returnGeometry'), 'false');
+    assert.equal(target.searchParams.get('f'), 'pjson');
+    assert.equal(detail.evidenceLabel, 'Open official record data (access unverified)');
+    assert.match(detail.linkNote, /Access could not be verified.*HTTP 403/);
+    assert.equal(detail.collectedRecord, record);
+  }
+  app.click('exportCsv');
+  assert.equal(app.csv().rows.length, records.length);
+  const numberIndex = app.csv().headers.indexOf('permit_number');
+  const linkIndex = app.csv().headers.indexOf('evidence_url');
+  for (const row of app.csv().rows) assert.equal(new URL(row[linkIndex]).searchParams.get('where'), field + " = '" + row[numberIndex] + "'");
+});
+
+test('source layer record links reject foreign scope, changed identities and existing queries', async () => {
+  const issuer = stateCode === 'CO' ? 'Aurora' : 'Bend';
+  const original = published.permits.find(p => p.jurisdiction === issuer);
+  const variants = [
+    {...original, state: 'XX'},
+    {...original, jurisdiction: 'Other issuer'},
+    {...original, source_name: 'Other source'},
+    {...original, source_url: original.source_url.replace(new URL(original.source_url).hostname, 'unrelated.invalid')},
+    {...original, source_url: original.source_url.replace(/\d+$/, '999')},
+    {...original, source_url: original.source_url + '?where=1%3D1'},
+    {...original, source_url: original.source_url + '#unverified'},
+    {...original, permit_number: "' OR 1=1"},
+    {...original, raw: {}},
+    {...original, raw: {...original.raw, [stateCode === 'CO' ? 'Permit_' : 'ApplicationNumber']: 'WRONG-ID'}},
+  ];
+  for (const record of variants) {
+    const app = await dashboard([record]);
+    assert.equal(app.detail(key(record)).evidenceUrl, '');
+  }
+  if (stateCode === 'OR') {
+    const reused = {...original, permit_number: 'PRNC209999999'};
+    const app = await dashboard([original, reused]);
+    const first = new URL(app.detail(key(original)).evidenceUrl);
+    const second = new URL(app.detail(key(reused)).evidenceUrl);
+    assert.notEqual(first.href, second.href);
+    assert.ok(!first.searchParams.get('where').includes('OBJECTID'));
+    assert.equal(second.searchParams.get('where'), "ApplicationNumber = 'PRNC209999999'");
+  }
 });
