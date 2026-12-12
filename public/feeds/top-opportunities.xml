@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q72809</guid>
+      <title>[Pikes Peak Regional Building Department] 15839 SPENCER RD PEYTON 80831</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: Q72809
+Issued: 2026-12-10
+Address: 15839 SPENCER RD PEYTON 80831
+Contractor: DREAM TEAM CONSTRUCTION, INC
+Valuation: 1435067.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q72702</guid>
+      <title>[Pikes Peak Regional Building Department] 10646 HUDSON YARD DR COLORADO SPRINGS 80924</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: Q72702
+Issued: 2026-12-10
+Address: 10646 HUDSON YARD DR COLORADO SPRINGS 80924
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 1038044.0
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2650055-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | IRA GRAY DUPLEX GARAGE 4 CAR GARAGE AND (1) 5 X 50 CONCRETE APRON</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -44,6 +72,20 @@ Address: 21201 E 6TH AVE
 Contractor: 
 Valuation: 16900500.0
 Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q72305</guid>
+      <title>[Pikes Peak Regional Building Department] 11220 ESTATE RIDGE DR PEYTON 80831</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: Q72305
+Issued: 2026-12-08
+Address: 11220 ESTATE RIDGE DR PEYTON 80831
+Contractor: ZRH CONSTRUCTION, L.L.C.
+Valuation: 1278489.0
+Units: 1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3469,48 +3511,6 @@ Units: </description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 25-2565660-000-00
-Issued: 2025-10-10
-Address: 15500 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2565658-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2565658-000-00
-Issued: 2025-10-10
-Address: 15500 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2565657-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2565657-000-00
-Issued: 2025-10-10
-Address: 15500 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2565655-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2565655-000-00
 Issued: 2025-10-10
 Address: 15500 E 12TH AVE
 Contractor: 
