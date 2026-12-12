@@ -19,6 +19,62 @@ Units: </description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2669052-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-C22A-PP-2021 ELEV-PRAIRIE GFA-40K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669052-000-00
+Issued: 2026-12-11
+Address: 5781 N LISBON ST
+Contractor: 
+Valuation: 131880.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2669051-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-Q22A-PP-2021 ELEV-PRAIRIE GFA-60K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669051-000-00
+Issued: 2026-12-11
+Address: 5771 N LISBON ST
+Contractor: 
+Valuation: 168525.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2669050-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-Q22A-PP-2021 ELEV-PRAIRIE GFA-60K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669050-000-00
+Issued: 2026-12-11
+Address: 5783 N LISBON ST
+Contractor: 
+Valuation: 168525.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2668211-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-K22A-PP-2021 ELEV-PRAIRIE GFA-40K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2668211-000-00
+Issued: 2026-12-11
+Address: 5773 N LISBON ST
+Contractor: 
+Valuation: 154245.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|res26-01377</guid>
       <title>[Arvada] 17067 W 92ND DR</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -3449,62 +3505,6 @@ Contractor:
 Valuation: 
 Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2601811</guid>
-      <title>[Fort Collins] 1721   CARNOUSTIE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00117&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2601811
-Issued: 2026-11-04
-Address: 1721   CARNOUSTIE DR 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|fort collins|b2601746</guid>
-      <title>[Fort Collins] 1727   CARNOUSTIE DR </title>
-      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00093&amp;agencyCode=FTCOLLINS</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: B2601746
-Issued: 2026-11-04
-Address: 1727   CARNOUSTIE DR 
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09672</guid>
-      <title>[Douglas County] 8637 YELLOWCRESS ST, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09672%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09672
-Issued: 2026-11-04
-Address: 8637 YELLOWCRESS ST, LITTLETON CO 80125
-Contractor: 
-Valuation: 317897.375
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q67915</guid>
-      <title>[Pikes Peak Regional Building Department] 3810 EDGECLIFF CT COLORADO SPRINGS 80904</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 30
-Permit: Q67915
-Issued: 2026-11-03
-Address: 3810 EDGECLIFF CT COLORADO SPRINGS 80904
-Contractor: HIGH COUNTRY INTERNATIONAL LIMITED
-Valuation: 1286892.0
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

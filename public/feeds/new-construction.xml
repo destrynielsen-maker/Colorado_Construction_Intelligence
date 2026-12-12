@@ -19,6 +19,62 @@ Units: </description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2669052-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-C22A-PP-2021 ELEV-PRAIRIE GFA-40K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669052-000-00
+Issued: 2026-12-11
+Address: 5781 N LISBON ST
+Contractor: 
+Valuation: 131880.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2669051-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-Q22A-PP-2021 ELEV-PRAIRIE GFA-60K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669051-000-00
+Issued: 2026-12-11
+Address: 5771 N LISBON ST
+Contractor: 
+Valuation: 168525.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2669050-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-Q22A-PP-2021 ELEV-PRAIRIE GFA-60K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2669050-000-00
+Issued: 2026-12-11
+Address: 5783 N LISBON ST
+Contractor: 
+Valuation: 168525.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2668211-000-00</guid>
+      <title>[Aurora] PERMITSONLINE |SINGLE FAMILY DETACHED MCS-K22A-PP-2021 ELEV-PRAIRIE GFA-40K AC CKTOP-45K WC-3 NO BSMT-CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2668211-000-00
+Issued: 2026-12-11
+Address: 5773 N LISBON ST
+Contractor: 
+Valuation: 154245.0
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|arvada|res26-01377</guid>
       <title>[Arvada] 17067 W 92ND DR</title>
       <link>https://permits.arvada.org/eTRAKiT3/Search/permit.aspx</link>
@@ -62,7 +118,7 @@ Units: </description>
     </item>
     <item>
       <guid isPermaLink="false">CO|aurora|26-2623565-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | CCSD - SITE CONCESSION STAND LOCATED AT CHEROKEE TRAIL HIGH SCHOOL (25901 S ARAPAHOE RD)</title>
+      <title>[Aurora] BUILDINGONLINE | CCSD - SITE CONCESSION STAND LOCATED AT CHEROKEE TRAIL HIGH SCHOOL</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
       <description>Category: COMMERCIAL
 Score: 40
@@ -3454,62 +3510,6 @@ Contractor:
 Valuation: 210420.0
 Units: </description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2640998-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED WLH-HAYDEN-AH-2021 ELEV-B GFA-88K AC CKTP-52K WH-200K WC-3 UNFIN BSMT-PARTIAL FTG/CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2640998-000-00
-Issued: 2026-11-12
-Address: 23817 E 35TH AVE
-Contractor: 
-Valuation: 232155.0
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2640653-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-1934-WI-2021 ELEV-A GFA-80K AC WH-180K WC-3 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2640653-000-00
-Issued: 2026-11-12
-Address: 24041 E 52ND DR
-Contractor: 
-Valuation: 203070.0
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2640652-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-2386-WI-2021 ELEV-B GFA-80K AC WH-180K WC-3 BSMT-NONE CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2640652-000-00
-Issued: 2026-11-12
-Address: 24051 E 52ND DR
-Contractor: 
-Valuation: 250530.0
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69121</guid>
-      <title>[Pikes Peak Regional Building Department] 10545 RHINESTONE DR BLDG D COLORADO SPRINGS 80908</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: COMMERCIAL
-Score: 45
-Permit: Q69121
-Issued: 2026-11-11
-Address: 10545 RHINESTONE DR BLDG D COLORADO SPRINGS 80908
-Contractor: COLORADO COMMERCIAL CONSTRUCTION, INC.
-Valuation: 1546680.0
-Units: </description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
