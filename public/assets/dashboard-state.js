@@ -53,6 +53,7 @@ window.PermitDashboardConfig = Object.freeze({
     return permit.jurisdiction === 'Boulder' ? permit.raw?.official_permit_id : null;
   },
   evidence(url, permit) {
+    if (url.protocol !== 'https:' || url.username || url.password || url.port) return '';
     const route = url.pathname.toLowerCase();
     if (permit?.jurisdiction === 'Pikes Peak Regional Building Department' &&
         /^[A-Z0-9]{5,12}$/.test(permit.permit_number) &&
@@ -63,9 +64,13 @@ window.PermitDashboardConfig = Object.freeze({
       detail.searchParams.set('Permit', permit.permit_number);
       return detail.href;
     }
-    if (url.hostname === 'accela-aca.fcgov.com' && route === '/citizenaccess/cap/capdetail.aspx' &&
-        url.searchParams.get('agencyCode') === 'FTCOLLINS' && url.searchParams.has('capID1')) return url.href;
-    if (url.hostname === 'onlineportal.larimer.org' && url.hash.startsWith('#/permit/')) return url.href;
+    if (permit.jurisdiction === 'Fort Collins' && url.hostname === 'accela-aca.fcgov.com' &&
+        route === '/citizenaccess/cap/capdetail.aspx' && !url.hash &&
+        url.searchParams.get('agencyCode') === 'FTCOLLINS' &&
+        ['capID1', 'capID2', 'capID3'].every(key => url.searchParams.getAll(key).length === 1 && url.searchParams.get(key))) return url.href;
+    if (permit.jurisdiction === 'Larimer County' && url.hostname === 'onlineportal.larimer.org' &&
+        route === '/energov_prod/selfservice/larimercoprod' && !url.search &&
+        /^#\/permit\/[a-f0-9-]{36}$/i.test(url.hash)) return url.href;
     if (permit?.jurisdiction === 'Denver' && /^20\d{2}-RESCON-\d{7}$/.test(permit.permit_number) &&
         url.hostname === 'services1.arcgis.com' &&
         route === '/zdb7qr0btyrg0xpl/arcgis/rest/services/odc_dev_residentialconstpermit_p/featureserver/316/query' &&
@@ -93,8 +98,14 @@ window.PermitDashboardConfig = Object.freeze({
         !url.port && !url.username && !url.password && !url.hash &&
         url.hostname === 'develop.cityofwestminster.us' && route === '/etrakit/search/permit.aspx' &&
         url.searchParams.size === 1 && url.searchParams.get('ActivityNo') === permit.permit_number) return url.href;
-    if (url.hostname === 'services.arcgis.com' && route.endsWith('/query') && url.searchParams.has('where') &&
-        (route.includes('/all_permits_view/') || route.includes('/construction_permits/'))) return url.href;
+    if (url.hostname === 'services.arcgis.com' && !url.hash && url.searchParams.getAll('where').length === 1) {
+      if (permit.jurisdiction === 'Douglas County' &&
+          route === '/setexoicorxdvrsj/arcgis/rest/services/all_permits_view/featureserver/0/query' &&
+          url.searchParams.get('where') === "PERMIT_NUMBER = '" + permit.permit_number + "' AND JURISDICTION = 'Douglas County'") return url.href;
+      if (permit.jurisdiction === 'Boulder' && permit.raw?.official_permit_id &&
+          route === '/epkbjxrbz2veegwd/arcgis/rest/services/construction_permits/featureserver/0/query' &&
+          url.searchParams.get('where') === "PermitID = '" + permit.raw.official_permit_id + "'") return url.href;
+    }
     return '';
   },
   issuerScope(issuer) {
