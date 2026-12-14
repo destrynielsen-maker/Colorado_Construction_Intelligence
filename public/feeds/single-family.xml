@@ -341,6 +341,20 @@ Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|fort collins|b2609069</guid>
+      <title>[Fort Collins] 465   WHISPERWIND LN </title>
+      <link>https://accela-aca.fcgov.com/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26COM&amp;capID2=00000&amp;capID3=00357&amp;agencyCode=FTCOLLINS</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: B2609069
+Issued: 2026-12-10
+Address: 465   WHISPERWIND LN 
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q72663</guid>
       <title>[Pikes Peak Regional Building Department] 789 OLD GROTTO DR MONUMENT 80132</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -3491,20 +3505,6 @@ Contractor:
 Valuation: 250530.0
 Units: </description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69115</guid>
-      <title>[Pikes Peak Regional Building Department] 9503 CLARKVILLE TRL COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69115
-Issued: 2026-11-11
-Address: 9503 CLARKVILLE TRL COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 201217.0
-Units: 1</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
