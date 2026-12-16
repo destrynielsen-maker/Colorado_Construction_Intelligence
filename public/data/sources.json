@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:43:57+00:00",
+  "generated_at": "2026-12-16T06:34:42+00:00",
   "sources": [
     {
       "source": "Aurora",
@@ -16,13 +16,13 @@
       "days_since_newest_permit": 2,
       "future_dates_excluded": 1,
       "freshness_threshold_days": 10,
-      "previous_records_seen": 25065,
+      "previous_records_seen": 0,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
       "last_success_at": "2026-12-15T18:37:24+00:00",
       "cached_data_available": true,
       "source_url": "https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44",
-      "note": "Live collection failed; cached permits retained. RetryError: HTTPSConnectionPool(host='ags.auroragov.org', port=443): Max retries exceeded with url: /aurora/rest/services/OpenData/MapServer/44/query?where=IssueDate+IS+NOT+NULL&outFields=Permit_%2CIssueDate%2CFolderDesc%2CFolderGroupDesc%2CSubDesc%2CFolderDescription%2Cvaluation%2CAddress&returnGeometry=false&orderByFields=IssueDate+DESC&resultOffset=0&resultRecordCount=2000&f=json (Caused by ResponseError('too many 500 error responses')) Future-dated issue fields excluded from freshness (1)."
+      "note": "Live collection failed; cached permits retained. RuntimeError: Aurora ArcGIS error: {'code': 400, 'message': 'Invalid or missing input parameters.', 'details': []} Future-dated issue fields excluded from freshness (1)."
     },
     {
       "source": "Pikes Peak Regional Building Department",
@@ -39,8 +39,8 @@
       "freshness_threshold_days": 8,
       "previous_records_seen": 181,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://www.pprbd.org/Information/Reports",
       "note": "Official public issued-building reports, Codes 101 detached homes, 102 attached townhouses and 103 duplex permits. Codes 324, 327 and 328 qualify only with an explicit new commercial building description. monthly 2026-11-01 through 2026-11-30 (144 permits) and weekly 2026-12-05 through 2026-12-11 (37 permits). Overlapping reports reconcile to 181 unique issuer and permit IDs (Code 101: 120, Code 102: 49, Code 103: 0, Code 324: 1, Code 327: 2, Code 328: 9)."
@@ -60,8 +60,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 98,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0",
       "note": "Unincorporated Douglas County. Official issue dates searched from 2026-09-17 through 2026-12-15. 98 records reconciled. Source scope covers explicit custom and stock new homes and new apartment and townhouse permits. Building records in incorporated towns are separate."
@@ -83,7 +83,7 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 0,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
       "last_success_at": "2026-12-11T18:51:50+00:00",
       "cached_data_available": true,
       "source_url": "https://permits.arvada.org/eTRAKiT3/Search/permit.aspx",
@@ -104,8 +104,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 9,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/search",
       "note": "Larimer County Building Division issuances. 354 public permit records reconciled from 2026-11-16 through 2026-12-15; 9 issued new single-family homes and new principal commercial buildings collected. County issuer follows the official permitting source, independent of postal city."
@@ -125,8 +125,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 7,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0",
       "note": "City of Boulder issue dates from 2026-09-17 through 2026-12-15. 7 source candidates reconciled, 7 confirmed new detached homes and duplexes. Scope is limited to issued principal permits with matching work descriptions."
@@ -146,7 +146,7 @@
       "freshness_threshold_days": 30,
       "previous_records_seen": 52,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
       "last_success_at": null,
       "cached_data_available": true,
       "source_url": "https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/Building_Permits/FeatureServer/0",
@@ -167,8 +167,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 30,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316",
       "note": "City-issued residential New Building records from 2026-09-18 through 2026-12-16: 189 GIS rows reconciled, 30 qualifying detached one-family permits. Latest issue date among scanned New Building rows: 2026-12-14. Scope requires certificate of occupancy, one reported unit, sole statistical code 001, and no reported cancellation or accessory work in the address. Issue date basis: Denver ArcGIS DATE_ISSUED, the day the construction permit fee was paid. Latest status is unreported. Other residential types, commercial permits and planning records are outside coverage."
@@ -211,8 +211,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 8,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://socobd.com/reports/index.php",
       "note": "SoCoBD's City Buildings scope for Pueblo and Boone, issued 2026-11-01 through 2026-12-15. 91 dated records reconciled to their official report subtotals. 8 explicit new detached homes or whole commercial buildings with no unit number. Latest qualifying issue: 2026-12-09. Unincorporated Pueblo County, manufactured buildings, accessory work, commercial units, repairs and reissues fall outside this collector."
@@ -232,8 +232,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 4,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T00:43:57+00:00",
-      "last_success_at": "2026-12-16T00:43:57+00:00",
+      "last_attempt_at": "2026-12-16T06:34:42+00:00",
+      "last_success_at": "2026-12-16T06:34:42+00:00",
       "cached_data_available": true,
       "source_url": "https://develop.cityofwestminster.us/eTRAKiT/Search/permit.aspx",
       "note": "City of Westminster issue dates searched from 2026-12-02 through 2026-12-15. 231 export records reconciled to the City's search count. 4 explicit new single-family attached-home permits. The export supplies an official issue day. Check the linked permit for its current status. Other residential subtypes, commercial work, and trade permits fall outside this collection."
