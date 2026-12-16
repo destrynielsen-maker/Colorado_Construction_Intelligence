@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:34:42+00:00",
+  "generated_at": "2026-12-16T12:32:21+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -230,6 +230,18 @@
       "top_score": 45
     },
     {
+      "contractor": "HAMMERWELL INCORPORATED",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 3509078.26,
+      "jurisdictions": [
+        "Boulder"
+      ],
+      "top_score": 30
+    },
+    {
       "contractor": "SKY VIEW HOMES OF COLORADO, INC",
       "permits_90d": 2,
       "single_family": 2,
@@ -290,6 +302,18 @@
       "top_score": 25
     },
     {
+      "contractor": "BARONGER COLORADO",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1188534,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "HABITAT FOR HUMANITY OF METRO DENVER INC",
       "permits_90d": 2,
       "single_family": 2,
@@ -322,18 +346,6 @@
       "combined_valuation": 3500000.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
-      ],
-      "top_score": 30
-    },
-    {
-      "contractor": "HAMMERWELL INCORPORATED",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 2400000.0,
-      "jurisdictions": [
-        "Boulder"
       ],
       "top_score": 30
     },
@@ -704,18 +716,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 702561,
-      "jurisdictions": [
-        "Denver"
-      ],
-      "top_score": 25
-    },
-    {
-      "contractor": "BARONGER COLORADO",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 653189,
       "jurisdictions": [
         "Denver"
       ],

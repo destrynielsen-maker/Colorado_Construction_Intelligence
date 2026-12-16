@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|boulder|59ae5667-dc11-4301-9bbb-d42123f4d494</guid>
+      <title>[Boulder] 2945 LAFAYETTE DR, BOULDER CO 80305</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2759ae5667-dc11-4301-9bbb-d42123f4d494%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: BLD-SFD2026-00501
+Issued: 2026-12-15
+Address: 2945 LAFAYETTE DR, BOULDER CO 80305
+Contractor: HAMMERWELL INCORPORATED
+Valuation: 1109078.26
+Units: 1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2671249-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | EMPIRE BEAUTY SCHOOL - FACP FIRE ALARM - EMERGENCY PANEL REPLACEMENT</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 26-2671249-000-00
+Issued: 2026-12-15
+Address: 16800 E MISSISSIPPI AVE
+Contractor: 
+Valuation: 14453.0
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pikes peak regional building department|q72809</guid>
       <title>[Pikes Peak Regional Building Department] 15839 SPENCER RD PEYTON 80831</title>
       <link>https://www.pprbd.org/File/Report?report=45</link>
@@ -3489,34 +3517,6 @@ Contractor:
 Valuation: 
 Units: </description>
       <pubDate>Tue, 28 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|24-2497517-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE |NEW CO FOR OFFICE BUILDING NO WORK</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 24-2497517-000-00
-Issued: 2025-10-21
-Address: 2010 N TOWER RD
-Contractor: 
-Valuation: 1.0
-Units: </description>
-      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2565660-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 2 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2565660-000-00
-Issued: 2025-10-10
-Address: 15500 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
