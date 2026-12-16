@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:32:21+00:00",
+  "generated_at": "2026-12-16T18:30:20+00:00",
   "sources": [
     {
       "source": "Aurora",
@@ -14,10 +14,10 @@
       "days_since_newest_permit": 1,
       "future_dates_excluded": 1,
       "freshness_threshold_days": 10,
-      "previous_records_seen": 0,
-      "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "previous_records_seen": 25063,
+      "record_count_change_pct": 0.0,
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44",
       "note": "Official City of Aurora Building Permits ArcGIS layer; rolling ~18 months Future-dated issue fields excluded from freshness (1)."
@@ -37,8 +37,8 @@
       "freshness_threshold_days": 8,
       "previous_records_seen": 181,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://www.pprbd.org/Information/Reports",
       "note": "Official public issued-building reports, Codes 101 detached homes, 102 attached townhouses and 103 duplex permits. Codes 324, 327 and 328 qualify only with an explicit new commercial building description. monthly 2026-11-01 through 2026-11-30 (144 permits) and weekly 2026-12-05 through 2026-12-11 (37 permits). Overlapping reports reconcile to 181 unique issuer and permit IDs (Code 101: 120, Code 102: 49, Code 103: 0, Code 324: 1, Code 327: 2, Code 328: 9)."
@@ -58,8 +58,8 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 98,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0",
       "note": "Unincorporated Douglas County. Official issue dates searched from 2026-09-18 through 2026-12-16. 98 records reconciled. Source scope covers explicit custom and stock new homes and new apartment and townhouse permits. Building records in incorporated towns are separate."
@@ -81,7 +81,7 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 0,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
       "last_success_at": "2026-12-11T18:51:50+00:00",
       "cached_data_available": true,
       "source_url": "https://permits.arvada.org/eTRAKiT3/Search/permit.aspx",
@@ -100,13 +100,13 @@
       "days_since_newest_permit": 5,
       "future_dates_excluded": 0,
       "freshness_threshold_days": 14,
-      "previous_records_seen": 9,
+      "previous_records_seen": 8,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/search",
-      "note": "Larimer County Building Division issuances. 325 public permit records reconciled from 2026-11-17 through 2026-12-16; 8 issued new single-family homes and new principal commercial buildings collected. County issuer follows the official permitting source, independent of postal city."
+      "note": "Larimer County Building Division issuances. 331 public permit records reconciled from 2026-11-17 through 2026-12-16; 8 issued new single-family homes and new principal commercial buildings collected. County issuer follows the official permitting source, independent of postal city."
     },
     {
       "source": "Boulder",
@@ -121,10 +121,10 @@
       "days_since_newest_permit": 1,
       "future_dates_excluded": 0,
       "freshness_threshold_days": 14,
-      "previous_records_seen": 7,
+      "previous_records_seen": 8,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0",
       "note": "City of Boulder issue dates from 2026-09-18 through 2026-12-16. 8 source candidates reconciled, 8 confirmed new detached homes and duplexes. Scope is limited to issued principal permits with matching work descriptions."
@@ -144,7 +144,7 @@
       "freshness_threshold_days": 30,
       "previous_records_seen": 52,
       "record_count_change_pct": 0.0,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
       "last_success_at": null,
       "cached_data_available": true,
       "source_url": "https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/Building_Permits/FeatureServer/0",
@@ -163,10 +163,10 @@
       "days_since_newest_permit": 1,
       "future_dates_excluded": 0,
       "freshness_threshold_days": 14,
-      "previous_records_seen": 30,
-      "record_count_change_pct": 3.3,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "previous_records_seen": 31,
+      "record_count_change_pct": 0.0,
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316",
       "note": "City-issued residential New Building records from 2026-09-18 through 2026-12-16: 191 GIS rows reconciled, 31 qualifying detached one-family permits. Latest issue date among scanned New Building rows: 2026-12-15. Scope requires certificate of occupancy, one reported unit, sole statistical code 001, and no reported cancellation or accessory work in the address. Issue date basis: Denver ArcGIS DATE_ISSUED, the day the construction permit fee was paid. Latest status is unreported. Other residential types, commercial permits and planning records are outside coverage."
@@ -200,20 +200,20 @@
       "technical_status": "ok",
       "freshness_status": "fresh",
       "volume_status": "normal",
-      "records_seen": 8,
-      "qualifying_records": 8,
-      "newest_permit_date": "2026-12-09",
+      "records_seen": 9,
+      "qualifying_records": 9,
+      "newest_permit_date": "2026-12-16",
       "oldest_permit_date": "2026-11-16",
-      "days_since_newest_permit": 7,
+      "days_since_newest_permit": 0,
       "future_dates_excluded": 0,
       "freshness_threshold_days": 14,
       "previous_records_seen": 8,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://socobd.com/reports/index.php",
-      "note": "SoCoBD's City Buildings scope for Pueblo and Boone, issued 2026-11-01 through 2026-12-16. 91 dated records reconciled to their official report subtotals. 8 explicit new detached homes or whole commercial buildings with no unit number. Latest qualifying issue: 2026-12-09. Unincorporated Pueblo County, manufactured buildings, accessory work, commercial units, repairs and reissues fall outside this collector."
+      "note": "SoCoBD's City Buildings scope for Pueblo and Boone, issued 2026-11-01 through 2026-12-16. 82 dated records reconciled to their official report subtotals. 9 explicit new detached homes or whole commercial buildings with no unit number. Latest qualifying issue: 2026-12-16. Unincorporated Pueblo County, manufactured buildings, accessory work, commercial units, repairs and reissues fall outside this collector."
     },
     {
       "source": "Westminster",
@@ -230,11 +230,11 @@
       "freshness_threshold_days": 14,
       "previous_records_seen": 4,
       "record_count_change_pct": null,
-      "last_attempt_at": "2026-12-16T12:32:21+00:00",
-      "last_success_at": "2026-12-16T12:32:21+00:00",
+      "last_attempt_at": "2026-12-16T18:30:20+00:00",
+      "last_success_at": "2026-12-16T18:30:20+00:00",
       "cached_data_available": true,
       "source_url": "https://develop.cityofwestminster.us/eTRAKiT/Search/permit.aspx",
-      "note": "City of Westminster issue dates searched from 2026-12-03 through 2026-12-16. 209 export records reconciled to the City's search count. 4 explicit new single-family attached-home permits. The export supplies an official issue day. Check the linked permit for its current status. Other residential subtypes, commercial work, and trade permits fall outside this collection."
+      "note": "City of Westminster issue dates searched from 2026-12-03 through 2026-12-16. 214 export records reconciled to the City's search count. 4 explicit new single-family attached-home permits. The export supplies an official issue day. Check the linked permit for its current status. Other residential subtypes, commercial work, and trade permits fall outside this collection."
     }
   ]
 }

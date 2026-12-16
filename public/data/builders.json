@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:32:21+00:00",
+  "generated_at": "2026-12-16T18:30:20+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -134,6 +134,18 @@
       "top_score": 45
     },
     {
+      "contractor": "PREMIER HOMES INC.",
+      "permits_90d": 6,
+      "single_family": 6,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 951466.0,
+      "jurisdictions": [
+        "Pueblo and Boone"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "COLORADO STRUCTURES INC",
       "permits_90d": 5,
       "single_family": 0,
@@ -156,18 +168,6 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
-    },
-    {
-      "contractor": "PREMIER HOMES INC.",
-      "permits_90d": 5,
-      "single_family": 5,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 777848.0,
-      "jurisdictions": [
-        "Pueblo and Boone"
-      ],
-      "top_score": 20
     },
     {
       "contractor": "VANTAGE HOMES CORP.",

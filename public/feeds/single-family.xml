@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|pueblo and boone|2611419</guid>
+      <title>[Pueblo and Boone] New single-family detached residence</title>
+      <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-16&amp;endyear=2026-12-16</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2611419
+Issued: 2026-12-16
+Address: 6018 HARPER LN 81008
+Contractor: PREMIER HOMES INC.
+Valuation: 173618.0
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|boulder|59ae5667-dc11-4301-9bbb-d42123f4d494</guid>
       <title>[Boulder] 2945 LAFAYETTE DR, BOULDER CO 80305</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2759ae5667-dc11-4301-9bbb-d42123f4d494%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -3487,20 +3501,6 @@ Score: 15
 Permit: 26-2651726-000-00
 Issued: 2026-11-12
 Address: 23893 E 52ND PL
-Contractor: 
-Valuation: 210420.0
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|26-2651721-000-00</guid>
-      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED DFH-R2004-WM-2021 ELEV-A GFA-40K AC CKTOP-16K WH- 180K WC-3 NO BSMT CS/SOG</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-2651721-000-00
-Issued: 2026-11-12
-Address: 24033 E 52ND PL
 Contractor: 
 Valuation: 210420.0
 Units: </description>
