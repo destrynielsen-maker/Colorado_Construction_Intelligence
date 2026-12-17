@@ -6,7 +6,7 @@ Sales-focused public building-permit intelligence for **new single-family, multi
 
 - Aurora public Building Permits ArcGIS collector
 - Pikes Peak regional issued detached homes, attached townhouses and duplex permits from exact project codes 101–103
-- Arvada issued permits for detached new homes and new multifamily buildings
+- Arvada issued permits for new detached and attached homes and multifamily buildings
 - permit normalization, qualification, scoring and persistent history
 - source health: technical status, freshness, record-volume anomalies and cached-data reporting
 - sortable/filterable browser dashboard
@@ -19,7 +19,7 @@ Aurora’s official open-data layer exposes permit number, issue date, permit an
 
 The Pikes Peak Regional Building Department collector uses the free last-month and last-week issue reports. It confirms each printed issue date and reconciles detached, attached-townhouse and duplex permit IDs to their Code 101–103 subtotals. The issuing authority is Pikes Peak Regional Building Department. The address includes the jobsite locality as published. Attached housing keeps its reported permit scope, with dwelling units and current status left unknown. Report links rotate with their coverage windows, and older permits can be reopened by official permit number. [Monthly report](https://www.pprbd.org/File/Report?report=46) · [Weekly report](https://www.pprbd.org/File/Report?report=45) · [Official permit lookup](https://account.pprbd.org/PublicAccess/Permit_Details.aspx)
 
-The [City of Arvada public permit search](https://permits.arvada.org/eTRAKiT3/Search/permit.aspx) publishes separate dates for applications, approvals, and issuance. Its CSV export is reconciled to the public search result total. Coverage is limited to the latest 14 days of detached new homes and new multifamily buildings with an official issue date and `ISSUED` or `FINALED` status. Look up each record by permit number.
+The [City of Arvada public permit search](https://permits.arvada.org/eTRAKiT3/Search/permit.aspx) publishes applications, approvals and issue dates separately. The 14-day search covers new detached and attached homes and new multifamily buildings with an official issue date and issued or finaled status. Attached homes retain their individual permit numbers. Unit counts remain unknown because descriptions can refer to a shared building. If the City prints an incomplete total, the collector reconciles shorter date windows and withholds any incomplete day. Source health lists the gap and keeps the last complete refresh date. Prior records remain searchable.
 
 ## GitHub Pages
 

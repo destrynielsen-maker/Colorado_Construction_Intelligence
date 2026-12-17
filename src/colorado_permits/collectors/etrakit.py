@@ -75,18 +75,29 @@ class IssuedDateExport:
         return payload.decode("utf-8-sig")
 
     def _issued_rows(self, session, start):
+        form = self._issue_form(session)
+        form, html = self._issue_search(session, form, start)
+        return self._export_rows(session, form, html)
+
+    def _issue_form(self, session):
         form = SearchForm(self._read(session), self.name)
         html = self._read(session, form.submit("ddSearchBy", ddSearchBy=_ISSUED))
         form = SearchForm(html, self.name)
         if form.values[f"{_PREFIX}ddSearchBy"] != _ISSUED:
             raise RuntimeError(f"{self.name} public permit search did not select the issue-date field")
+        return form
+
+    def _issue_search(self, session, form, start, operator="AT LEAST"):
         date_text = start.strftime("%m/%d/%Y")
-        html = self._read(session, form.submit("btnSearch", ddSearchOper="AT LEAST", txtSearchString=date_text))
+        html = self._read(session, form.submit("btnSearch", ddSearchOper=operator, txtSearchString=date_text))
         form = SearchForm(html, self.name)
         if (form.values[f"{_PREFIX}ddSearchBy"] != _ISSUED
-                or form.values[f"{_PREFIX}ddSearchOper"] != "AT LEAST"
+                or form.values[f"{_PREFIX}ddSearchOper"] != operator
                 or form.values.get(f"{_PREFIX}txtSearchString") != date_text):
             raise RuntimeError(f"{self.name} issue-date results did not match the submitted search window")
+        return form, html
+
+    def _export_rows(self, session, form, html):
         count_match = _SEARCH_RESULT.search(html)
         if not count_match:
             raise RuntimeError(f"{self.name} issue-date results did not report a record count")

@@ -256,6 +256,7 @@ test('permit number opens the matching official record and rejects a different p
 test('rolling reports and search results keep accurate fallback labels', async () => {
   const issuer = {WA: 'Kennewick', OR: 'Deschutes County', WY: 'Laramie County', CO: 'Arvada'}[stateCode];
   const native = published.permits.find(p => p.jurisdiction === issuer &&
+    (stateCode !== 'CO' || !new URL(p.source_url).search) &&
     (stateCode !== 'WY' || /\.pdf$/i.test(new URL(p.source_url).pathname)));
   assert.ok(native, 'source fallback fixture exists');
   const original = {...native, issued_date: '2026-12-01', score: 50};
