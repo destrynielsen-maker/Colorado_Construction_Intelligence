@@ -1,4 +1,4 @@
-"""Official new detached home and duplex issuances from the City of Boulder."""
+"""Official new detached, duplex and multifamily issuances from the City of Boulder."""
 from datetime import date, datetime, timedelta
 from math import isfinite
 import re
@@ -12,9 +12,16 @@ from ..models import Permit
 
 _DETACHED = "Building Permit - Single Family Detached Dwelling"
 _ATTACHED = "Building Permit - Single Family Attached Dwelling"
+_MULTIFAMILY = "Building Permit - Multifamily"
+_PLEX = re.compile(
+    r"^(?:Building [A-Za-z0-9]+:\s*)?New (?P<units>4|8)[- ]Plex(?: Type \d+,?)? Multifamily"
+    r"(?: building)?\.?(?:\s+Approximately [\d,]+ SF\.?)?$", re.I,
+)
 _TYPES = {
-    _DETACHED: ("1", "New home", re.compile(r"\bsingle[ -]family (?:home|residence|dwelling)\b", re.I)),
-    _ATTACHED: ("2", "Duplex", re.compile(r"\bnew\b[^.;\n]{0,80}\bduplex\b", re.I)),
+    (_DETACHED, "1"): ("New home", re.compile(r"\bsingle[ -]family (?:home|residence|dwelling)\b", re.I)),
+    (_ATTACHED, "2"): ("Duplex", re.compile(r"\bnew\b[^.;\n]{0,80}\bduplex\b", re.I)),
+    (_MULTIFAMILY, "4"): ("Multifamily", _PLEX),
+    (_MULTIFAMILY, "8"): ("Multifamily", _PLEX),
 }
 _LIMITED_WORK = re.compile(r"\b(?:foundation|footing|framing|shell|garage)[- ]only\b", re.I)
 _FIELDS = (
@@ -61,8 +68,9 @@ class BoulderCollector:
 
     def _permit(self, row, start, end):
         category = row.get("PermitType")
-        scope = _TYPES.get(category)
-        if (scope is None or row.get("NewHousingUnits") != scope[0]
+        units = row.get("NewHousingUnits")
+        scope = _TYPES.get((category, units))
+        if (scope is None or "MasterPermitNum" not in row
                 or row.get("MasterPermitNum") is not None or row.get("OriginalCity") != "BOULDER"
                 or row.get("PermitWorkType") != "New" or row.get("StatusCurrent") != "Issued"):
             raise RuntimeError("Boulder ArcGIS returned a record outside the requested permit scope")
@@ -79,11 +87,19 @@ class BoulderCollector:
         if not number:
             raise RuntimeError("Boulder record lacks an official displayed permit number")
 
-        units, building_use, primary_work = scope
+        building_use, primary_work = scope
         description = (row.get("Description") or "").strip()
-        if not primary_work.search(description) or _LIMITED_WORK.search(description):
+        match = primary_work.search(description)
+        if not match or _LIMITED_WORK.search(description):
             return source_id, None
         street = (row.get("OriginalAddress") or "").strip()
+        evidence_fields = "PermitID,PermitNum,IssuedDate,PermitType,PermitWorkType,Description,NewHousingUnits"
+        if category == _MULTIFAMILY:
+            if match["units"] != units:
+                raise RuntimeError("Boulder multifamily unit count conflicts with official description")
+            if not re.fullmatch(r"BLD-MFD\d{4}-\d{5}", number) or not street or row.get("OriginalState") != "CO":
+                raise RuntimeError("Boulder multifamily record lacks a verified number or jobsite")
+            evidence_fields += ",OriginalAddress,OriginalCity,OriginalState,ProjectName,ContractorCompanyName,ContractorTrade"
         postal = " ".join(filter(None, (row.get("OriginalCity"), row.get("OriginalState"), row.get("OriginalZip"))))
         company = (row.get("ContractorCompanyName") or "").strip()
         contractor = (
@@ -92,7 +108,7 @@ class BoulderCollector:
         )
         evidence = urlencode({
             "where": f"PermitID = '{source_id}'",
-            "outFields": "PermitID,PermitNum,IssuedDate,PermitType,PermitWorkType,Description,NewHousingUnits",
+            "outFields": evidence_fields,
             "returnGeometry": "false", "f": "pjson",
         })
         return source_id, Permit(
@@ -119,7 +135,8 @@ class BoulderCollector:
             "OriginalCity = 'BOULDER' AND StatusCurrent = 'Issued' AND PermitWorkType = 'New'"
             " AND MasterPermitNum IS NULL"
             f" AND ((PermitType = '{_DETACHED}' AND NewHousingUnits = '1')"
-            f" OR (PermitType = '{_ATTACHED}' AND NewHousingUnits = '2'))"
+            f" OR (PermitType = '{_ATTACHED}' AND NewHousingUnits = '2')"
+            f" OR (PermitType = '{_MULTIFAMILY}' AND NewHousingUnits IN ('4','8')))"
             f" AND IssuedDate >= '{start}' AND IssuedDate <= '{end}'"
         )
         ids = self._object_ids(session, where)
@@ -150,6 +167,7 @@ class BoulderCollector:
         return CollectionResult(
             self.name, accepted, self.source_url,
             f"City of Boulder issue dates from {start} through {end}. "
-            f"{len(ids)} source candidates reconciled, {len(accepted)} confirmed new detached homes and duplexes. "
-            "Scope is limited to issued principal permits with matching work descriptions.",
+            f"{len(ids)} source candidates reconciled, {len(accepted)} confirmed new residential permits. "
+            "Scope is limited to principal detached homes, duplexes and explicit new four- and eight-plex "
+            "multifamily buildings with matching unit counts and work descriptions.",
         )
