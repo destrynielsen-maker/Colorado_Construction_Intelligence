@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:35:12+00:00",
+  "generated_at": "2026-12-17T08:13:47+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -108,6 +108,18 @@
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "DENEUVE CONSTRUCTION",
+      "permits_90d": 7,
+      "single_family": 0,
+      "multifamily": 7,
+      "commercial": 0,
+      "combined_valuation": 18451250.0,
+      "jurisdictions": [
+        "Boulder"
+      ],
+      "top_score": 60
     },
     {
       "contractor": "MERITAGE HOMES OF COLORADO, INC.",

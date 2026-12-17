@@ -999,6 +999,104 @@ Units: 5</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|boulder|cafa2b5a-2409-4588-9ddf-6a356b8f1694</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%27cafa2b5a-2409-4588-9ddf-6a356b8f1694%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: BLD-MFD2025-00094
+Issued: 2026-10-22
+Address: 3127 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 3278477.0
+Units: 8</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|b65f62fa-581d-4a50-b1c8-10260fe170a4</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%27b65f62fa-581d-4a50-b1c8-10260fe170a4%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: BLD-MFD2025-00097
+Issued: 2026-10-22
+Address: 3135 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 3457217.0
+Units: 8</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|61691638-244a-4dd1-92d9-a8dfa475e041</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2761691638-244a-4dd1-92d9-a8dfa475e041%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: BLD-MFD2025-00095
+Issued: 2026-10-22
+Address: 3131 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 3278477.0
+Units: 8</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|1dbe969a-d2df-4067-9167-aa41b59b4347</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%271dbe969a-d2df-4067-9167-aa41b59b4347%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 60
+Permit: BLD-MFD2025-00096
+Issued: 2026-10-22
+Address: 3133 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 3457217.0
+Units: 8</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|b22edfe1-0ff4-4d9d-9f2a-0ff5ba67bcbb</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%27b22edfe1-0ff4-4d9d-9f2a-0ff5ba67bcbb%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: BLD-MFD2025-00092
+Issued: 2026-10-22
+Address: 3123 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 1659954.0
+Units: 4</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|75acbc9c-f79a-47c4-8866-b09b4a292471</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2775acbc9c-f79a-47c4-8866-b09b4a292471%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: BLD-MFD2025-00093
+Issued: 2026-10-22
+Address: 3129 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 1659954.0
+Units: 4</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|boulder|46c7fef4-a561-4457-928e-ff619c3d8124</guid>
+      <title>[Boulder] 34TH STREET NEIGHBORHOOD AKA HARVEST34</title>
+      <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2746c7fef4-a561-4457-928e-ff619c3d8124%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits%2COriginalAddress%2COriginalCity%2COriginalState%2CProjectName%2CContractorCompanyName%2CContractorTrade&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: BLD-MFD2025-00091
+Issued: 2026-10-22
+Address: 3121 34TH ST, BOULDER CO 80301
+Contractor: DENEUVE CONSTRUCTION
+Valuation: 1659954.0
+Units: 4</description>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|aurora|26-2615138-000-00</guid>
       <title>[Aurora] BUILDINGONLINE | GROVE AT PINEWOOD APARTMENT CONDOMINIUM</title>
       <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
@@ -3412,104 +3510,6 @@ Contractor:
 Valuation: 15000.0
 Units: </description>
       <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2526474-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE |FROM MASTER WS-UNIT TYPE 1 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2526474-000-00
-Issued: 2025-05-08
-Address: 15460 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2518922-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | WEATHERSTONE APARTMENT RENOVATION FROM MASTER WS-UNIT TYPE 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2518922-000-00
-Issued: 2025-04-10
-Address: 15440 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2518918-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | WEATHERSTONE APARTMENT RENOVATION FROM MASTER WS-UNIT TYPE 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2518918-000-00
-Issued: 2025-04-10
-Address: 15440 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2518915-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE |WEATHERSTONE APARTMENT RENOVATION FROM MASTER WS-UNIT TYPE 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2518915-000-00
-Issued: 2025-04-10
-Address: 15440 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2518913-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | WEATHERSTONE APARTMENT RENOVATION FROM MASTER WS-UNIT TYPE 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2518913-000-00
-Issued: 2025-04-10
-Address: 15440 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2518908-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | WEATHERSTONE APARTMENT RENOVATION FROM MASTER WS-UNIT TYPE 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2518908-000-00
-Issued: 2025-04-10
-Address: 15440 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2518834-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | WEATHERSTONE APARTMENT RENOVATION FROM MASTER WS-UNIT TYPE 2</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2518834-000-00
-Issued: 2025-04-10
-Address: 15440 E 13TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
