@@ -12,7 +12,7 @@ permissions:
   contents: read
 jobs:
   source:
-    if: github.head_ref == 'collector/boulder-issued-residential' && github.event.pull_request.head.repo.full_name == github.repository
+    if: (github.head_ref == 'collector/boulder-issued-residential' || github.head_ref == 'collector/boulder-issued-multifamily') && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
@@ -57,7 +57,19 @@ jobs:
               "2d9f4d30-3172-4019-bba4-7af22ddb7edd": ("BLD-SFD2024-00179", "2026-11-19", "SINGLE_FAMILY"),
               "91fec8e9-4351-4085-8e04-7162e4efc23c": ("BLD-SFD2024-00500", "2026-11-30", "SINGLE_FAMILY"),
               "02783379-e092-406b-91cd-f89e46044db9": ("BLD-SFA2026-00036", "2026-12-01", "MULTIFAMILY"),
+              "59ae5667-dc11-4301-9bbb-d42123f4d494": ("BLD-SFD2026-00501", "2026-12-15", "SINGLE_FAMILY"),
           }
+          multifamily = {
+              "46c7fef4-a561-4457-928e-ff619c3d8124": ("BLD-MFD2025-00091", 4, "3121"),
+              "b22edfe1-0ff4-4d9d-9f2a-0ff5ba67bcbb": ("BLD-MFD2025-00092", 4, "3123"),
+              "75acbc9c-f79a-47c4-8866-b09b4a292471": ("BLD-MFD2025-00093", 4, "3129"),
+              "cafa2b5a-2409-4588-9ddf-6a356b8f1694": ("BLD-MFD2025-00094", 8, "3127"),
+              "61691638-244a-4dd1-92d9-a8dfa475e041": ("BLD-MFD2025-00095", 8, "3131"),
+              "1dbe969a-d2df-4067-9167-aa41b59b4347": ("BLD-MFD2025-00096", 8, "3133"),
+              "b65f62fa-581d-4a50-b1c8-10260fe170a4": ("BLD-MFD2025-00097", 8, "3135"),
+          }
+          for source_id, (number, units, street) in multifamily.items():
+              expected[source_id] = (number, "2026-10-22", "MULTIFAMILY")
 
           def signatures(result):
               return {
@@ -84,9 +96,20 @@ jobs:
           collector.page_size = 2
           windows = [("2026-11-06", "2026-11-20"), ("2026-11-21", "2026-12-05")]
           with new_session() as session:
-              observed = collector.collect(session, date.fromisoformat("2026-12-05"))
+              observed = collector.collect(session, date.fromisoformat("2026-12-17"))
               assert len(observed.permits) == len(expected)
               assert signatures(observed) == expected
+              controls = {p.raw["official_permit_id"]: p for p in observed.permits}
+              for source_id, (number, units, street) in multifamily.items():
+                  p = controls[source_id]
+                  assert p.units == units and p.address == f"{street} 34TH ST, BOULDER CO 80301"
+                  assert p.contractor == "DENEUVE CONSTRUCTION" and p.status == "Issued"
+                  assert p.project_name == "34TH STREET NEIGHBORHOOD AKA HARVEST34"
+              assert sum(controls[i].units for i in multifamily) == 44
+              collector.lookback_days = 1
+              paired = collector.collect(session, date.fromisoformat("2026-10-22"))
+              assert signatures(paired) == {k: v for k, v in expected.items() if v[1] == "2026-10-22"}
+              assert all(controls[p.raw["official_permit_id"]] == p for p in paired.permits)
               collector.lookback_days = 15
               for start, end in windows:
                   control = {key: row for key, row in expected.items() if start <= row[1] <= end}
@@ -96,6 +119,12 @@ jobs:
 
           keys = {permit.key for permit in observed.permits}
           assert keys == {f"CO|boulder|{source_id}" for source_id in expected}
+          def assert_retained(key, old, refreshed):
+              if key in keys:
+                  assert refreshed["last_seen_at"] >= old["last_seen_at"]
+                  old = {**old, "last_seen_at": refreshed["last_seen_at"]}
+              assert old == refreshed, key
+
           baseline = published_json(Path("public/data/permits.json"))
           with TemporaryDirectory(prefix="boulder-acceptance-") as folder:
               root = Path(folder)
@@ -106,6 +135,7 @@ jobs:
               public_data.mkdir(parents=True)
               shutil.copy2("data/permits.json", ledger)
               shutil.copy2("public/data/sources.json", public_data / "sources.json")
+              shutil.copytree("public/feeds", public / "feeds")
               before = load_permits(ledger)
               with patch.object(pipeline, "COLLECTORS", [collector]):
                   with patch.object(collector, "collect", return_value=observed):
@@ -113,15 +143,17 @@ jobs:
                       success = pipeline.run(root)["sources"][0]
                   after = load_permits(ledger)
                   assert set(after) == set(before) | keys
-                  assert all(after[key].to_dict() == permit.to_dict() for key, permit in before.items())
+                  for key, permit in before.items():
+                      assert_retained(key, permit.to_dict(), after[key].to_dict())
                   assert success["technical_status"] == "ok"
-                  assert success["newest_permit_date"] == "2026-12-01"
-                  assert success["records_seen"] == success["qualifying_records"] == 7
+                  assert success["newest_permit_date"] == "2026-12-15"
+                  assert success["records_seen"] == success["qualifying_records"] == len(expected)
 
                   public_rows = published_json(public_data / "permits.json")
                   csv_rows = published_csv(public_data / "permits.csv")
                   assert set(public_rows) == set(csv_rows) == set(baseline) | keys
-                  assert all(public_rows[key] == row for key, row in baseline.items())
+                  for key, row in baseline.items():
+                      assert_retained(key, row, public_rows[key])
                   assert all(csv_rows[key] == (row["permit_number"], row["issued_date"])
                              for key, row in public_rows.items())
                   for original in sorted(Path("public/feeds").glob("*.xml")):
@@ -139,7 +171,9 @@ jobs:
                   assert load_permits(ledger) == after
                   assert published_json(public_data / "permits.json") == public_rows
                   assert published_csv(public_data / "permits.csv") == csv_rows
-                  assert failure["technical_status"] == "error" and failure["cached_records"] == 7
+                  assert failure["technical_status"] == "error"
+                  assert failure["cached_records"] == sum(p.jurisdiction == "Boulder" for p in after.values())
+                  assert failure["cached_records"] >= len(expected)
                   assert failure["last_success_at"] == success["last_success_at"]
                   assert failure["newest_permit_date"] == success["newest_permit_date"]
 

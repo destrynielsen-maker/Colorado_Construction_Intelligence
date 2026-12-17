@@ -105,6 +105,30 @@ class BoulderTests(unittest.TestCase):
             with self.subTest(message=message), self.assertRaisesRegex(RuntimeError, message):
                 self.collector._permit(mismatch, START, END)
 
+    def test_new_multifamily_requires_a_principal_issued_building_and_matching_unit_count(self):
+        sample = home(PermitType="Building Permit - Multifamily", PermitNum="BLD-MFD2025-00094",
+                      NewHousingUnits="8", Description="Building A: New 8-Plex Type 1, Multifamily. Approximately 8225 SF.")
+        for amount, text in [
+            (8, sample["Description"]),
+            (4, "Building B: New 4-Plex Multifamily building. Approximately 4,151 SF."),
+        ]:
+            row = {**sample, "Description": text, "NewHousingUnits": str(amount)}
+            p = classify_permit(self.collector._permit(row, START, END)[1])
+            self.assertEqual((p.classification, p.units, p.contractor), ("MULTIFAMILY", amount, "Example General Contractor"))
+            self.assertIn("ContractorTrade", p.source_url)
+            self.assertEqual(p.raw["official_description"], text)
+        self.assertIsNone(self.collector._permit({**sample, "ContractorTrade": "Architect"}, START, END)[1].contractor)
+        for scope in ("Addition to a multifamily building", "Foundation only for new 8-Plex Multifamily.",
+                      "New 8-Plex Multifamily. Shell only.", "New 8-Plex Multifamily and 4-Plex Multifamily",
+                      "New 8-Plex Multifamily. Electrical.", "Community Center BLDG. Approximately 914 SF."):
+            with self.subTest(scope=scope):
+                self.assertIsNone(self.collector._permit({**sample, "Description": scope}, START, END)[1])
+        for change in ({"NewHousingUnits": "4"}, {"PermitNum": NUMBER}, {"OriginalState": "WY"},
+                       {"OriginalAddress": ""}, {"MasterPermitNum": "OTHER"}, {"StatusCurrent": "Approved"},
+                       {"PermitWorkType": "Addition"}, {"NewHousingUnits": None}):
+            with self.subTest(change=change), self.assertRaises(RuntimeError):
+                self.collector._permit({**sample, **change}, START, END)
+
     def test_rejects_inconsistent_count_page_and_duplicate_source_guid(self):
         for official, message in [
             ([ids(1), {"count": 2}], "official count"),
