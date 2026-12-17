@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:13:47+00:00",
+  "generated_at": "2026-12-17T12:31:59+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
@@ -320,6 +320,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 1188534,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "DOKKEN BUILT LLC.",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1031751,
       "jurisdictions": [
         "Denver"
       ],
@@ -758,18 +770,6 @@
       "top_score": 25
     },
     {
-      "contractor": "DOKKEN BUILT LLC.",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 600866,
-      "jurisdictions": [
-        "Denver"
-      ],
-      "top_score": 25
-    },
-    {
       "contractor": "COLSON BUILDERS LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -968,6 +968,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 100000,
+      "jurisdictions": [
+        "Denver"
+      ],
+      "top_score": 20
+    },
+    {
+      "contractor": "PROGRESSIVE BUILDING GROUP LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 0,
       "jurisdictions": [
         "Denver"
       ],

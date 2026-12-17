@@ -19,6 +19,34 @@ Units: 1</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|denver|2026-rescon-0003856</guid>
+      <title>[Denver] 1626 S Emerson ST</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272026-RESCON-0003856%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2026-RESCON-0003856
+Issued: 2026-12-16
+Address: 1626 S Emerson ST
+Contractor: PROGRESSIVE BUILDING GROUP LLC
+Valuation: 
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|denver|2025-rescon-0001376</guid>
+      <title>[Denver] 3436 S Cherry ST SFD</title>
+      <link>https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/ArcGIS/rest/services/ODC_DEV_RESIDENTIALCONSTPERMIT_P/FeatureServer/316/query?where=PERMIT_NUM+%3D+%272025-RESCON-0001376%27&amp;outFields=PERMIT_NUM%2CDATE_ISSUED%2CCLASS%2CSTAT_CODE_1%2CSTAT_CODE_2%2CSTAT_CODE_3%2CUNITS%2CCO_REQUIRED%2CCANCEL%2CADDRESS%2CVALUATION%2CCONTRACTOR_NAME%2CLOG_NUM&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 2025-RESCON-0001376
+Issued: 2026-12-16
+Address: 3436 S Cherry ST SFD
+Contractor: DOKKEN BUILT LLC.
+Valuation: 430885
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|boulder|59ae5667-dc11-4301-9bbb-d42123f4d494</guid>
       <title>[Boulder] 2945 LAFAYETTE DR, BOULDER CO 80305</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2759ae5667-dc11-4301-9bbb-d42123f4d494%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -3482,34 +3510,6 @@ Contractor:
 Valuation: 452622.90625
 Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-10452</guid>
-      <title>[Douglas County] 10545 SAINT MARY ST, PARKER CO 80138</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-10452%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-10452
-Issued: 2026-11-17
-Address: 10545 SAINT MARY ST, PARKER CO 80138
-Contractor: 
-Valuation: 369356.15625
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|25-07727</guid>
-      <title>[Douglas County] 6020 PINERY CENTER BLVD, PARKER CO 80134</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2725-07727%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 25-07727
-Issued: 2026-11-16
-Address: 6020 PINERY CENTER BLVD, PARKER CO 80134
-Contractor: 
-Valuation: 3748768
-Units: </description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
