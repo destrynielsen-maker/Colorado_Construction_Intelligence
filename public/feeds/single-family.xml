@@ -19,6 +19,34 @@ Units: </description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2672161-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-235.1925-MC-2021 ELEV- A GFA-79K AC CKTOP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2672161-000-00
+Issued: 2026-12-17
+Address: 1644 S HALEYVILLE ST
+Contractor: 
+Valuation: 201915.0
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|aurora|26-2672156-000-00</guid>
+      <title>[Aurora] PERMITSONLINE | SINGLE FAMILY DETACHED KAU-235.2284-MC-2021 ELEV- A GFA-79K AC FPL-25K CKTOP-15K WH-200K WC-2.5 BSMT-NONE CS/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2672156-000-00
+Issued: 2026-12-17
+Address: 1636 S HALEYVILLE ST
+Contractor: 
+Valuation: 241605.0
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|pueblo and boone|2611419</guid>
       <title>[Pueblo and Boone] New single-family detached residence</title>
       <link>https://socobd.com/e-content/building-permit-pdf-generation.php?startyear=2026-12-16&amp;endyear=2026-12-16</link>
@@ -3475,34 +3503,6 @@ Issued: 2026-11-13
 Address: 8581 PIEDRA RIVER ST, LITTLETON CO 80125
 Contractor: 
 Valuation: 281284.84375
-Units: 1</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-09570</guid>
-      <title>[Douglas County] 8485 SIMLA WAY, LITTLETON CO 80125</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-09570%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-09570
-Issued: 2026-11-13
-Address: 8485 SIMLA WAY, LITTLETON CO 80125
-Contractor: 
-Valuation: 448280.75
-Units: 1</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|douglas county|26-07794</guid>
-      <title>[Douglas County] 3500 VARDA CT, CASTLE ROCK CO 80109</title>
-      <link>https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/All_Permits_View/FeatureServer/0/query?where=PERMIT_NUMBER+%3D+%2726-07794%27+AND+JURISDICTION+%3D+%27Douglas+County%27&amp;outFields=OBJECTID%2CPERMIT_NUMBER%2CPERMIT_JOB_TYPE%2CCONSTRUCTION_CATEGORY%2CDESCRIPTION%2CSCOPE_OF_WORK%2CISSUED_DATE%2CSTATUS_CURRENT%2CJURISDICTION%2CORIGINAL_ADDRESS_1%2CORIGINAL_ADDRESS_2%2CORIGINAL_CITY%2CORIGINAL_STATE%2CORIGINAL_ZIP%2CJOB_VALUATION%2CSUBDIVISION_NAME&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-07794
-Issued: 2026-11-13
-Address: 3500 VARDA CT, CASTLE ROCK CO 80109
-Contractor: 
-Valuation: 341921.84375
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
