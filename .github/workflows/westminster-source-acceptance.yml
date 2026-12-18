@@ -7,6 +7,7 @@ on:
       - 'src/colorado_permits/collectors/arvada.py'
       - 'src/colorado_permits/collectors/etrakit.py'
       - 'src/colorado_permits/collectors/westminster.py'
+      - 'tests/test_arvada*.py'
       - 'tests/test_westminster.py'
       - '.github/workflows/westminster-source-acceptance.yml'
 
@@ -29,7 +30,8 @@ jobs:
       - name: Verify public date windows, exact permit links, exports, and preservation
         env:
           PYTHONPATH: src
+          ARVADA_HOSTED_ACCEPTANCE: '1'
           WESTMINSTER_HOSTED_ACCEPTANCE: '1'
         run: |
-          python -m unittest discover -s tests -p 'test_arvada.py' -v
+          python -m unittest discover -s tests -p 'test_arvada*.py' -v
           python -m unittest discover -s tests -p 'test_westminster.py' -v
