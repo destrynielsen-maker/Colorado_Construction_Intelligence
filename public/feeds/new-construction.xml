@@ -19,6 +19,20 @@ Units: </description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">CO|aurora|26-2647456-000-00</guid>
+      <title>[Aurora] BUILDINGONLINE | DAYBREAK TWO STORY |(2)GFA-39K/35K (2)AC FPL-35K CKTP-60K WH-40K WC-3 UNFINISHED BSMT-FULL FOOTING/SOG</title>
+      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-2647456-000-00
+Issued: 2026-12-18
+Address: 19149 E 22ND CIR
+Contractor: 
+Valuation: 250000.0
+Units: </description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|larimer county|26-res0462</guid>
       <title>[Larimer County] Residential - Single Family Home</title>
       <link>https://onlineportal.larimer.org/EnerGov_Prod/selfservice/LarimerCOProd#/permit/f81e4e83-4a3b-4d74-862a-861b3b92094d</link>
@@ -3494,20 +3508,6 @@ Issued: 2026-11-17
 Address: 930 AWESOME VW YODER 80864
 Contractor: BOUTIQUE HOMES, LLC.
 Valuation: 303009.0
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|pikes peak regional building department|q69918</guid>
-      <title>[Pikes Peak Regional Building Department] 5640 BOWERMAN LN COLORADO SPRINGS 80927</title>
-      <link>https://www.pprbd.org/File/Report?report=46</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: Q69918
-Issued: 2026-11-17
-Address: 5640 BOWERMAN LN COLORADO SPRINGS 80927
-Contractor: CLAYTON PROPERTIES GROUP, INC.
-Valuation: 231315.0
 Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
