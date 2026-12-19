@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T06:33:14+00:00",
+  "generated_at": "2026-12-19T12:30:05+00:00",
   "builders": [
     {
       "contractor": "CLAYTON PROPERTIES GROUP, INC.",
-      "permits_90d": 31,
-      "single_family": 31,
+      "permits_90d": 38,
+      "single_family": 38,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 11426592.0,
+      "combined_valuation": 13494731.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
@@ -26,6 +26,30 @@
       "top_score": 50
     },
     {
+      "contractor": "MELODY HOMES, INC.",
+      "permits_90d": 22,
+      "single_family": 22,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 7729962.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "ELITE PROPERTIES OF AMERICA, INC.",
+      "permits_90d": 20,
+      "single_family": 18,
+      "multifamily": 2,
+      "commercial": 0,
+      "combined_valuation": 11801804.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 50
+    },
+    {
       "contractor": "MORROW CONSTRUCTION COMPANY, INC.",
       "permits_90d": 20,
       "single_family": 0,
@@ -38,40 +62,40 @@
       "top_score": 45
     },
     {
-      "contractor": "ELITE PROPERTIES OF AMERICA, INC.",
-      "permits_90d": 19,
-      "single_family": 18,
-      "multifamily": 1,
+      "contractor": "EMPIRE COLORADO HOMES LP",
+      "permits_90d": 15,
+      "single_family": 15,
+      "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 11302650.0,
+      "combined_valuation": 9610987.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
-      "top_score": 50
+      "top_score": 25
     },
     {
       "contractor": "CHALLENGER BUILDING, LLC",
-      "permits_90d": 14,
-      "single_family": 14,
+      "permits_90d": 15,
+      "single_family": 15,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 5919503.0,
+      "combined_valuation": 6303506.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
     },
     {
-      "contractor": "MELODY HOMES, INC.",
-      "permits_90d": 14,
-      "single_family": 14,
+      "contractor": "MERITAGE HOMES OF COLORADO, INC.",
+      "permits_90d": 12,
+      "single_family": 12,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 5426944.0,
+      "combined_valuation": 4589781.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
-      "top_score": 25
+      "top_score": 20
     },
     {
       "contractor": "COLORADO COMMERCIAL CONSTRUCTION, INC.",
@@ -98,18 +122,6 @@
       "top_score": 45
     },
     {
-      "contractor": "EMPIRE COLORADO HOMES LP",
-      "permits_90d": 9,
-      "single_family": 9,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 5474030.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
-      ],
-      "top_score": 25
-    },
-    {
       "contractor": "DENEUVE CONSTRUCTION",
       "permits_90d": 7,
       "single_family": 0,
@@ -120,18 +132,6 @@
         "Boulder"
       ],
       "top_score": 60
-    },
-    {
-      "contractor": "MERITAGE HOMES OF COLORADO, INC.",
-      "permits_90d": 6,
-      "single_family": 6,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 2454512.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
-      ],
-      "top_score": 20
     },
     {
       "contractor": "CASCO ENTERPRISES, INC.",
@@ -194,6 +194,18 @@
       "top_score": 25
     },
     {
+      "contractor": "ASPEN VIEW HOMES, LLC",
+      "permits_90d": 4,
+      "single_family": 4,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 3029416.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "WEEKLEY HOMES LLC",
       "permits_90d": 4,
       "single_family": 4,
@@ -230,6 +242,18 @@
       "top_score": 25
     },
     {
+      "contractor": "POULSON CONSTRUCTION, INC.",
+      "permits_90d": 3,
+      "single_family": 3,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1533646.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "NEWERA CONSTRUCTION, LLC",
       "permits_90d": 2,
       "single_family": 1,
@@ -254,24 +278,24 @@
       "top_score": 30
     },
     {
-      "contractor": "SKY VIEW HOMES OF COLORADO, INC",
+      "contractor": "MCSTAIN CONSTRUCTORS, LLC",
       "permits_90d": 2,
       "single_family": 2,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 1700000.0,
+      "combined_valuation": 1716602.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
     },
     {
-      "contractor": "ASPEN VIEW HOMES, LLC",
+      "contractor": "SKY VIEW HOMES OF COLORADO, INC",
       "permits_90d": 2,
       "single_family": 2,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 1699693.0,
+      "combined_valuation": 1700000.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],
@@ -298,6 +322,18 @@
       "combined_valuation": 1346557,
       "jurisdictions": [
         "Denver"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "SEKISUI HOUSE COLORADO, INC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1243150.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
     },
@@ -422,6 +458,18 @@
       "top_score": 45
     },
     {
+      "contractor": "OX CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1498814.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 30
+    },
+    {
       "contractor": "DREAM TEAM CONSTRUCTION, INC",
       "permits_90d": 1,
       "single_family": 1,
@@ -514,6 +562,18 @@
       "combined_valuation": 1204935,
       "jurisdictions": [
         "Denver"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "SCOTT BUILDING, INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1200000.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
       ],
       "top_score": 30
     },
@@ -646,18 +706,6 @@
       "combined_valuation": 900000,
       "jurisdictions": [
         "Denver"
-      ],
-      "top_score": 25
-    },
-    {
-      "contractor": "MCSTAIN CONSTRUCTORS, LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 858301.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
       ],
       "top_score": 25
     },
@@ -806,6 +854,18 @@
       "top_score": 20
     },
     {
+      "contractor": "BASECAMP CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 436252.0,
+      "jurisdictions": [
+        "Pikes Peak Regional Building Department"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "BOULDER CREEK BUILDERS LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -814,18 +874,6 @@
       "combined_valuation": 419160.0,
       "jurisdictions": [
         "Boulder"
-      ],
-      "top_score": 20
-    },
-    {
-      "contractor": "SEKISUI HOUSE COLORADO, INC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 408014.0,
-      "jurisdictions": [
-        "Pikes Peak Regional Building Department"
       ],
       "top_score": 20
     },
@@ -842,12 +890,12 @@
       "top_score": 20
     },
     {
-      "contractor": "POULSON CONSTRUCTION, INC.",
+      "contractor": "DIAMOND RIDGE CONSTRUCTION LLC",
       "permits_90d": 1,
       "single_family": 1,
       "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 381298.0,
+      "combined_valuation": 385525.0,
       "jurisdictions": [
         "Pikes Peak Regional Building Department"
       ],

@@ -5,6 +5,48 @@
     <link>https://destrynielsen-maker.github.io/Colorado_Construction_Intelligence/</link>
     <description>Colorado new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q73604</guid>
+      <title>[Pikes Peak Regional Building Department] 3540-3542 GREENWAYS MAIN BLVD COLORADO SPRINGS 80922</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: Q73604
+Issued: 2026-12-17
+Address: 3540-3542 GREENWAYS MAIN BLVD COLORADO SPRINGS 80922
+Contractor: ELITE PROPERTIES OF AMERICA, INC.
+Valuation: 499154.0
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q73692</guid>
+      <title>[Pikes Peak Regional Building Department] 3141 WHITE BEAR PT COLORADO SPRINGS 80921</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: Q73692
+Issued: 2026-12-17
+Address: 3141 WHITE BEAR PT COLORADO SPRINGS 80921
+Contractor: OX CONSTRUCTION LLC
+Valuation: 1498814.0
+Units: 1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">CO|pikes peak regional building department|q73438</guid>
+      <title>[Pikes Peak Regional Building Department] 1015 W CUCHARRAS ST COLORADO SPRINGS 80904</title>
+      <link>https://www.pprbd.org/File/Report?report=45</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: Q73438
+Issued: 2026-12-16
+Address: 1015 W CUCHARRAS ST COLORADO SPRINGS 80904
+Contractor: SCOTT BUILDING, INC
+Valuation: 1200000.0
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">CO|boulder|59ae5667-dc11-4301-9bbb-d42123f4d494</guid>
       <title>[Boulder] 2945 LAFAYETTE DR, BOULDER CO 80305</title>
       <link>https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Construction_Permits/FeatureServer/0/query?where=PermitID+%3D+%2759ae5667-dc11-4301-9bbb-d42123f4d494%27&amp;outFields=PermitID%2CPermitNum%2CIssuedDate%2CPermitType%2CPermitWorkType%2CDescription%2CNewHousingUnits&amp;returnGeometry=false&amp;f=pjson</link>
@@ -3469,48 +3511,6 @@ Units: </description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 25-2568517-000-00
-Issued: 2025-10-29
-Address: 15592 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2568515-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 1 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2568515-000-00
-Issued: 2025-10-29
-Address: 15592 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2568514-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 1 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2568514-000-00
-Issued: 2025-10-29
-Address: 15590 E 12TH AVE
-Contractor: 
-Valuation: 15000.0
-Units: </description>
-      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">CO|aurora|25-2568501-000-00</guid>
-      <title>[Aurora] BUILDINGONLINE | FROM MASTER WS-UNIT TYPE 1 FOR WEATHERSTONE APARTMENT RENOVATION</title>
-      <link>https://ags.auroragov.org/aurora/rest/services/OpenData/MapServer/44</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 25-2568501-000-00
 Issued: 2025-10-29
 Address: 15592 E 12TH AVE
 Contractor: 
